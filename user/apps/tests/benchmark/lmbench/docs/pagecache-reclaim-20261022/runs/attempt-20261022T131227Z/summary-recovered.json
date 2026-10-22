@@ -1,0 +1,11 @@
+{
+  "case": "ext4_create_delete_files_10k_ops",
+  "status": "completed-recovered",
+  "recovered_from_serial": true,
+  "max_reclaimer_runners": 32,
+  "async_writeback_permits": 32,
+  "rows": 388,
+  "drain_rows": 300,
+  "ifree_rate_per_sec": 6.403,
+  "modal_dirty_step_kib": -384
+}

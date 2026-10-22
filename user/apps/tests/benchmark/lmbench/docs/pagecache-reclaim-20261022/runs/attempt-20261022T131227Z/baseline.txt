@@ -1,0 +1,29 @@
+PATH=/tmp/bbin:$PATH; printf '\n__OB
+S_baseline__\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; prin
+tf '\n__HOST_DONE_obs_baseline__\n'
+
+__OBS_baseline__
+MemTotal:	2069004 kB
+MemFree:	2046760 kB
+Buffers:	0 kB
+Cached:		1128 kB
+SwapTotal:	0 kB
+SwapFree:	0 kB
+Dirty:		16 kB
+Writeback:	0 kB
+Mapped:		736 kB
+Shmem:		12 kB
+Slab:		14760 kB
+SReclaimable:	0 kB
+SUnreclaim:	14760 kB
+Filesystem           1K-blocks      Used Available Use% Mounted on
+ext4                   2024296    298988   1620504  16% /
+ext4                   2024296    298988   1620504  16% /
+tmpfs                  1034500         0   1034500   0% /tmp
+Filesystem              Inodes      Used Available Use% Mounted on
+ext4                    131072      6478    124594   5% /
+ext4                    131072      6478    124594   5% /
+tmpfs                        0         0         0   0% /tmp
+
+__HOST_DONE_obs_baseline__
+root@dragonos:/opt/tests/benchmark/lmbench# 

@@ -133,3 +133,19 @@ SKIP_GRUB=1 make write_diskimage
 汇总：[`sweep/permit-comparison.csv`](sweep/permit-comparison.csv)。
 
 当前新的平台是否由 4 个 `pagecache-wb-*` worker 决定，需要下一步单独测 permit=32；8→16 的线性翻倍说明此区间内实际 I/O 时长并不是主约束。
+
+## 2026-10-22 双预算 32 / 32
+
+修改：`MAX_RECLAIMER_RUNNERS=32`，`MAX_ASYNC_WRITEBACK_BATCHES=PAGECACHE_IO_WORKERS * 8=32`；`DOMAIN_WRITEBACK_WINDOW` 仍为 8。
+
+运行目录：`runs/attempt-20261022T131227Z`。Runner `rc=0`，1242 ops/s，样本耗时 57.89 秒。本轮控制进程在 drain 阶段被会话终止，QEMU 与 guest 采样继续运行至 300 秒窗口结束；数据随后从完整串口日志恢复，`resource-trends.csv` 与 `summary-recovered.json` 标记了 `recovered_from_serial`。
+
+| 300 秒静置 | 16 permit | 32 permit |
+| --- | ---: | ---: |
+| 主台阶 | 192 KiB × 58 | **384 KiB × 60** |
+| 每 5 秒文件数 | 16 | **32** |
+| 台阶间隔中位数 | 5.13 s | 5.00 s |
+| IFree 增量 | +943 | **+1921** |
+| IFree 速率 | 3.143 /s | **6.403 /s** |
+
+32 permit 仍与 permit 数线性增长，说明 4 个 `pagecache-wb-*` worker 在这个区间还不是限制，当前仍然是“每 5 秒能启动多少个 permit-holding runner”在决定吞吐。下一步测 permit=64；若继续翻倍，继续提高预算，若平台化，则到达 worker/实际 I/O 时长限制。
