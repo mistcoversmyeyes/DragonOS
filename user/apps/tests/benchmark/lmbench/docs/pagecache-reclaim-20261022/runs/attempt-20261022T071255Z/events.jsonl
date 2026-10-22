@@ -1,0 +1,3 @@
+{"wall_time": "2026-10-22T07:12:57.595+00:00", "elapsed_sec": 2.071, "kind": "launch", "launcher_pid": 1399127, "socket": "/tmp/pc-exp-ug0jl9eh/console.sock"}
+{"wall_time": "2026-10-22T07:12:57.996+00:00", "elapsed_sec": 2.471, "kind": "failure", "reason": "[Errno 13] Permission denied", "round": 0}
+{"wall_time": "2026-10-22T07:13:13.001+00:00", "elapsed_sec": 17.477, "kind": "cleanup_incomplete", "launcher_pid": 1399127}

@@ -1,0 +1,28 @@
+[rcS] Running system init script...
+ ____                                      ___   ____ 
+|  _ \  _ __   __ _   __ _   ___   _ __   / _ \ / ___| 
+| | | || '__| / _` | / _` | / _ \ | '_ \ | | | |\___ \  
+| |_| || |   | (_| || (_| || (_) || | | || |_| | ___) |
+|____/ |_|    \__,_| \__, | \___/ |_| |_| \___/ |____/ 
+                     |___/     
+ DragonOS - Lightweight Cloud-Native Kernel
+ Copyright: DragonOS Community. 2022-2026, All rights reserved.
+ Version: #4-dragonos-0.4.0 Thu Oct 22 07:10:13 UTC 2026
+ 
+You can visit the project via:
+
+    Official Website: https://DragonOS.org
+    GitHub: https://github.com/DragonOS-Community/DragonOS
+
+ Maintainer: longjin <longjin@DragonOS.org>
+ Get contact with the community: <contact@DragonOS.org>
+
+ Welcome to join our development community on GitHub!
+
+/bin/mount: line 1: syntax error: unexpected ")"
+/bin/mount: line 1: syntax error: unexpected ")"
+[rcS] apt detected, switching Ubuntu 24.04 apt sources to USTC...
+/bin/mkdir: line 1: syntax error: unexpected ")"
+/bin/cat: line 1: syntax error: unexpected ")"
+
+Please press Enter to activate this console. 

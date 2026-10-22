@@ -1,0 +1,9 @@
+printf '\n__OBS_baseline__\n'; cat /
+proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; printf '\n__HOST_DONE_obs_
+baseline__\n'
+
+__OBS_baseline__
+/bin/cat: line 1: syntax error: unexpected ")"
+
+__HOST_DONE_obs_baseline__
+root@dragonos:/opt/tests/benchmark/lmbench# 

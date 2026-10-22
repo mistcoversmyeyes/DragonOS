@@ -1,0 +1,8 @@
+=== diag1: /usr/local/bin/timeout 0 /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 1k -P 1 /tmp; echo wrapper_rc=$? ===
+PATH=/tmp/bbin:$PATH; /usr/local/bin
+/timeout 0 /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 1k -P 1 /tmp; echo wrappe
+r_rc=$?; printf '\n__HOST_DONE_diag1__\n'
+1k	236	41295	68568
+wrapper_rc=0
+
+__HOST_DONE_diag1__

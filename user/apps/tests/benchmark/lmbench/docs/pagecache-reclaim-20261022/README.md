@@ -1,0 +1,77 @@
+# PageCache 回收实验（2026-10-22）
+
+## 目的
+
+回答一个问题：小文件在末次 unlink 后，PageCache 的脏页与 inode 为什么回收缓慢；当前观察值是约 1.6 个文件/秒，每个文件 3 个页，约 19.2 KiB/s。
+
+本目录只做观测，不改内核回收策略。先取得同一次运行内的分段曲线，再决定是否需要调整某个闸门。
+
+## 基线
+
+- base：`evidence/ext4-oom-20261003`（`ee5cfebf`）
+- 工作分支：`experiment/lmbench-pagecache-20261022`
+- 实验方式沿用 `docs/issue-ext4-oom` 的 pressure evidence：同一 guest 内通过原生 runner 执行，串口保存完整现场，`/proc/meminfo` 与 `df` 分段采样。
+
+## 固定条件
+
+| 项目 | 值 |
+| --- | --- |
+| 平台 | DragonOS x86_64，QEMU，2 vCPU，2 GiB RAM |
+| 磁盘 | `DRAGONOS_QEMU_SNAPSHOT=1`，guest 写入不落基础镜像 |
+| 用例 | `ext4_create_delete_files_10k_ops`（10 KiB 小文件创建/删除） |
+| Runner | `sh run.sh --only ext4_create_delete_files_10k_ops --samples 1 --timeout 120 --warmup 0` |
+| 采样 | 每秒一次 meminfo + vmstat；每 5 秒一次 `/ext4` inode |
+| 结束后静置 | 默认 300 秒，期间持续采样，不做 `sync`/`drop_caches`/卸载 |
+
+负载直接使用原生 runner，不直接调用 `lat_fs`。初始化、校准、结果提取与清理由 runner 负责。
+
+## 运行
+
+构建产物就绪后：
+
+```sh
+user/apps/tests/benchmark/lmbench/docs/pagecache-reclaim-20261022/run-experiment.sh --drain-seconds 300
+```
+
+每次运行会落到 `runs/attempt-<UTC>/`。没有 `/dev/kvm` 时自动回退 TCG，加速器会写入 `manifest.json`。
+
+构建（仅在 bin/ 不存在或源码变化时需要）：
+
+```sh
+make all -j8
+SKIP_GRUB=1 make write_diskimage
+```
+
+本实验不要求每次启动时的空闲 inode 数与历史证据完全相同。每次运行都会保存 `baseline.txt`，并以同一次运行内的相对变化作为判定依据；`manifest.json` 同时记录实际使用的内核、基础镜像和 runner 哈希。
+
+## 产出
+
+| 文件 | 内容 |
+| --- | --- |
+| `manifest.json` | base/HEAD、kernel 与镜像 hash、runner hash、CPU/内存、加速器、采样参数 |
+| `console.raw` / `serial-readable.txt` | 完整串口字节流与去 ANSI 可读副本 |
+| `events.jsonl` | boot、run_start/run_end、快照、drain、异常的时间线 |
+| `resource-trends.csv` | 每秒 `__PC_TICK__`：MemFree、Cached、Dirty、Writeback、Slab、`nr_dirty`、`nr_writeback`、`nr_file_pages`；5 秒附 IFree |
+| `baseline.txt` / `after_N.txt` / `final.txt` | 分段 `meminfo`、`df -k`、`df -i` 快照 |
+| `round-N.log` / `round-N.raw.txt` | runner 输出与原始测量文件 |
+| `summary.json` | 退出码、指标、耗时、终止原因 |
+
+## 判定口径
+
+- `run_end` 到 `drain_end` 之间才用于“末次 unlink 后自然回收”的曲线；运行中的 `__PC_TICK__` 单独表示负载期。
+- Dirty 是否呈 5 秒台阶、Writeback 是否与 Dirty 同步下降、IFree 是否滞后，分别对应派发、写回执行和最终 eviction 三个候选瓶颈。
+- panic、ENOSPC、超时都作为异常样本保留，不并入正常结果。
+
+## 2026-10-22 首轮结果
+
+运行目录：`runs/attempt-20261022T072801Z`。KVM，2 vCPU / 2 GiB，`snapshot=on`，单轮 `--samples 1 --timeout 120 --warmup 0`。
+
+- Runner：`rc=0`，`ext4_create_delete_files_10k_ops = 1070 ops/s`，样本耗时 66.46 秒。
+- 静置窗口：300 秒（host elapsed 71.7 s → 371.7 s）。
+- Dirty：101152 KiB → 95420 KiB，下降 5732 KiB，平均 **19.11 KiB/s ≈ 1.59 个文件/s**（按每文件 3 个 4 KiB 页、12 KiB 计）。
+- 台阶：300 秒内出现 **55 次恰好 96 KiB 的下降**；相邻台阶间隔中位数 **5.11 秒**。96 KiB = 24 页 ≈ 8 个文件 × 3 页，与 `MAX_RECLAIMER_RUNNERS=8`、后台 5 秒周期吻合。
+- Writeback：1 秒采样点上绝大多数为 0，偶尔出现 12/96/120 KiB 的瞬时值；即写回在两次采样之间完成，采样点看到的不是持续占满的写回带宽。
+- IFree：116165 → 116637，增加 **472 个（≈1.57 个/s）**，与脏页文件下降速率一致。
+- 静置结束时仍有 95420 KiB 脏页积压。按本次观测速率，自然排空约需 83 分钟。
+
+本轮数据支持：末次 unlink 后的自然回收速率由“每 5 秒一轮、每轮最多 8 个 cache runner”的派发节奏限制；单个文件的磁盘写回并不是持续占满的瓶颈。该结论只覆盖本次源码、镜像和运行参数，后续仍需用单变量消融确认派发上限与 permit 上限哪一个先饱和。

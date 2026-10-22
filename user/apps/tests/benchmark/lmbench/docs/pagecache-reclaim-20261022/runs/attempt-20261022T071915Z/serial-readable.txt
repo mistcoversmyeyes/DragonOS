@@ -1,0 +1,345 @@
+
+[rcS] Running system init script...
+ ____                                      ___   ____ 
+|  _ \  _ __   __ _   __ _   ___   _ __   / _ \ / ___| 
+| | | || '__| / _` | / _` | / _ \ | '_ \ | | | |\___ \  
+| |_| || |   | (_| || (_| || (_) || | | || |_| | ___) |
+|____/ |_|    \__,_| \__, | \___/ |_| |_| \___/ |____/ 
+                     |___/     
+ DragonOS - Lightweight Cloud-Native Kernel
+ Copyright: DragonOS Community. 2022-2026, All rights reserved.
+ Version: #4-dragonos-0.4.0 Thu Oct 22 07:10:13 UTC 2026
+ 
+You can visit the project via:
+
+    Official Website: https://DragonOS.org
+    GitHub: https://github.com/DragonOS-Community/DragonOS
+
+ Maintainer: longjin <longjin@DragonOS.org>
+ Get contact with the community: <contact@DragonOS.org>
+
+ Welcome to join our development community on GitHub!
+
+/bin/mount: line 1: syntax error: unexpected ")"
+/bin/mount: line 1: syntax error: unexpected ")"
+[rcS] apt detected, switching Ubuntu 24.04 apt sources to USTC...
+/bin/mkdir: line 1: syntax error: unexpected ")"
+/bin/cat: line 1: syntax error: unexpected ")"
+
+Please press Enter to activate this console. root@dragonos:~# stty -echo; printf '\n__HOST_DONE_echo__\n'
+/bin/stty: line 1: syntax error: unexpected word (expecting ")")
+
+__HOST_DONE_echo__
+root@dragonos:~# /bin/busybox mkdir -p /tmp/bbin; for a in $(/bin/busybox --list
+); do /bin/busybox ln -sf /bin/busybox /tmp/bbin/$a 2>/dev/null; done; printf '\
+n__HOST_DONE_busybox_setup__\n'
+
+__HOST_DONE_busybox_setup__
+root@dragonos:~# PATH=/tmp/bbin:$PATH; uname -a; cat /proc/cmdline; printf '\n__
+HOST_DONE_preflight_a__\n'
+Linux dragonos 6.6.21-dragonos #4-dragonos-0.4.0 Thu Oct 22 07:10:13 UTC 2026 x86_64 GNU/Linux
+console=/dev/hvc0  rw  init=/bin/busybox init AUTO_TEST=none SYSCALL_TEST_DIR=/opt/tests/gvisor DUNITEST_DIR=/opt/tests/dunitest DUNITEST_PATTERN= BENCHMARK_TEST_DIR=/opt/tests/benchmark/lmbench  loglevel=4
+
+__HOST_DONE_preflight_a__
+root@dragonos:~# PATH=/tmp/bbin:$PATH; cat /proc/mounts; ls -ld /ext4 /tmp; ls -
+l /opt/tests/benchmark/lmbench/run.sh; printf '\n__HOST_DONE_preflight_b__\n'
+proc /proc proc rw 0 0
+devtmpfs /dev devtmpfs rw 0 0
+tmpfs /dev/shm tmpfs rw,nosuid,nodev,noexec 0 0
+sysfs /sys sysfs rw 0 0
+cgroup2 /sys/fs/cgroup cgroup2 rw 0 0
+ext4 / ext4 rw,relatime 0 0
+devpts /dev/pts devpts rw 0 0
+tmpfs /tmp tmpfs rw,relatime 0 0
+tmpfs /run tmpfs rw,relatime 0 0
+ls: /ext4: No such file or directory
+drwxrwxrwt    3 root     0                0 Oct 22 15:19 /tmp
+-rwxr-xr-x    1 1000     1000         16314 Oct 22 07:10 /opt/tests/benchmark/lmbench/run.sh
+
+__HOST_DONE_preflight_b__
+root@dragonos:~# /bin/busybox sha256sum /opt/tests/benchmark/lmbench/run.sh /opt
+/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh; printf 
+'\n__HOST_DONE_preflight_c__\n'
+0b54f1009708bde44930691d1a74a4f2aaed361e4a910522e07f3fd26b6cb478  /opt/tests/benchmark/lmbench/run.sh
+6bb209e684cfa7e2b4391d174ea78e6ab0602029208d96c903c68d7bf030a55c  /opt/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh
+
+__HOST_DONE_preflight_c__
+root@dragonos:~# PATH=/tmp/bbin:$PATH; mkdir -p /ext4; cd /opt/tests/benchmark/l
+mbench; printf '\n__HOST_DONE_cd__\n'
+
+__HOST_DONE_cd__
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; printf '\n__OB
+S_baseline__\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; prin
+tf '\n__HOST_DONE_obs_baseline__\n'
+
+__OBS_baseline__
+MemTotal:	2069004 kB
+MemFree:	2046800 kB
+Buffers:	0 kB
+Cached:		1124 kB
+SwapTotal:	0 kB
+SwapFree:	0 kB
+Dirty:		16 kB
+Writeback:	0 kB
+Mapped:		736 kB
+Shmem:		12 kB
+Slab:		14728 kB
+SReclaimable:	0 kB
+SUnreclaim:	14728 kB
+Filesystem           1K-blocks      Used Available Use% Mounted on
+ext4                   2024296    298984   1620508  16% /
+ext4                   2024296    298984   1620508  16% /
+tmpfs                  1034500         0   1034500   0% /tmp
+Filesystem              Inodes      Used Available Use% Mounted on
+ext4                    131072      6477    124595   5% /
+ext4                    131072      6477    124595   5% /
+tmpfs                        0         0         0   0% /tmp
+
+__HOST_DONE_obs_baseline__
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; (sh -c 'i=0; w
+hile :; do i=$((i+1)); read up rest </proc/uptime; now=${up%.*}; mf=; ca=; di=; 
+wb=; sl=; while read k v rest; do case "$k" in MemFree:) mf=$v;; Cached:) ca=$v;
+; Dirty:) di=$v;; Writeback:) wb=$v;; Slab:) sl=$v;; esac; done </proc/meminfo; 
+nd=; nw=; nf=; while read k v rest; do case "$k" in nr_dirty) nd=$v;; nr_writeba
+ck) nw=$v;; nr_file_pages) nf=$v;; esac; done </proc/vmstat; printf "__PC_TICK__
+ t=%s mem_free=%s cached=%s dirty=%s writeback=%s slab=%s nr_dirty=%s nr_writeba
+ck=%s nr_file_pages=%s\n" "$now" "$mf" "$ca" "$di" "$wb" "$sl" "$nd" "$nw" "$nf"
+; if [ $((i % 5)) -eq 0 ]; then df -i /ext4 | tail -n 1 | while read fs blocks u
+sed avail cap mnt; do printf "__PC_IFREE__ t=%s ifree=%s iused=%s\n" "$now" "$av
+ail" "$used"; done; fi; sleep 1; done' 2>/tmp/pc-sample.err & echo $! >/tmp/pc-s
+ample.pid)
+root@dragonos:/opt/tests/benchmark/lmbench# __PC_TICK__ t= mem_free=2046504 cached=1132 dirty=20 writeback=0 slab=14896 nr_dirty=5 nr_writeback=0 nr_file_pages=287
+__PC_TICK__ t= mem_free=2046616 cached=1132 dirty=24 writeback=0 slab=14824 nr_dirty=6 nr_writeback=0 nr_file_pages=288
+__PC_TICK__ t= mem_free=2046616 cached=1132 dirty=24 writeback=0 slab=14824 nr_dirty=6 nr_writeback=0 nr_file_pages=288
+PATH=/tmp/bbin:$PATH sh run.sh --onl
+y ext4_create_delete_files_10k_ops --samples 1 --timeout 120 --warmup 0; run_rc=
+$?; printf '\n__RUN_DONE_1_RC_%s__\n' "$run_rc"
+[lmbench-runner] LMbench benchmark run starting
+===LMBENCH_RUN_BEGIN===
+LMBENCH_META {"suite":"lmbench","suite_version":"3.0-a9","samples":1,"timeout_sec":120,"warmup":0}
+[lmbench-runner] initializing test environment (init.sh)...
+64+0 records in
+64+0 records out
+67108864 bytes (64.0MB) copied, 0.117119 seconds, 546.5MB/s
+__PC_TICK__ t= mem_free=1954212 cached=66696 dirty=65568 writeback=0 slab=41236 nr_dirty=16392 nr_writeback=0 nr_file_pages=16681
+__PC_TICK__ t= mem_free=1961236 cached=66696 dirty=32800 writeback=256 slab=34200 nr_dirty=8200 nr_writeback=64 nr_file_pages=16681
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=1969192 cached=66696 dirty=32 writeback=0 slab=26232 nr_dirty=8 nr_writeback=0 nr_file_pages=16681
+64+0 records in
+64+0 records out
+67108864 bytes (64.0MB) copied, 0.111983 seconds, 571.5MB/s
+__PC_TICK__ t= mem_free=1878052 cached=132232 dirty=65568 writeback=0 slab=51836 nr_dirty=16392 nr_writeback=0 nr_file_pages=33065
+__PC_TICK__ t= mem_free=1878048 cached=132232 dirty=65568 writeback=0 slab=51840 nr_dirty=16392 nr_writeback=0 nr_file_pages=33065
+__PC_TICK__ t= mem_free=1878376 cached=132232 dirty=64032 writeback=0 slab=51512 nr_dirty=15944 nr_writeback=64 nr_file_pages=33065
+__PC_TICK__ t= mem_free=1878644 cached=132232 dirty=61216 writeback=256 slab=51244 nr_dirty=15304 nr_writeback=64 nr_file_pages=33065
+__PC_IFREE__ t= ifree=124593 iused=6479
+__PC_TICK__ t= mem_free=1886496 cached=132232 dirty=26656 writeback=256 slab=43392 nr_dirty=6664 nr_writeback=64 nr_file_pages=33065
+__PC_TICK__ t= mem_free=1892192 cached=132232 dirty=1824 writeback=256 slab=37692 nr_dirty=456 nr_writeback=64 nr_file_pages=33065
+64+0 records in
+64+0 records out
+67108864 bytes (64.0MB) copied, 0.076895 seconds, 832.3MB/s
+64+0 records in
+64+0 records out
+67108864 bytes (64.0MB) copied, 0.212509 seconds, 301.2MB/s
+lmbench test environment initialized
+[lmbench-runner] ENOUGH=50000 (fallback: enough tool returned empty output)
+[lmbench-runner] dispatching ext4_create_delete_files_10k_ops
+[lmbench-runner] loading metadata for ext4_create_delete_files_10k_ops
+[lmbench-runner] RUN  ext4_create_delete_files_10k_ops (samples=1, timeout=120s)
+[lmbench-runner]      ext4_create_delete_files_10k_ops sample 1: no valid numeric result (rc=0)
+LMBENCH_JSON {"name":"ext4_create_delete_files_10k_ops","category":"filesystem","binary":"lat_fs","metric_type":"ops","unit":"ops/sec","bigger_is_better":true,"description":"ext4 create+delete throughput for 10k-byte files via lat_fs","status":"failed","error":"incomplete samples (0/1)","raw_tail":""}
+[lmbench-runner] FAIL ext4_create_delete_files_10k_ops: incomplete samples (0/1)
+---
+LMBENCH_SUMMARY {"total":1,"ok":0,"failed":1,"skipped":0}
+===LMBENCH_RUN_END===
+[lmbench-runner] done: total=1 ok=0 failed=1 skipped=0
+__PC_TICK__ t= mem_free=1762244 cached=119124 dirty=65572 writeback=0 slab=58032 nr_dirty=16393 nr_writeback=0 nr_file_pages=45876
+lmbench test environment cleaned
+benchmark测试完成
+
+__RUN_DONE_1_RC_1__
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; printf '\n__OB
+S_after_1__\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; print
+f '\n__HOST_DONE_obs_after_1__\n'
+
+__OBS_after_1__
+MemTotal:	2069004 kB
+MemFree:	2036928 kB
+Buffers:	0 kB
+Cached:		1220 kB
+SwapTotal:	0 kB
+SwapFree:	0 kB
+Dirty:		32 kB
+Writeback:	0 kB
+Mapped:		892 kB
+Shmem:		28 kB
+Slab:		24164 kB
+SReclaimable:	0 kB
+SUnreclaim:	24164 kB
+Filesystem           1K-blocks      Used Available Use% Mounted on
+ext4                   2024296    298988   1620504  16% /
+ext4                   2024296    298988   1620504  16% /
+tmpfs                  1034500        16   1034484   0% /tmp
+Filesystem              Inodes      Used Available Use% Mounted on
+ext4                    131072      6478    124594   5% /
+ext4                    131072      6478    124594   5% /
+tmpfs                        0         0         0   0% /tmp
+
+__HOST_DONE_obs_after_1__
+root@dragonos:/opt/tests/benchmark/lmbench# cat /tmp/lmbench_run/ext4_create_del
+ete_files_10k_ops.1.rc; head -c 65536 /tmp/lmbench_run/ext4_create_delete_files_
+10k_ops.1.out; printf '\n__HOST_DONE_raw_1__\n'
+0
+
+__HOST_DONE_raw_1__
+root@dragonos:/opt/tests/benchmark/lmbench# __PC_TICK__ t= mem_free=2037244 cached=1220 dirty=32 writeback=0 slab=23936 nr_dirty=8 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037260 cached=1220 dirty=32 writeback=0 slab=23920 nr_dirty=8 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037272 cached=1220 dirty=32 writeback=0 slab=23908 nr_dirty=8 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037280 cached=1220 dirty=32 writeback=0 slab=23900 nr_dirty=8 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037272 cached=1220 dirty=4 writeback=4 slab=23908 nr_dirty=1 nr_writeback=1 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037296 cached=1220 dirty=4 writeback=0 slab=23884 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037292 cached=1220 dirty=4 writeback=0 slab=23888 nr_dirty=1 nr_writeback=0 nr_file_pages=312
+__PC_TICK__ t= mem_free=2037288 cached=1220 dirty=8 writeback=0 slab=23888 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037288 cached=1220 dirty=8 writeback=0 slab=23888 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037284 cached=1220 dirty=8 writeback=0 slab=23892 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037284 cached=1220 dirty=8 writeback=0 slab=23892 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037284 cached=1220 dirty=8 writeback=0 slab=23892 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037284 cached=1220 dirty=8 writeback=0 slab=23892 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037284 cached=1220 dirty=8 writeback=0 slab=23892 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037284 cached=1220 dirty=8 writeback=0 slab=23892 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037276 cached=1220 dirty=8 writeback=0 slab=23900 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037276 cached=1220 dirty=8 writeback=0 slab=23900 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037276 cached=1220 dirty=8 writeback=0 slab=23900 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037276 cached=1220 dirty=8 writeback=0 slab=23900 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037276 cached=1220 dirty=8 writeback=0 slab=23900 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037272 cached=1220 dirty=8 writeback=0 slab=23904 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037272 cached=1220 dirty=8 writeback=0 slab=23904 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037272 cached=1220 dirty=8 writeback=0 slab=23904 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037268 cached=1220 dirty=8 writeback=0 slab=23908 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037272 cached=1220 dirty=8 writeback=0 slab=23904 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037260 cached=1220 dirty=8 writeback=0 slab=23916 nr_dirty=2 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037260 cached=1220 dirty=4 writeback=0 slab=23916 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037260 cached=1220 dirty=4 writeback=0 slab=23916 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037260 cached=1220 dirty=4 writeback=0 slab=23916 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037260 cached=1220 dirty=4 writeback=0 slab=23916 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037248 cached=1220 dirty=4 writeback=0 slab=23928 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037248 cached=1220 dirty=4 writeback=0 slab=23928 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037248 cached=1220 dirty=4 writeback=0 slab=23928 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037244 cached=1220 dirty=4 writeback=0 slab=23932 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037248 cached=1220 dirty=4 writeback=0 slab=23928 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037244 cached=1220 dirty=4 writeback=0 slab=23932 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037244 cached=1220 dirty=4 writeback=0 slab=23932 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037244 cached=1220 dirty=4 writeback=0 slab=23932 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037244 cached=1220 dirty=4 writeback=0 slab=23932 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037240 cached=1220 dirty=4 writeback=0 slab=23936 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037224 cached=1220 dirty=4 writeback=0 slab=23952 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037224 cached=1220 dirty=4 writeback=0 slab=23952 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037224 cached=1220 dirty=4 writeback=0 slab=23952 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037224 cached=1220 dirty=4 writeback=0 slab=23952 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037224 cached=1220 dirty=4 writeback=0 slab=23952 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_IFREE__ t= ifree=124594 iused=6478
+__PC_TICK__ t= mem_free=2037216 cached=1220 dirty=4 writeback=0 slab=23960 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037216 cached=1220 dirty=4 writeback=0 slab=23960 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037216 cached=1220 dirty=4 writeback=0 slab=23960 nr_dirty=1 nr_writeback=0 nr_file_pages=313
+__PC_TICK__ t= mem_free=2037216 cached=1220 dirty=4 writeback=0 slab=23960 nr_dirty=1 nr_writeback=0 nr_file_pages=313

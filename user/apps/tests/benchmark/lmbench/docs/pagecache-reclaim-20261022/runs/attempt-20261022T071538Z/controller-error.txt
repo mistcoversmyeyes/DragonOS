@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/yuming/project_ongoing/DragonOSDev/DragonOS/.worktrees/experiment-lmbench-pagecache-20261022/user/apps/tests/benchmark/lmbench/docs/pagecache-reclaim-20261022/controller.py", line 310, in <module>
+    command(start_cmd, "sampler")
+  File "/home/yuming/project_ongoing/DragonOSDev/DragonOS/.worktrees/experiment-lmbench-pagecache-20261022/user/apps/tests/benchmark/lmbench/docs/pagecache-reclaim-20261022/controller.py", line 214, in command
+    raise RuntimeError("command_timeout_" + tag)
+RuntimeError: command_timeout_sampler

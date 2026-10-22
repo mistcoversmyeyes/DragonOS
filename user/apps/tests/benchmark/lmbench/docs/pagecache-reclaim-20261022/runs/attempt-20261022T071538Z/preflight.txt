@@ -1,0 +1,18 @@
+uname -a; cat /proc/cmdline; printf '\n__HOST_DONE_preflight_a_
+_\n'
+/bin/cat: line 1: syntax error: unexpected ")"
+
+__HOST_DONE_preflight_a__
+root@dragonos:~# cat /proc/mounts; ls -ld /ext4 /tmp; ls -l /opt/tests/benchmark
+/lmbench/run.sh; printf '\n__HOST_DONE_preflight_b__\n'
+/bin/cat: line 1: syntax error: unexpected ")"
+
+__HOST_DONE_preflight_b__
+root@dragonos:~# /bin/busybox sha256sum /opt/tests/benchmark/lmbench/run.sh /opt
+/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh; printf 
+'\n__HOST_DONE_preflight_c__\n'
+0b54f1009708bde44930691d1a74a4f2aaed361e4a910522e07f3fd26b6cb478  /opt/tests/benchmark/lmbench/run.sh
+6bb209e684cfa7e2b4391d174ea78e6ab0602029208d96c903c68d7bf030a55c  /opt/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh
+
+__HOST_DONE_preflight_c__
+root@dragonos:~# 

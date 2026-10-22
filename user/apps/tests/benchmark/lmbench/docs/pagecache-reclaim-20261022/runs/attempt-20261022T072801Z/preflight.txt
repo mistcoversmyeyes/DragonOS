@@ -1,0 +1,30 @@
+root@dragonos:~# PATH=/tmp/bbin:$PATH; uname -a; cat /proc/cmdline; printf '\n__
+HOST_DONE_preflight_a__\n'
+Linux dragonos 6.6.21-dragonos #4-dragonos-0.4.0 Thu Oct 22 07:10:13 UTC 2026 x86_64 GNU/Linux
+console=/dev/hvc0  rw  init=/bin/busybox init AUTO_TEST=none SYSCALL_TEST_DIR=/opt/tests/gvisor DUNITEST_DIR=/opt/tests/dunitest DUNITEST_PATTERN= BENCHMARK_TEST_DIR=/opt/tests/benchmark/lmbench  loglevel=4
+
+__HOST_DONE_preflight_a__
+root@dragonos:~# PATH=/tmp/bbin:$PATH; cat /proc/mounts; ls -ld /ext4 /tmp; ls -
+l /opt/tests/benchmark/lmbench/run.sh; printf '\n__HOST_DONE_preflight_b__\n'
+proc /proc proc rw 0 0
+devtmpfs /dev devtmpfs rw 0 0
+tmpfs /dev/shm tmpfs rw,nosuid,nodev,noexec 0 0
+sysfs /sys sysfs rw 0 0
+cgroup2 /sys/fs/cgroup cgroup2 rw 0 0
+ext4 / ext4 rw,relatime 0 0
+devpts /dev/pts devpts rw 0 0
+tmpfs /tmp tmpfs rw,relatime 0 0
+tmpfs /run tmpfs rw,relatime 0 0
+ls: /ext4: No such file or directory
+drwxrwxrwt    3 root     0                0 Oct 22 15:28 /tmp
+-rwxr-xr-x    1 1000     1000         16314 Oct 22 07:10 /opt/tests/benchmark/lmbench/run.sh
+
+__HOST_DONE_preflight_b__
+root@dragonos:~# /bin/busybox sha256sum /opt/tests/benchmark/lmbench/run.sh /opt
+/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh; printf 
+'\n__HOST_DONE_preflight_c__\n'
+0b54f1009708bde44930691d1a74a4f2aaed361e4a910522e07f3fd26b6cb478  /opt/tests/benchmark/lmbench/run.sh
+6bb209e684cfa7e2b4391d174ea78e6ab0602029208d96c903c68d7bf030a55c  /opt/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh
+
+__HOST_DONE_preflight_c__
+root@dragonos:~# 

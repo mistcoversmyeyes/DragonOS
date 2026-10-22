@@ -1,0 +1,7 @@
+cat /tmp/lmbench_run/ext4_create_del
+ete_files_10k_ops.1.rc; head -c 65536 /tmp/lmbench_run/ext4_create_delete_files_
+10k_ops.1.out; printf '\n__HOST_DONE_raw_1__\n'
+0
+
+__HOST_DONE_raw_1__
+root@dragonos:/opt/tests/benchmark/lmbench# 

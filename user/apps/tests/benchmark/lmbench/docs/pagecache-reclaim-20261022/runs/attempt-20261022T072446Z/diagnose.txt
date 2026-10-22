@@ -1,0 +1,19 @@
+=== diag1: /bin/busybox timeout 0 /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 1k -P 1 /tmp; echo bb_timeout_rc=$? ===
+PATH=/tmp/bbin:$PATH; /bin/busybox t
+imeout 0 /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 1k -P 1 /tmp; echo bb_timeo
+ut_rc=$?; printf '\n__HOST_DONE_diag1__\n'
+1k	216	41010	67835
+bb_timeout_rc=0
+
+__HOST_DONE_diag1__
+
+=== diag2: /bin/busybox mkdir -p /usr/local/bin; /bin/busybox printf '#!/bin/sh\nexec /bin/busybox timeout "$@"\n' > /usr/local/bin/timeout; /bin/busybox chmod 755 /usr/local/bin/timeout; /usr/local/bin/timeout 0 /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 1k -P 1 /tmp; echo wrapper_rc=$? ===
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; /bin/busybox m
+kdir -p /usr/local/bin; /bin/busybox printf '#!/bin/sh\nexec /bin/busybox timeou
+t "$@"\n' > /usr/local/bin/timeout; /bin/busybox chmod 755 /usr/local/bin/timeou
+t; /usr/local/bin/timeout 0 /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 1k -P 1 
+/tmp; echo wrapper_rc=$?; printf '\n__HOST_DONE_diag2__\n'
+1kTerminated
+wrapper_rc=143
+
+__HOST_DONE_diag2__

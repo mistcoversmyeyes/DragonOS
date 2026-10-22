@@ -1,0 +1,14 @@
+{
+  "case": "ext4_create_delete_files_10k_ops",
+  "planned_rounds": 1,
+  "completed_rounds": 0,
+  "ok_rounds": 0,
+  "status": "incomplete",
+  "accel": "kvm",
+  "sample_interval_sec": 1,
+  "drain_seconds": 300,
+  "rounds": [],
+  "error": "[Errno 13] Permission denied",
+  "current_round": 0,
+  "elapsed_sec": 2.4738526410001214
+}

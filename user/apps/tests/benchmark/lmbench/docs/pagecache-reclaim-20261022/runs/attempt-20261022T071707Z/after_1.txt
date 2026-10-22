@@ -1,0 +1,14 @@
+root@dragonos:/opt/tests/benchmark/lmbench# __PC_TICK__ t= mem_free=2046460 cached=1200 dirty=36 writeback=0 slab=14668 nr_dirty=9 nr_writeback=0 nr_file_pages=308
+__PC_TICK__ t= mem_free=2046872 cached=1200 dirty=36 writeback=0 slab=14484 nr_dirty=9 nr_writeback=0 nr_file_pages=308
+__PC_TICK__ t= mem_free=2046868 cached=1200 dirty=36 writeback=0 slab=14488 nr_dirty=9 nr_writeback=0 nr_file_pages=308
+__PC_TICK__ t= mem_free=2046868 cached=1200 dirty=36 writeback=0 slab=14488 nr_dirty=9 nr_writeback=0 nr_file_pages=308
+printf '\n__OBS_after_1__\n'; cat /p
+roc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; printf __PC_TICK__ t= mem_free=2046864 cached=1200 dirty=40 writeback=0 slab=14488 nr_dirty=10 nr_writeback=0 nr_file_pages=309
+'\n__HOST_DONE_obs_a
+fter_1__\n'
+
+__OBS_after_1__
+/bin/cat: line 1: syntax error: unexpected ")"
+
+__HOST_DONE_obs_after_1__
+root@dragonos:/opt/tests/benchmark/lmbench# __PC_TICK__ t= mem_free=2046860 cached=1200 dirty=40 writeback=0 slab=14492 nr_dirty=10 nr_writeback=0 nr_file_pages=309

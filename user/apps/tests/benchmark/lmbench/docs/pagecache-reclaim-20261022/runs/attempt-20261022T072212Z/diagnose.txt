@@ -1,0 +1,53 @@
+=== diag1: ls -ld /ext4; /bin/busybox touch /ext4/__probe && echo probe_ok || echo probe_fail; /bin/busybox rm -f /ext4/__probe ===
+PATH=/tmp/bbin:$PATH; ls -ld /ext4; 
+/bin/busybox touch /ext4/__probe && echo probe_ok || echo probe_fail; /bin/busyb
+ox rm -f /ext4/__probe; printf '\n__HOST_DONE_diag1__\n'
+drwxr-xr-x    2 root     0             4096 Jan  1  1970 /ext4
+probe_ok
+
+__HOST_DONE_diag1__
+root@dragonos:/opt/tests/benchmark/lmbench# 
+=== diag2: /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 10k -P 1 /ext4; echo lat_rc=$? ===
+PATH=/tmp/bbin:$PATH; /lib/lmbench/b
+in/x86_64-linux-gnu/lat_fs -s 10k -P 1 /ext4; echo lat_rc=$?; printf '\n__HOST_D
+ONE_diag2__\n'
+10k	46561	20199	16518
+lat_rc=0
+
+__HOST_DONE_diag2__
+=== diag3: TMPDIR=/ext4 /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 10k -P 1 /ext4; echo lat_tmpdir_rc=$? ===
+
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; TMPDIR=/ext4 /
+lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 10k -P 1 /ext4; echo lat_tmpdir_rc=$?
+; printf '\n__HOST_DONE_diag3__\n'
+10k	4742	1448	995
+lat_tmpdir_rc=0
+
+__HOST_DONE_diag3__
+
+=== diag4: /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -s 1k -P 1 /tmp; echo lat_tmp_rc=$? ===
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; /lib/lmbench/b
+in/x86_64-linux-gnu/lat_fs -s 1k -P 1 /tmp; echo lat_tmp_rc=$?; printf '\n__HOST
+_DONE_diag4__\n'
+1k	4401	4346	4745
+lat_tmp_rc=0
+
+__HOST_DONE_diag4__
+
+=== diag5: /lib/lmbench/bin/x86_64-linux-gnu/enough; echo enough_rc=$? ===
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; /lib/lmbench/b
+in/x86_64-linux-gnu/enough; echo enough_rc=$?; printf '\n__HOST_DONE_diag5__\n'
+100000
+enough_rc=0
+
+__HOST_DONE_diag5__
+
+=== diag6: ls -l /lib/lmbench/bin/x86_64-linux-gnu/lat_fs; /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -h; echo help_rc=$? ===
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; ls -l /lib/lmb
+ench/bin/x86_64-linux-gnu/lat_fs; /lib/lmbench/bin/x86_64-linux-gnu/lat_fs -h; e
+cho help_rc=$?; printf '\n__HOST_DONE_diag6__\n'
+-rwxr-xr-x    1 1000     1000         43216 Oct 22 07:10 /lib/lmbench/bin/x86_64-linux-gnu/lat_fs
+Usage: /usr/lib/lmbench/bin/x86_64-linux-gnu/lat_fs [-s <file size>] [-n <max files per dir>] [-P <parallelism>] [-W <warmup>] [-N <repetitions>] [<dir>]
+help_rc=255
+
+__HOST_DONE_diag6__

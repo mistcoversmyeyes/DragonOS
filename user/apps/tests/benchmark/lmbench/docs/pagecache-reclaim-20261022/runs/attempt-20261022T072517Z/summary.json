@@ -1,0 +1,33 @@
+{
+  "case": "ext4_create_delete_files_10k_ops",
+  "planned_rounds": 1,
+  "completed_rounds": 1,
+  "ok_rounds": 0,
+  "status": "running",
+  "accel": "kvm",
+  "sample_interval_sec": 1,
+  "drain_seconds": 300,
+  "rounds": [
+    {
+      "round": 1,
+      "rc": 1,
+      "ok": false,
+      "duration_sec": 17.9977984280049,
+      "metrics": [
+        {
+          "name": "ext4_create_delete_files_10k_ops",
+          "category": "filesystem",
+          "binary": "lat_fs",
+          "metric_type": "ops",
+          "unit": "ops/sec",
+          "bigger_is_better": true,
+          "description": "ext4 create+delete throughput for 10k-byte files via lat_fs",
+          "status": "failed",
+          "error": "incomplete samples (0/1)",
+          "raw_tail": "=== Running ext4_create_delete_files_10k_ops test === 10kTerminated"
+        }
+      ]
+    }
+  ],
+  "elapsed_sec": 112.91928163500415
+}

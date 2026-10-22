@@ -1,0 +1,20 @@
+{"wall_time": "2026-10-22T07:17:08.430+00:00", "elapsed_sec": 1.074, "kind": "launch", "launcher_pid": 1488865, "socket": "/tmp/pc-exp-dq_jhyr3/console.sock"}
+{"wall_time": "2026-10-22T07:17:09.362+00:00", "elapsed_sec": 2.006, "kind": "command", "command": "stty -echo; printf '\\n__HOST_DONE_echo__\\n'"}
+{"wall_time": "2026-10-22T07:17:09.422+00:00", "elapsed_sec": 2.066, "kind": "command", "command": "uname -a; cat /proc/cmdline; printf '\\n__HOST_DONE_preflight_a__\\n'"}
+{"wall_time": "2026-10-22T07:17:09.493+00:00", "elapsed_sec": 2.137, "kind": "command", "command": "cat /proc/mounts; ls -ld /ext4 /tmp; ls -l /opt/tests/benchmark/lmbench/run.sh; printf '\\n__HOST_DONE_preflight_b__\\n'"}
+{"wall_time": "2026-10-22T07:17:09.574+00:00", "elapsed_sec": 2.218, "kind": "command", "command": "/bin/busybox sha256sum /opt/tests/benchmark/lmbench/run.sh /opt/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh; printf '\\n__HOST_DONE_preflight_c__\\n'"}
+{"wall_time": "2026-10-22T07:17:09.665+00:00", "elapsed_sec": 2.309, "kind": "command", "command": "mkdir -p /ext4; cd /opt/tests/benchmark/lmbench; printf '\\n__HOST_DONE_cd__\\n'"}
+{"wall_time": "2026-10-22T07:17:09.735+00:00", "elapsed_sec": 2.379, "kind": "snapshot_start", "label": "baseline"}
+{"wall_time": "2026-10-22T07:17:09.735+00:00", "elapsed_sec": 2.379, "kind": "command", "command": "printf '\\n__OBS_baseline__\\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; printf '\\n__HOST_DONE_obs_baseline__\\n'"}
+{"wall_time": "2026-10-22T07:17:09.816+00:00", "elapsed_sec": 2.46, "kind": "snapshot", "label": "baseline"}
+{"wall_time": "2026-10-22T07:17:09.816+00:00", "elapsed_sec": 2.46, "kind": "boot_ready"}
+{"wall_time": "2026-10-22T07:17:09.816+00:00", "elapsed_sec": 2.46, "kind": "command", "command": "(sh -c 'i=0; while :; do i=$((i+1)); read up rest </proc/uptime; now=${up%.*}; mf=; ca=; di=; wb=; sl=; while read k v rest; do case \"$k\" in MemFree:) mf=$v;; Cached:) ca=$v;; Dirty:) di=$v;; Writeback:) wb=$v;; Slab:) sl=$v;; esac; done </proc/meminfo; nd=; nw=; nf=; while read k v rest; do case \"$k\" in nr_dirty) nd=$v;; nr_writeback) nw=$v;; nr_file_pages) nf=$v;; esac; done </proc/vmstat; print"}
+{"wall_time": "2026-10-22T07:17:12.048+00:00", "elapsed_sec": 4.692, "kind": "run_start", "round": 1}
+{"wall_time": "2026-10-22T07:17:12.048+00:00", "elapsed_sec": 4.693, "kind": "command", "command": "sh run.sh --only ext4_create_delete_files_10k_ops --samples 1 --timeout 120 --warmup 0; run_rc=$?; printf '\\n__RUN_DONE_1_RC_%s__\\n' \"$run_rc\""}
+{"wall_time": "2026-10-22T07:17:12.142+00:00", "elapsed_sec": 4.786, "kind": "run_end", "round": 1, "rc": 1, "ok": false, "duration_sec": 0.09332824100420112, "metrics": []}
+{"wall_time": "2026-10-22T07:17:12.142+00:00", "elapsed_sec": 4.786, "kind": "snapshot_start", "label": "after_1"}
+{"wall_time": "2026-10-22T07:17:12.142+00:00", "elapsed_sec": 4.786, "kind": "command", "command": "printf '\\n__OBS_after_1__\\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; printf '\\n__HOST_DONE_obs_after_1__\\n'"}
+{"wall_time": "2026-10-22T07:17:12.223+00:00", "elapsed_sec": 4.867, "kind": "snapshot", "label": "after_1"}
+{"wall_time": "2026-10-22T07:17:12.223+00:00", "elapsed_sec": 4.867, "kind": "command", "command": "cat /tmp/lmbench_run/ext4_create_delete_files_10k_ops.1.rc; head -c 65536 /tmp/lmbench_run/ext4_create_delete_files_10k_ops.1.out; printf '\\n__HOST_DONE_raw_1__\\n'"}
+{"wall_time": "2026-10-22T07:17:12.314+00:00", "elapsed_sec": 4.958, "kind": "drain_start", "seconds": 300}
+{"wall_time": "2026-10-22T07:18:50.153+00:00", "elapsed_sec": 102.797, "kind": "qemu_terminated", "pid": 1488907}

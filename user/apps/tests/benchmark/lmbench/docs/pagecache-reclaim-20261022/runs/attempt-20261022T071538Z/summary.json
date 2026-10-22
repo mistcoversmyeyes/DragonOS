@@ -1,0 +1,14 @@
+{
+  "case": "ext4_create_delete_files_10k_ops",
+  "planned_rounds": 1,
+  "completed_rounds": 0,
+  "ok_rounds": 0,
+  "status": "incomplete",
+  "accel": "kvm",
+  "sample_interval_sec": 1,
+  "drain_seconds": 300,
+  "rounds": [],
+  "error": "command_timeout_sampler",
+  "current_round": 0,
+  "elapsed_sec": 62.74125484900287
+}

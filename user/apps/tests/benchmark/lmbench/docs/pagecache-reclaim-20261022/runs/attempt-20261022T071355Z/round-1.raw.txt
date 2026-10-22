@@ -1,0 +1,7 @@
+root@dragonos:/opt/tests/benchmark/lmbench# cat /tmp/lmbench_run/ext4_create_del
+ete_files_10k_ops.1.rc; hea__PC_TICK__ t= mem_free=2046580 cached=1200 dirty=40 writeback=0 slab=14628 nr_dirty=10 nr_writeback=0 nr_file_pages=309
+d -c 65536 /tmp/lmbench_run/ext4_create_delete_files_
+10k_ops.1.out; printf '\n__HOST_DONE_raw_1__\n'
+/bin/cat: line 1: syntax error: unexpected ")"
+
+__HOST_DONE_raw_1__

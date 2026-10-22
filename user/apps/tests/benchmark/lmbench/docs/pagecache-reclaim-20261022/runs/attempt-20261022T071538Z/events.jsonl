@@ -1,0 +1,13 @@
+{"wall_time": "2026-10-22T07:15:39.570+00:00", "elapsed_sec": 1.112, "kind": "launch", "launcher_pid": 1450714, "socket": "/tmp/pc-exp-p7733nq7/console.sock"}
+{"wall_time": "2026-10-22T07:15:40.508+00:00", "elapsed_sec": 2.05, "kind": "command", "command": "stty -echo; printf '\\n__HOST_DONE_echo__\\n'"}
+{"wall_time": "2026-10-22T07:15:40.568+00:00", "elapsed_sec": 2.11, "kind": "command", "command": "uname -a; cat /proc/cmdline; printf '\\n__HOST_DONE_preflight_a__\\n'"}
+{"wall_time": "2026-10-22T07:15:40.639+00:00", "elapsed_sec": 2.181, "kind": "command", "command": "cat /proc/mounts; ls -ld /ext4 /tmp; ls -l /opt/tests/benchmark/lmbench/run.sh; printf '\\n__HOST_DONE_preflight_b__\\n'"}
+{"wall_time": "2026-10-22T07:15:40.720+00:00", "elapsed_sec": 2.262, "kind": "command", "command": "/bin/busybox sha256sum /opt/tests/benchmark/lmbench/run.sh /opt/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh; printf '\\n__HOST_DONE_preflight_c__\\n'"}
+{"wall_time": "2026-10-22T07:15:40.811+00:00", "elapsed_sec": 2.353, "kind": "command", "command": "mkdir -p /ext4; cd /opt/tests/benchmark/lmbench; printf '\\n__HOST_DONE_cd__\\n'"}
+{"wall_time": "2026-10-22T07:15:40.881+00:00", "elapsed_sec": 2.423, "kind": "snapshot_start", "label": "baseline"}
+{"wall_time": "2026-10-22T07:15:40.881+00:00", "elapsed_sec": 2.423, "kind": "command", "command": "printf '\\n__OBS_baseline__\\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; printf '\\n__HOST_DONE_obs_baseline__\\n'"}
+{"wall_time": "2026-10-22T07:15:40.962+00:00", "elapsed_sec": 2.504, "kind": "snapshot", "label": "baseline"}
+{"wall_time": "2026-10-22T07:15:40.962+00:00", "elapsed_sec": 2.504, "kind": "boot_ready"}
+{"wall_time": "2026-10-22T07:15:40.962+00:00", "elapsed_sec": 2.504, "kind": "command", "command": "(sh -c 'i=0; while :; do i=$((i+1)); read up rest </proc/uptime; now=${up%.*}; mf=; ca=; di=; wb=; sl=; while read k v rest; do case \"$k\" in MemFree:) mf=$v;; Cached:) ca=$v;; Dirty:) di=$v;; Writeback:) wb=$v;; Slab:) sl=$v;; esac; done </proc/meminfo; nd=; nw=; nf=; while read k v rest; do case \"$k\" in nr_dirty) nd=$v;; nr_writeback) nw=$v;; nr_file_pages) nf=$v;; esac; done </proc/vmstat; print"}
+{"wall_time": "2026-10-22T07:16:41.197+00:00", "elapsed_sec": 62.739, "kind": "failure", "reason": "command_timeout_sampler", "round": 0}
+{"wall_time": "2026-10-22T07:16:41.230+00:00", "elapsed_sec": 62.772, "kind": "qemu_terminated", "pid": 1450756}
