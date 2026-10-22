@@ -149,3 +149,40 @@ SKIP_GRUB=1 make write_diskimage
 | IFree 速率 | 3.143 /s | **6.403 /s** |
 
 32 permit 仍与 permit 数线性增长，说明 4 个 `pagecache-wb-*` worker 在这个区间还不是限制，当前仍然是“每 5 秒能启动多少个 permit-holding runner”在决定吞吐。下一步测 permit=64；若继续翻倍，继续提高预算，若平台化，则到达 worker/实际 I/O 时长限制。
+
+## 结论模型（2026-10-22）
+
+现有采样点：
+
+```text
+(MAX_RECLAIMER_RUNNERS, ASYNC_WRITEBACK_BATCHES)
+= (2,8) (4,8) (8,8) (16,8) (16,16) (32,32)
+```
+
+对 10 KiB 小文件，在 `ext4_create_delete_files_10k_ops`、单轮、2 vCPU / 2 GiB、静置回收阶段，实测符合：
+
+```text
+inode_reclaim_speed ≈ min(MAX_RECLAIMER_RUNNERS, ASYNC_WRITEBACK_BATCHES) / T
+Dirty 下降速度 ≈ 12 KiB × inode_reclaim_speed
+T ≈ 5.1 s（后台回收派发周期）
+```
+
+拟合对照：
+
+| (runner, permit) | 模型 min(runner,permit)/5.1 | 实测 IFree/s |
+| --- | ---: | ---: |
+| (2,8) | 0.392 | 0.397 |
+| (4,8) | 0.784 | 0.767 |
+| (8,8) | 1.569 | 1.573 |
+| (16,8) | 1.569 | 1.540 |
+| (16,16) | 3.137 | 3.143 |
+| (32,32) | 6.275 | 6.403 |
+
+解释：
+
+- 每 5.1 秒一轮派发；每轮最多处理 `min(runner, permit)` 个 PageCache runner。
+- 本负载中一个 10 KiB 文件约 3 个 PageCache 页，因此一个 runner 对应一个文件、12 KiB Dirty、1 个 inode。
+- runner 超过 permit 不会提速；permit 翻倍会把每轮处理量翻倍。
+- 到 permit=32 为止，4 个 `pagecache-wb-*` worker 尚未成为限制；32/32 同时改了两个变量，不能单独归因，但与前两点一致。
+
+适用边界：只覆盖该小文件负载与当前镜像/参数；尚未覆盖大文件、持续重 I/O、多文件系统或多轮长时间负载。继续提高 32→64 是否继续线性，尚未测量。
