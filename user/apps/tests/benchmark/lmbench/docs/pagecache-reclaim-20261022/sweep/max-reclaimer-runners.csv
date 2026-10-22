@@ -1,0 +1,5 @@
+max_reclaimer_runners,run_id,ifree_rate_per_sec,modal_dirty_step_kib,files_per_step,median_step_interval_sec,modal_step_rate_files_per_sec
+2,attempt-20261022T093212Z,0.397,24,2,5.10,0.392
+4,attempt-20261022T092342Z,0.767,48,4,5.10,0.784
+8,attempt-20261022T072801Z,1.573,96,8,5.11,1.566
+16,attempt-20261022T085646Z,1.540,96,8,5.17,1.547

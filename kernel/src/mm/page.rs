@@ -1968,7 +1968,7 @@ impl PageReclaimer {
     }
 
     fn flush_dirty_pages_snapshot(pages: Vec<Arc<Page>>) {
-        const MAX_RECLAIMER_RUNNERS: usize = 8;
+        const MAX_RECLAIMER_RUNNERS: usize = 2;
         const MAX_RECLAIMER_PAGES_PER_RUN: usize = 512;
         let mut scheduled_runners = 0;
         for page in pages {

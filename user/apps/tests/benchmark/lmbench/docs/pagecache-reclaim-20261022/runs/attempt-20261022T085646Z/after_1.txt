@@ -1,0 +1,29 @@
+
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; printf '\n__OB
+S_after_1__\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; print
+f '\n__HOST_DONE_obs_after_1__\n'
+
+__OBS_after_1__
+MemTotal:	2069004 kB
+MemFree:	1877900 kB
+Buffers:	0 kB
+Cached:		69684 kB
+SwapTotal:	0 kB
+SwapFree:	0 kB
+Dirty:		67608 kB
+Writeback:	0 kB
+Mapped:		924 kB
+Shmem:		32 kB
+Slab:		114724 kB
+SReclaimable:	0 kB
+SUnreclaim:	114724 kB
+Filesystem           1K-blocks      Used Available Use% Mounted on
+ext4                   2024296    298992   1620500  16% /
+ext4                   2024296    298992   1620500  16% /
+tmpfs                  1034500        20   1034480   0% /tmp
+Filesystem              Inodes      Used Available Use% Mounted on
+ext4                    131072     12110    118962   9% /
+ext4                    131072     12110    118962   9% /
+tmpfs                        0         0         0   0% /tmp
+
+__HOST_DONE_obs_after_1__

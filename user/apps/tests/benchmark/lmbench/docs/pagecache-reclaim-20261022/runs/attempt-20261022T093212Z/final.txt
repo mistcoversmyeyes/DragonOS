@@ -1,0 +1,28 @@
+PATH=/tmp/bbin:$PATH; printf '\n__OB
+S_final__\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; printf 
+'\n__HOST_DONE_obs_final__\n'
+
+__OBS_final__
+MemTotal:	2069004 kB
+MemFree:	1867068 kB
+Buffers:	0 kB
+Cached:		73944 kB
+SwapTotal:	0 kB
+SwapFree:	0 kB
+Dirty:		71880 kB
+Writeback:	0 kB
+Mapped:		804 kB
+Shmem:		44 kB
+Slab:		121444 kB
+SReclaimable:	0 kB
+SUnreclaim:	121444 kB
+Filesystem           1K-blocks      Used Available Use% Mounted on
+ext4                   2024296    298992   1620500  16% /
+ext4                   2024296    298992   1620500  16% /
+tmpfs                  1034500        32   1034468   0% /tmp
+Filesystem              Inodes      Used Available Use% Mounted on
+ext4                    131072     12465    118607  10% /
+ext4                    131072     12465    118607  10% /
+tmpfs                        0         0         0   0% /tmp
+
+__HOST_DONE_obs_final__

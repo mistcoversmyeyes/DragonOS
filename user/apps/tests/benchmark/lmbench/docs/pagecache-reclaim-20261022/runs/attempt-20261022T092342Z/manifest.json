@@ -1,0 +1,16 @@
+{
+  "experiment": "pagecache-reclaim-20261022",
+  "case": "ext4_create_delete_files_10k_ops",
+  "runner_command": "sh run.sh --only ext4_create_delete_files_10k_ops --samples 1 --timeout 120 --warmup 0",
+  "accel": "kvm",
+  "cpus": 2,
+  "memory": "2G",
+  "snapshot_disk": true,
+  "sample_interval_sec": 1,
+  "drain_seconds": 300,
+  "kernel_sha256": "53d1404a1d1861ff4a4c1b8c8023fad9b6ee419aa54e9c6fa5e93be227d64866",
+  "base_disk_sha256": "b570daeb5519973355f8ea814b980991a4cc0fb5f20e079c458512ad2d18e8a8",
+  "runner_sha256": "0b54f1009708bde44930691d1a74a4f2aaed361e4a910522e07f3fd26b6cb478",
+  "git_head": "15e1841e7e3271b70aa47d10fbc3d5fcb61d0c16",
+  "git_dirty": "M kernel/src/mm/page.rs\n?? user/apps/tests/benchmark/lmbench/docs/pagecache-reclaim-20261022/runs/attempt-20261022T092342Z/"
+}

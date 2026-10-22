@@ -75,3 +75,41 @@ SKIP_GRUB=1 make write_diskimage
 - 静置结束时仍有 95420 KiB 脏页积压。按本次观测速率，自然排空约需 83 分钟。
 
 本轮数据支持：末次 unlink 后的自然回收速率由“每 5 秒一轮、每轮最多 8 个 cache runner”的派发节奏限制；单个文件的磁盘写回并不是持续占满的瓶颈。该结论只覆盖本次源码、镜像和运行参数，后续仍需用单变量消融确认派发上限与 permit 上限哪一个先饱和。
+
+## 2026-10-22 派发上限 8 → 16 对照
+
+修改：`kernel/src/mm/page.rs` 中 `MAX_RECLAIMER_RUNNERS` 从 8 改为 16；`AsyncWritebackPermit` 上限保持为 `PAGECACHE_IO_WORKERS * 2 = 8`，其他不变。
+
+运行目录：`runs/attempt-20261022T085646Z`。Runner `rc=0`，1512 ops/s，样本耗时 28.01 秒。
+
+| 指标（300 秒静置） | 8 runner | 16 runner |
+| --- | ---: | ---: |
+| Dirty 下降 | 5732 KiB | 5584 KiB |
+| Dirty 速率 | 19.11 KiB/s（1.59 文件/s） | 18.61 KiB/s（1.55 文件/s） |
+| 主台阶 | 96 KiB × 55 | 96 KiB × 57 |
+| 台阶间隔中位数 | 5.11 s | 5.17 s |
+| IFree 增量 | +472（1.57/s） | +462（1.54/s） |
+
+把每轮派发上限翻倍后，静置阶段的脏页与 inode 回收速率没有上升，主台阶仍是 8 个文件 / 5 秒。因此在当前配置下，`MAX_RECLAIMER_RUNNERS=8` 不是先饱和的约束；瓶颈位于其后 8 个并发上限，候选是全局 `AsyncWritebackPermit`（4 IO workers × 2）或实际写回时长。
+
+为绘制 `MAX_RECLAIMER_RUNNERS × inode_reclaim_speed` 曲线，最小扫点为 **2 / 4 / 8 / 16**：8 以下应检验线性区，8 与 16 已证明平台区。随后用 16 runner + 16 permit 的单项对照区分 permit 与 IO worker 数量。
+
+## 扫点：MAX_RECLAIMER_RUNNERS × inode 回收速度
+
+固定 `AsyncWritebackPermit=8`，只改变 `MAX_RECLAIMER_RUNNERS`。每轮均重新编译内核，使用相同镜像和 300 秒静置窗。
+
+| MAX_RECLAIMER_RUNNERS | 主台阶 | 台阶间隔 | 台阶推算 | IFree 实测 | 运行目录 |
+| ---: | ---: | ---: | ---: | ---: | --- |
+| 2 | 24 KiB（2 文件） | 5.10 s | 0.392 文件/s | **0.397 /s** | `attempt-20261022T093212Z` |
+| 4 | 48 KiB（4 文件） | 5.10 s | 0.784 文件/s | **0.767 /s** | `attempt-20261022T092342Z` |
+| 8 | 96 KiB（8 文件） | 5.11 s | 1.566 文件/s | **1.573 /s** | `attempt-20261022T072801Z` |
+| 16 | 96 KiB（8 文件） | 5.17 s | 1.547 文件/s | **1.540 /s** | `attempt-20261022T085646Z` |
+
+汇总数据：[`sweep/max-reclaimer-runners.csv`](sweep/max-reclaimer-runners.csv)。图像：[PNG](sweep/max-reclaimer-runners.png) / [SVG](sweep/max-reclaimer-runners.svg)。
+
+2 → 4 → 8 基本按 `N / 5 秒` 线性增长；8 → 16 不再增长。结合代码，8 正好是 `AsyncWritebackPermit = PAGECACHE_IO_WORKERS × 2 = 8` 的并发上限，因此当前先饱和的是写回并发，而不是 `MAX_RECLAIMER_RUNNERS` 本身。
+
+口径说明：
+
+- 以静置阶段的 **IFree/s** 和“恰好 24/48/96 KiB 的主台阶”作为可比指标；N=4 的总 Dirty 下降混入一次 51 MiB 收尾释放，不能直接用总 Dirty 差值算速率。
+- Runner 报告的 `lat_fs` ops/s 在各轮为 2558 / 783 / 1512 / 1070，受自动校准与运行状态影响，不是本实验的处理变量指标。
