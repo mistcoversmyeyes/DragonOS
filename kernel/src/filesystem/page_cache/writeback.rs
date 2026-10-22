@@ -9,8 +9,8 @@ use super::{
 use crate::libs::resource_wait::{ResourceMutex, ResourceMutexGuard};
 
 static PAGE_CACHE_WRITEBACK_TAG_EPOCH: AtomicU64 = AtomicU64::new(1);
-const MAX_ASYNC_WRITEBACK_BATCHES: usize = PAGECACHE_IO_WORKERS * 2;
-pub(crate) const DOMAIN_WRITEBACK_WINDOW: usize = MAX_ASYNC_WRITEBACK_BATCHES;
+const MAX_ASYNC_WRITEBACK_BATCHES: usize = PAGECACHE_IO_WORKERS * 4;
+pub(crate) const DOMAIN_WRITEBACK_WINDOW: usize = PAGECACHE_IO_WORKERS * 2;
 
 /// A frozen range must survive a partially failed start: earlier batches may
 /// already be owned by workers and still need draining by a domain sync.

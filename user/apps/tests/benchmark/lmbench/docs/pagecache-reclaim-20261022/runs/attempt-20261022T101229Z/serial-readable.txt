@@ -1,0 +1,671 @@
+[rcS] Running system init script...
+
+ ____                                      ___   ____ 
+|  _ \  _ __   __ _   __ _   ___   _ __   / _ \ / ___| 
+| | | || '__| / _` | / _` | / _ \ | '_ \ | | | |\___ \  
+| |_| || |   | (_| || (_| || (_) || | | || |_| | ___) |
+|____/ |_|    \__,_| \__, | \___/ |_| |_| \___/ |____/ 
+                     |___/     
+ DragonOS - Lightweight Cloud-Native Kernel
+ Copyright: DragonOS Community. 2022-2026, All rights reserved.
+ Version: #8-dragonos-0.4.0 Thu Oct 22 10:10:56 UTC 2026
+ 
+You can visit the project via:
+
+    Official Website: https://DragonOS.org
+    GitHub: https://github.com/DragonOS-Community/DragonOS
+
+ Maintainer: longjin <longjin@DragonOS.org>
+ Get contact with the community: <contact@DragonOS.org>
+
+ Welcome to join our development community on GitHub!
+
+/bin/mount: line 1: syntax error: unexpected ")"
+/bin/mount: line 1: syntax error: unexpected ")"
+[rcS] apt detected, switching Ubuntu 24.04 apt sources to USTC...
+/bin/mkdir: line 1: syntax error: unexpected ")"
+/bin/cat: line 1: syntax error: unexpected ")"
+
+Please press Enter to activate this console. root@dragonos:~# stty -echo; printf '\n__HOST_DONE_echo__\n'
+/bin/stty: line 1: syntax error: unexpected word (expecting ")")
+
+__HOST_DONE_echo__
+root@dragonos:~# /bin/busybox mkdir -p /tmp/bbin; for a in $(/bin/busybox --list
+); do /bin/busybox ln -sf /bin/busybox /tmp/bbin/$a 2>/dev/null; done; printf '\
+n__HOST_DONE_busybox_setup__\n'
+
+__HOST_DONE_busybox_setup__
+root@dragonos:~# /bin/busybox mkdir -p /usr/local/bin; /bin/busybox printf '%s\n
+' '#!/bin/busybox sh' 'if [ "$1" = 0 ]; then shift; exec /bin/busybox timeout 86
+400 "$@"; fi' 'exec /bin/busybox timeout "$@"' > /usr/local/bin/timeout; /bin/bu
+sybox chmod 755 /usr/local/bin/timeout; printf '\n__HOST_DONE_timeout_wrapper__\
+n'
+
+__HOST_DONE_timeout_wrapper__
+root@dragonos:~# PATH=/tmp/bbin:$PATH; uname -a; cat /proc/cmdline; printf '\n__
+HOST_DONE_preflight_a__\n'
+Linux dragonos 6.6.21-dragonos #8-dragonos-0.4.0 Thu Oct 22 10:10:56 UTC 2026 x86_64 GNU/Linux
+console=/dev/hvc0  rw  init=/bin/busybox init AUTO_TEST=none SYSCALL_TEST_DIR=/opt/tests/gvisor DUNITEST_DIR=/opt/tests/dunitest DUNITEST_PATTERN= BENCHMARK_TEST_DIR=/opt/tests/benchmark/lmbench  loglevel=4
+
+__HOST_DONE_preflight_a__
+root@dragonos:~# PATH=/tmp/bbin:$PATH; cat /proc/mounts; ls -ld /ext4 /tmp; ls -
+l /opt/tests/benchmark/lmbench/run.sh; printf '\n__HOST_DONE_preflight_b__\n'
+proc /proc proc rw 0 0
+devtmpfs /dev devtmpfs rw 0 0
+tmpfs /dev/shm tmpfs rw,nosuid,nodev,noexec 0 0
+sysfs /sys sysfs rw 0 0
+cgroup2 /sys/fs/cgroup cgroup2 rw 0 0
+ext4 / ext4 rw,relatime 0 0
+devpts /dev/pts devpts rw 0 0
+tmpfs /tmp tmpfs rw,relatime 0 0
+tmpfs /run tmpfs rw,relatime 0 0
+ls: /ext4: No such file or directory
+drwxrwxrwt    3 root     0                0 Oct 22 18:12 /tmp
+-rwxr-xr-x    1 1000     1000         16314 Oct 22 07:10 /opt/tests/benchmark/lmbench/run.sh
+
+__HOST_DONE_preflight_b__
+root@dragonos:~# /bin/busybox sha256sum /opt/tests/benchmark/lmbench/run.sh /opt
+/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh; printf 
+'\n__HOST_DONE_preflight_c__\n'
+0b54f1009708bde44930691d1a74a4f2aaed361e4a910522e07f3fd26b6cb478  /opt/tests/benchmark/lmbench/run.sh
+6bb209e684cfa7e2b4391d174ea78e6ab0602029208d96c903c68d7bf030a55c  /opt/tests/benchmark/lmbench/test_cases/ext4_create_delete_files_10k_ops.sh
+
+__HOST_DONE_preflight_c__
+root@dragonos:~# PATH=/tmp/bbin:$PATH; mkdir -p /ext4; cd /opt/tests/benchmark/l
+mbench; printf '\n__HOST_DONE_cd__\n'
+
+__HOST_DONE_cd__
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; printf '\n__OB
+S_baseline__\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; prin
+tf '\n__HOST_DONE_obs_baseline__\n'
+
+__OBS_baseline__
+MemTotal:	2069004 kB
+MemFree:	2046952 kB
+Buffers:	0 kB
+Cached:		1128 kB
+SwapTotal:	0 kB
+SwapFree:	0 kB
+Dirty:		16 kB
+Writeback:	0 kB
+Mapped:		736 kB
+Shmem:		12 kB
+Slab:		14636 kB
+SReclaimable:	0 kB
+SUnreclaim:	14636 kB
+Filesystem           1K-blocks      Used Available Use% Mounted on
+ext4                   2024296    298988   1620504  16% /
+ext4                   2024296    298988   1620504  16% /
+tmpfs                  1034500         0   1034500   0% /tmp
+Filesystem              Inodes      Used Available Use% Mounted on
+ext4                    131072      6478    124594   5% /
+ext4                    131072      6478    124594   5% /
+tmpfs                        0         0         0   0% /tmp
+
+__HOST_DONE_obs_baseline__
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; (sh -c 'i=0; w
+hile :; do i=$((i+1)); read up rest </proc/uptime; now=${up%.*}; mf=; ca=; di=; 
+wb=; sl=; while read k v rest; do case "$k" in MemFree:) mf=$v;; Cached:) ca=$v;
+; Dirty:) di=$v;; Writeback:) wb=$v;; Slab:) sl=$v;; esac; done </proc/meminfo; 
+nd=; nw=; nf=; while read k v rest; do case "$k" in nr_dirty) nd=$v;; nr_writeba
+ck) nw=$v;; nr_file_pages) nf=$v;; esac; done </proc/vmstat; printf "__PC_TICK__
+ t=%s mem_free=%s cached=%s dirty=%s writeback=%s slab=%s nr_dirty=%s nr_writeba
+ck=%s nr_file_pages=%s\n" "$now" "$mf" "$ca" "$di" "$wb" "$sl" "$nd" "$nw" "$nf"
+; if [ $((i % 5)) -eq 0 ]; then df -i /ext4 | tail -n 1 | while read fs blocks u
+sed avail cap mnt; do printf "__PC_IFREE__ t=%s ifree=%s iused=%s\n" "$now" "$av
+ail" "$used"; done; fi; sleep 1; done' 2>/tmp/pc-sample.err & echo $! >/tmp/pc-s
+ample.pid)
+root@dragonos:/opt/tests/benchmark/lmbench# __PC_TICK__ t= mem_free=2046556 cached=1136 dirty=20 writeback=0 slab=14840 nr_dirty=5 nr_writeback=0 nr_file_pages=288
+__PC_TICK__ t= mem_free=2046672 cached=1136 dirty=24 writeback=0 slab=14764 nr_dirty=6 nr_writeback=0 nr_file_pages=289
+__PC_TICK__ t= mem_free=2046668 cached=1136 dirty=24 writeback=0 slab=14768 nr_dirty=6 nr_writeback=0 nr_file_pages=289
+PATH=/tmp/bbin:$PATH sh run.sh --onl
+y ext4_create_delete_files_10k_ops --samples 1 --timeout 120 --warmup 0; run_rc=
+$?; printf '\n__RUN_DONE_1_RC_%s__\n' "$run_rc"
+[lmbench-runner] LMbench benchmark run starting
+===LMBENCH_RUN_BEGIN===
+LMBENCH_META {"suite":"lmbench","suite_version":"3.0-a9","samples":1,"timeout_sec":120,"warmup":0}
+[lmbench-runner] initializing test environment (init.sh)...
+64+0 records in
+64+0 records out
+67108864 bytes (64.0MB) copied, 0.108252 seconds, 591.2MB/s
+__PC_TICK__ t= mem_free=1959984 cached=66700 dirty=40480 writeback=0 slab=35452 nr_dirty=10056 nr_writeback=64 nr_file_pages=16682
+__PC_TICK__ t= mem_free=1969248 cached=66700 dirty=32 writeback=0 slab=26172 nr_dirty=8 nr_writeback=0 nr_file_pages=16682
+__PC_IFREE__ t= ifree=124593 iused=6479
+64+0 records in
+64+0 records out
+67108864 bytes (64.0MB) copied, 0.160531 seconds, 398.7MB/s
+__PC_TICK__ t= mem_free=1878160 cached=132236 dirty=65568 writeback=0 slab=51724 nr_dirty=16392 nr_writeback=0 nr_file_pages=33066
+__PC_TICK__ t= mem_free=1878160 cached=132236 dirty=65568 writeback=0 slab=51724 nr_dirty=16392 nr_writeback=0 nr_file_pages=33066
+__PC_TICK__ t= mem_free=1878212 cached=132236 dirty=65312 writeback=0 slab=51672 nr_dirty=16264 nr_writeback=64 nr_file_pages=33066
+__PC_TICK__ t= mem_free=1878544 cached=132236 dirty=62240 writeback=256 slab=51340 nr_dirty=15496 nr_writeback=64 nr_file_pages=33066
+__PC_TICK__ t= mem_free=1881164 cached=132236 dirty=49440 writeback=256 slab=48720 nr_dirty=12360 nr_writeback=64 nr_file_pages=33066
+__PC_IFREE__ t= ifree=124592 iused=6480
+__PC_TICK__ t= mem_free=1889172 cached=132236 dirty=15136 writeback=256 slab=40648 nr_dirty=3720 nr_writeback=64 nr_file_pages=33066
+64+0 records in
+64+0 records out
+67108864 bytes (64.0MB) copied, 0.053628 seconds, 1.2GB/s
+64+0 records in
+64+0 records out
+67108864 bytes (64.0MB) copied, 0.064421 seconds, 993.5MB/s
+__PC_TICK__ t= mem_free=1740580 cached=132236 dirty=131104 writeback=0 slab=58164 nr_dirty=32776 nr_writeback=0 nr_file_pages=65834
+lmbench test environment initialized
+__PC_TICK__ t= mem_free=1739756 cached=132856 dirty=131104 writeback=0 slab=58404 nr_dirty=32776 nr_writeback=0 nr_file_pages=65989
+__PC_TICK__ t= mem_free=1739752 cached=132856 dirty=131104 writeback=0 slab=58408 nr_dirty=32776 nr_writeback=0 nr_file_pages=65989
+__PC_TICK__ t= mem_free=1739752 cached=132856 dirty=131104 writeback=0 slab=58408 nr_dirty=32776 nr_writeback=0 nr_file_pages=65989
+__PC_IFREE__ t= ifree=124590 iused=6482
+__PC_TICK__ t= mem_free=1739740 cached=132856 dirty=131104 writeback=0 slab=58420 nr_dirty=32776 nr_writeback=0 nr_file_pages=65989
+__PC_TICK__ t= mem_free=1739740 cached=132856 dirty=129056 writeback=0 slab=58420 nr_dirty=32264 nr_writeback=0 nr_file_pages=65989
+__PC_TICK__ t= mem_free=1739740 cached=132856 dirty=129056 writeback=0 slab=58420 nr_dirty=32264 nr_writeback=0 nr_file_pages=65989
+[lmbench-runner] ENOUGH=1000000 (calibrated by enough tool)
+[lmbench-runner] dispatching ext4_create_delete_files_10k_ops
+[lmbench-runner] loading metadata for ext4_create_delete_files_10k_ops
+[lmbench-runner] RUN  ext4_create_delete_files_10k_ops (samples=1, timeout=120s)
+__PC_TICK__ t= mem_free=1738536 cached=133052 dirty=129064 writeback=0 slab=59008 nr_dirty=32266 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=129064 writeback=0 slab=58924 nr_dirty=32266 nr_writeback=0 nr_file_pages=66040
+__PC_IFREE__ t= ifree=124590 iused=6482
+__PC_TICK__ t= mem_free=1738676 cached=133052 dirty=129064 writeback=0 slab=58928 nr_dirty=32266 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738676 cached=133052 dirty=127220 writeback=0 slab=58928 nr_dirty=31805 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=127220 writeback=0 slab=58924 nr_dirty=31805 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=127220 writeback=0 slab=58924 nr_dirty=31805 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=127220 writeback=0 slab=58924 nr_dirty=31805 nr_writeback=0 nr_file_pages=66040
+__PC_IFREE__ t= ifree=124590 iused=6482
+__PC_TICK__ t= mem_free=1738676 cached=133052 dirty=125172 writeback=0 slab=58928 nr_dirty=31293 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=125172 writeback=0 slab=58924 nr_dirty=31293 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=125172 writeback=0 slab=58924 nr_dirty=31293 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=125172 writeback=0 slab=58924 nr_dirty=31293 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=125172 writeback=0 slab=58924 nr_dirty=31293 nr_writeback=0 nr_file_pages=66040
+__PC_IFREE__ t= ifree=124590 iused=6482
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=123124 writeback=0 slab=58924 nr_dirty=30781 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=123124 writeback=0 slab=58924 nr_dirty=30781 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=123124 writeback=0 slab=58924 nr_dirty=30781 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=123124 writeback=0 slab=58924 nr_dirty=30781 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=123124 writeback=0 slab=58924 nr_dirty=30781 nr_writeback=0 nr_file_pages=66040
+__PC_IFREE__ t= ifree=124590 iused=6482
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=121076 writeback=0 slab=58924 nr_dirty=30269 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=121076 writeback=0 slab=58924 nr_dirty=30269 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=121076 writeback=0 slab=58924 nr_dirty=30269 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=121076 writeback=0 slab=58924 nr_dirty=30269 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=121076 writeback=0 slab=58924 nr_dirty=30269 nr_writeback=0 nr_file_pages=66040
+__PC_IFREE__ t= ifree=124590 iused=6482
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=119028 writeback=0 slab=58924 nr_dirty=29757 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=119028 writeback=0 slab=58924 nr_dirty=29757 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1738680 cached=133052 dirty=119028 writeback=0 slab=58924 nr_dirty=29757 nr_writeback=0 nr_file_pages=66040
+__PC_TICK__ t= mem_free=1670548 cached=161512 dirty=147444 writeback=0 slab=97784 nr_dirty=36885 nr_writeback=0 nr_file_pages=73179
+__PC_TICK__ t= mem_free=1635332 cached=176716 dirty=162648 writeback=0 slab=117796 nr_dirty=40662 nr_writeback=0 nr_file_pages=76956
+__PC_IFREE__ t= ifree=120824 iused=10248
+__PC_TICK__ t= mem_free=1609916 cached=187648 dirty=173388 writeback=0 slab=132280 nr_dirty=43380 nr_writeback=0 nr_file_pages=79722
+__PC_TICK__ t= mem_free=1588748 cached=196756 dirty=182496 writeback=0 slab=144340 nr_dirty=45624 nr_writeback=0 nr_file_pages=81966
+__PC_TICK__ t= mem_free=1571544 cached=204196 dirty=189936 writeback=0 slab=154104 nr_dirty=47487 nr_writeback=0 nr_file_pages=83829
+__PC_TICK__ t= mem_free=1554700 cached=211492 dirty=197232 writeback=0 slab=163652 nr_dirty=49317 nr_writeback=0 nr_file_pages=85659
+__PC_TICK__ t= mem_free=1539248 cached=218164 dirty=203712 writeback=0 slab=172432 nr_dirty=50928 nr_writeback=0 nr_file_pages=87318
+__PC_IFREE__ t= ifree=117377 iused=13695
+__PC_TICK__ t= mem_free=1524756 cached=224392 dirty=209940 writeback=0 slab=180696 nr_dirty=52485 nr_writeback=0 nr_file_pages=88875
+__PC_TICK__ t= mem_free=1511176 cached=230212 dirty=215760 writeback=0 slab=188456 nr_dirty=53940 nr_writeback=0 nr_file_pages=90330
+__PC_TICK__ t= mem_free=1498412 cached=235720 dirty=221268 writeback=0 slab=195712 nr_dirty=55326 nr_writeback=0 nr_file_pages=91716
+__PC_TICK__ t= mem_free=1486360 cached=240916 dirty=226272 writeback=0 slab=202568 nr_dirty=56568 nr_writeback=0 nr_file_pages=93006
+__PC_TICK__ t= mem_free=1475004 cached=245800 dirty=231156 writeback=0 slab=209040 nr_dirty=57789 nr_writeback=0 nr_file_pages=94227
+__PC_IFREE__ t= ifree=115075 iused=15997
+__PC_TICK__ t= mem_free=1463524 cached=250744 dirty=236100 writeback=0 slab=215576 nr_dirty=59025 nr_writeback=0 nr_file_pages=95463
+__PC_TICK__ t= mem_free=1452904 cached=255328 dirty=240684 writeback=0 slab=221612 nr_dirty=60189 nr_writeback=0 nr_file_pages=96627
+__PC_TICK__ t= mem_free=1442540 cached=259792 dirty=245148 writeback=0 slab=227512 nr_dirty=61293 nr_writeback=0 nr_file_pages=97731
+__PC_TICK__ t= mem_free=1432744 cached=264004 dirty=249168 writeback=0 slab=233080 nr_dirty=62292 nr_writeback=0 nr_file_pages=98778
+__PC_TICK__ t= mem_free=1425668 cached=267064 dirty=252228 writeback=0 slab=237096 nr_dirty=63057 nr_writeback=0 nr_file_pages=99543
+__PC_IFREE__ t= ifree=113311 iused=17761
+__PC_TICK__ t= mem_free=1425628 cached=267064 dirty=252228 writeback=0 slab=237136 nr_dirty=63057 nr_writeback=0 nr_file_pages=99543
+__PC_TICK__ t= mem_free=1425628 cached=267064 dirty=252228 writeback=0 slab=237136 nr_dirty=63057 nr_writeback=0 nr_file_pages=99543
+__PC_TICK__ t= mem_free=1425624 cached=267064 dirty=252036 writeback=0 slab=237140 nr_dirty=63009 nr_writeback=0 nr_file_pages=99543
+__PC_TICK__ t= mem_free=1425600 cached=267064 dirty=252036 writeback=0 slab=237164 nr_dirty=63009 nr_writeback=0 nr_file_pages=99543
+__PC_TICK__ t= mem_free=1425944 cached=266872 dirty=252036 writeback=0 slab=237012 nr_dirty=63009 nr_writeback=0 nr_file_pages=99495
+__PC_IFREE__ t= ifree=113327 iused=17745
+__PC_TICK__ t= mem_free=1425948 cached=266872 dirty=252036 writeback=0 slab=237008 nr_dirty=63009 nr_writeback=0 nr_file_pages=99495
+__PC_TICK__ t= mem_free=1425952 cached=266872 dirty=252036 writeback=0 slab=237004 nr_dirty=63009 nr_writeback=0 nr_file_pages=99495
+__PC_TICK__ t= mem_free=1425952 cached=266872 dirty=251844 writeback=0 slab=237004 nr_dirty=62961 nr_writeback=0 nr_file_pages=99495
+__PC_TICK__ t= mem_free=1425952 cached=266872 dirty=251844 writeback=0 slab=237004 nr_dirty=62961 nr_writeback=0 nr_file_pages=99495
+__PC_TICK__ t= mem_free=1426288 cached=266680 dirty=251844 writeback=0 slab=236860 nr_dirty=62961 nr_writeback=0 nr_file_pages=99447
+__PC_IFREE__ t= ifree=113343 iused=17729
+__PC_TICK__ t= mem_free=1426284 cached=266680 dirty=251844 writeback=0 slab=236864 nr_dirty=62961 nr_writeback=0 nr_file_pages=99447
+__PC_TICK__ t= mem_free=1426228 cached=266680 dirty=251844 writeback=0 slab=236920 nr_dirty=62961 nr_writeback=0 nr_file_pages=99447
+__PC_TICK__ t= mem_free=1426280 cached=266680 dirty=251652 writeback=0 slab=236868 nr_dirty=62913 nr_writeback=0 nr_file_pages=99447
+__PC_TICK__ t= mem_free=1426636 cached=266488 dirty=251652 writeback=0 slab=236704 nr_dirty=62913 nr_writeback=0 nr_file_pages=99399
+__PC_TICK__ t= mem_free=1426636 cached=266488 dirty=251652 writeback=0 slab=236704 nr_dirty=62913 nr_writeback=0 nr_file_pages=99399
+__PC_IFREE__ t= ifree=113359 iused=17713
+__PC_TICK__ t= mem_free=1426984 cached=266284 dirty=251652 writeback=0 slab=236560 nr_dirty=62913 nr_writeback=0 nr_file_pages=99348
+__PC_TICK__ t= mem_free=1428376 cached=265528 dirty=251460 writeback=0 slab=235924 nr_dirty=62865 nr_writeback=0 nr_file_pages=99159
+__PC_TICK__ t= mem_free=1428380 cached=265528 dirty=251460 writeback=0 slab=235920 nr_dirty=62865 nr_writeback=0 nr_file_pages=99159
+__PC_TICK__ t= mem_free=1428376 cached=265528 dirty=251460 writeback=0 slab=235924 nr_dirty=62865 nr_writeback=0 nr_file_pages=99159
+__PC_TICK__ t= mem_free=1428384 cached=265528 dirty=251460 writeback=0 slab=235916 nr_dirty=62865 nr_writeback=0 nr_file_pages=99159
+__PC_IFREE__ t= ifree=113439 iused=17633
+__PC_TICK__ t= mem_free=1428696 cached=265740 dirty=251640 writeback=0 slab=236000 nr_dirty=62925 nr_writeback=0 nr_file_pages=99227
+__PC_TICK__ t= mem_free=1421876 cached=268728 dirty=254628 writeback=0 slab=239808 nr_dirty=63666 nr_writeback=0 nr_file_pages=99968
+__PC_TICK__ t= mem_free=1411780 cached=273084 dirty=258984 writeback=0 slab=245548 nr_dirty=64746 nr_writeback=0 nr_file_pages=101048
+__PC_TICK__ t= mem_free=1403596 cached=276612 dirty=262512 writeback=0 slab=250204 nr_dirty=65628 nr_writeback=0 nr_file_pages=101930
+__PC_TICK__ t= mem_free=1403536 cached=276612 dirty=262512 writeback=0 slab=250264 nr_dirty=65628 nr_writeback=0 nr_file_pages=101930
+__PC_IFREE__ t= ifree=112624 iused=18448
+LMBENCH_JSON {"name":"ext4_create_delete_files_10k_ops","category":"filesystem","binary":"lat_fs","metric_type":"ops","unit":"ops/sec","bigger_is_better":true,"description":"ext4 create+delete throughput for 10k-byte files via lat_fs","status":"ok","samples":[589],"stats":{"count":1,"mean":589.000000,"median":589.000000,"stddev":0.000000,"min":589.000000,"max":589.000000,"cv":0.000000}}
+[lmbench-runner] OK   ext4_create_delete_files_10k_ops: mean=589.000000 ops/sec (n=1, cv=0.000000)
+---
+LMBENCH_SUMMARY {"total":1,"ok":1,"failed":0,"skipped":0}
+===LMBENCH_RUN_END===
+[lmbench-runner] done: total=1 ok=1 failed=0 skipped=0
+lmbench test environment cleaned
+benchmark测试完成
+
+__RUN_DONE_1_RC_0__
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; printf '\n__OB
+S_after_1__\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; print
+f '\n__HOST_DONE_obs_after_1__\n'
+
+__OBS_after_1__
+MemTotal:	2069004 kB
+MemFree:	1699752 kB
+Buffers:	0 kB
+Cached:		145608 kB
+SwapTotal:	0 kB
+SwapFree:	0 kB
+Dirty:		143532 kB
+Writeback:	0 kB
+Mapped:		904 kB
+Shmem:		32 kB
+Slab:		216764 kB
+SReclaimable:	0 kB
+SUnreclaim:	216764 kB
+Filesystem           1K-blocks      Used Available Use% Mounted on
+ext4                   2024296    298992   1620500  16% /
+ext4                   2024296    298992   1620500  16% /
+tmpfs                  1034500        20   1034480   0% /tmp
+Filesystem              Inodes      Used Available Use% Mounted on
+ext4                    131072     18437    112635  14% /
+ext4                    131072     18437    112635  14% /
+tmpfs                        0         0         0   0% /tmp
+
+__HOST_DONE_obs_after_1__
+root@dragonos:/opt/tests/benchmark/lmbench# cat /tmp/lmbench_run/ext4_create_del
+ete_files_10k_ops.1.rc; head -c 65536 /tmp/lmbench_run/ext4_create_delete_files_
+10k_ops.1.out; printf '\n__HOST_DONE_raw_1__\n'
+0
+=== Running ext4_create_delete_files_10k_ops test ===
+10k	11154	589	521
+Test completed successfully
+
+__HOST_DONE_raw_1__
+root@dragonos:/opt/tests/benchmark/lmbench# __PC_TICK__ t= mem_free=1700044 cached=145608 dirty=143340 writeback=192 slab=216680 nr_dirty=35835 nr_writeback=48 nr_file_pages=36410
+__PC_TICK__ t= mem_free=1700676 cached=145416 dirty=143340 writeback=0 slab=216240 nr_dirty=35835 nr_writeback=0 nr_file_pages=36362
+__PC_TICK__ t= mem_free=1700676 cached=145416 dirty=143340 writeback=0 slab=216240 nr_dirty=35835 nr_writeback=0 nr_file_pages=36362
+__PC_TICK__ t= mem_free=1700676 cached=145416 dirty=143340 writeback=0 slab=216240 nr_dirty=35835 nr_writeback=0 nr_file_pages=36362
+__PC_TICK__ t= mem_free=1700676 cached=145416 dirty=143340 writeback=0 slab=216240 nr_dirty=35835 nr_writeback=0 nr_file_pages=36362
+__PC_IFREE__ t= ifree=112651 iused=18421
+__PC_TICK__ t= mem_free=1701000 cached=145224 dirty=143148 writeback=0 slab=216108 nr_dirty=35787 nr_writeback=0 nr_file_pages=36314
+__PC_TICK__ t= mem_free=1701024 cached=145224 dirty=143148 writeback=0 slab=216084 nr_dirty=35787 nr_writeback=0 nr_file_pages=36314
+__PC_TICK__ t= mem_free=1701024 cached=145224 dirty=143148 writeback=0 slab=216084 nr_dirty=35787 nr_writeback=0 nr_file_pages=36314
+__PC_TICK__ t= mem_free=1701024 cached=145224 dirty=143148 writeback=0 slab=216084 nr_dirty=35787 nr_writeback=0 nr_file_pages=36314
+__PC_TICK__ t= mem_free=1701024 cached=145224 dirty=143148 writeback=0 slab=216084 nr_dirty=35787 nr_writeback=0 nr_file_pages=36314
+__PC_IFREE__ t= ifree=112667 iused=18405
+__PC_TICK__ t= mem_free=1701372 cached=145032 dirty=142956 writeback=0 slab=215928 nr_dirty=35739 nr_writeback=0 nr_file_pages=36266
+__PC_TICK__ t= mem_free=1701372 cached=145032 dirty=142956 writeback=0 slab=215928 nr_dirty=35739 nr_writeback=0 nr_file_pages=36266
+__PC_TICK__ t= mem_free=1701368 cached=145032 dirty=142960 writeback=0 slab=215928 nr_dirty=35740 nr_writeback=0 nr_file_pages=36267
+__PC_TICK__ t= mem_free=1701368 cached=145032 dirty=142960 writeback=0 slab=215928 nr_dirty=35740 nr_writeback=0 nr_file_pages=36267
+__PC_TICK__ t= mem_free=1701368 cached=145032 dirty=142960 writeback=0 slab=215928 nr_dirty=35740 nr_writeback=0 nr_file_pages=36267
+__PC_IFREE__ t= ifree=112683 iused=18389
+__PC_TICK__ t= mem_free=1701716 cached=144840 dirty=142768 writeback=0 slab=215772 nr_dirty=35692 nr_writeback=0 nr_file_pages=36219
+__PC_TICK__ t= mem_free=1701716 cached=144840 dirty=142768 writeback=0 slab=215772 nr_dirty=35692 nr_writeback=0 nr_file_pages=36219
+__PC_TICK__ t= mem_free=1701716 cached=144840 dirty=142768 writeback=0 slab=215772 nr_dirty=35692 nr_writeback=0 nr_file_pages=36219
+__PC_TICK__ t= mem_free=1701716 cached=144840 dirty=142768 writeback=0 slab=215772 nr_dirty=35692 nr_writeback=0 nr_file_pages=36219
+__PC_TICK__ t= mem_free=1701716 cached=144840 dirty=142768 writeback=0 slab=215772 nr_dirty=35692 nr_writeback=0 nr_file_pages=36219
+__PC_IFREE__ t= ifree=112699 iused=18373
+__PC_TICK__ t= mem_free=1702064 cached=144648 dirty=142576 writeback=0 slab=215616 nr_dirty=35644 nr_writeback=0 nr_file_pages=36171
+__PC_TICK__ t= mem_free=1702064 cached=144648 dirty=142576 writeback=0 slab=215616 nr_dirty=35644 nr_writeback=0 nr_file_pages=36171
+__PC_TICK__ t= mem_free=1702064 cached=144648 dirty=142576 writeback=0 slab=215616 nr_dirty=35644 nr_writeback=0 nr_file_pages=36171
+__PC_TICK__ t= mem_free=1702064 cached=144648 dirty=142576 writeback=0 slab=215616 nr_dirty=35644 nr_writeback=0 nr_file_pages=36171
+__PC_TICK__ t= mem_free=1702064 cached=144648 dirty=142576 writeback=0 slab=215616 nr_dirty=35644 nr_writeback=0 nr_file_pages=36171
+__PC_IFREE__ t= ifree=112715 iused=18357
+__PC_TICK__ t= mem_free=1702408 cached=144456 dirty=142384 writeback=0 slab=215464 nr_dirty=35596 nr_writeback=0 nr_file_pages=36123
+__PC_TICK__ t= mem_free=1702408 cached=144456 dirty=142384 writeback=0 slab=215464 nr_dirty=35596 nr_writeback=0 nr_file_pages=36123
+__PC_TICK__ t= mem_free=1702408 cached=144456 dirty=142384 writeback=0 slab=215464 nr_dirty=35596 nr_writeback=0 nr_file_pages=36123
+__PC_TICK__ t= mem_free=1702408 cached=144456 dirty=142384 writeback=0 slab=215464 nr_dirty=35596 nr_writeback=0 nr_file_pages=36123
+__PC_TICK__ t= mem_free=1702408 cached=144456 dirty=142384 writeback=0 slab=215464 nr_dirty=35596 nr_writeback=0 nr_file_pages=36123
+__PC_IFREE__ t= ifree=112731 iused=18341
+__PC_TICK__ t= mem_free=1702756 cached=144264 dirty=142192 writeback=0 slab=215308 nr_dirty=35548 nr_writeback=0 nr_file_pages=36075
+__PC_TICK__ t= mem_free=1702756 cached=144264 dirty=142192 writeback=0 slab=215308 nr_dirty=35548 nr_writeback=0 nr_file_pages=36075
+__PC_TICK__ t= mem_free=1702756 cached=144264 dirty=142192 writeback=0 slab=215308 nr_dirty=35548 nr_writeback=0 nr_file_pages=36075
+__PC_TICK__ t= mem_free=1702756 cached=144264 dirty=142192 writeback=0 slab=215308 nr_dirty=35548 nr_writeback=0 nr_file_pages=36075
+__PC_TICK__ t= mem_free=1702756 cached=144264 dirty=142192 writeback=0 slab=215308 nr_dirty=35548 nr_writeback=0 nr_file_pages=36075
+__PC_IFREE__ t= ifree=112747 iused=18325
+__PC_TICK__ t= mem_free=1703108 cached=144072 dirty=142000 writeback=0 slab=215148 nr_dirty=35500 nr_writeback=0 nr_file_pages=36027
+__PC_TICK__ t= mem_free=1703108 cached=144072 dirty=142000 writeback=0 slab=215148 nr_dirty=35500 nr_writeback=0 nr_file_pages=36027
+__PC_TICK__ t= mem_free=1703108 cached=144072 dirty=142000 writeback=0 slab=215148 nr_dirty=35500 nr_writeback=0 nr_file_pages=36027
+__PC_TICK__ t= mem_free=1703108 cached=144072 dirty=142000 writeback=0 slab=215148 nr_dirty=35500 nr_writeback=0 nr_file_pages=36027
+__PC_TICK__ t= mem_free=1703108 cached=144072 dirty=142000 writeback=0 slab=215148 nr_dirty=35500 nr_writeback=0 nr_file_pages=36027
+__PC_IFREE__ t= ifree=112763 iused=18309
+__PC_TICK__ t= mem_free=1703460 cached=143880 dirty=141808 writeback=0 slab=214988 nr_dirty=35452 nr_writeback=0 nr_file_pages=35979
+__PC_TICK__ t= mem_free=1703460 cached=143880 dirty=141808 writeback=0 slab=214988 nr_dirty=35452 nr_writeback=0 nr_file_pages=35979
+__PC_TICK__ t= mem_free=1703460 cached=143880 dirty=141808 writeback=0 slab=214988 nr_dirty=35452 nr_writeback=0 nr_file_pages=35979
+__PC_TICK__ t= mem_free=1703460 cached=143880 dirty=141808 writeback=0 slab=214988 nr_dirty=35452 nr_writeback=0 nr_file_pages=35979
+__PC_TICK__ t= mem_free=1703184 cached=143880 dirty=141616 writeback=192 slab=215264 nr_dirty=35404 nr_writeback=48 nr_file_pages=35979
+__PC_IFREE__ t= ifree=112779 iused=18293
+__PC_TICK__ t= mem_free=1703808 cached=143688 dirty=141616 writeback=0 slab=214832 nr_dirty=35404 nr_writeback=0 nr_file_pages=35931
+__PC_TICK__ t= mem_free=1703808 cached=143688 dirty=141616 writeback=0 slab=214832 nr_dirty=35404 nr_writeback=0 nr_file_pages=35931
+__PC_TICK__ t= mem_free=1703808 cached=143688 dirty=141616 writeback=0 slab=214832 nr_dirty=35404 nr_writeback=0 nr_file_pages=35931
+__PC_TICK__ t= mem_free=1703808 cached=143688 dirty=141616 writeback=0 slab=214832 nr_dirty=35404 nr_writeback=0 nr_file_pages=35931
+__PC_TICK__ t= mem_free=1704132 cached=143496 dirty=141424 writeback=0 slab=214700 nr_dirty=35356 nr_writeback=0 nr_file_pages=35883
+__PC_IFREE__ t= ifree=112811 iused=18261
+__PC_TICK__ t= mem_free=1704156 cached=143496 dirty=141424 writeback=0 slab=214676 nr_dirty=35356 nr_writeback=0 nr_file_pages=35883
+__PC_TICK__ t= mem_free=1704156 cached=143496 dirty=141424 writeback=0 slab=214676 nr_dirty=35356 nr_writeback=0 nr_file_pages=35883
+__PC_TICK__ t= mem_free=1704156 cached=143496 dirty=141424 writeback=0 slab=214676 nr_dirty=35356 nr_writeback=0 nr_file_pages=35883
+__PC_TICK__ t= mem_free=1704156 cached=143496 dirty=141424 writeback=0 slab=214676 nr_dirty=35356 nr_writeback=0 nr_file_pages=35883
+__PC_TICK__ t= mem_free=1704500 cached=143304 dirty=141232 writeback=0 slab=214524 nr_dirty=35308 nr_writeback=0 nr_file_pages=35835
+__PC_IFREE__ t= ifree=112827 iused=18245
+__PC_TICK__ t= mem_free=1704500 cached=143304 dirty=141232 writeback=0 slab=214524 nr_dirty=35308 nr_writeback=0 nr_file_pages=35835
+__PC_TICK__ t= mem_free=1704500 cached=143304 dirty=141232 writeback=0 slab=214524 nr_dirty=35308 nr_writeback=0 nr_file_pages=35835
+__PC_TICK__ t= mem_free=1704500 cached=143304 dirty=141232 writeback=0 slab=214524 nr_dirty=35308 nr_writeback=0 nr_file_pages=35835
+__PC_TICK__ t= mem_free=1704528 cached=143304 dirty=141232 writeback=0 slab=214496 nr_dirty=35308 nr_writeback=0 nr_file_pages=35835
+__PC_TICK__ t= mem_free=1704880 cached=143112 dirty=141040 writeback=0 slab=214336 nr_dirty=35260 nr_writeback=0 nr_file_pages=35787
+__PC_IFREE__ t= ifree=112843 iused=18229
+__PC_TICK__ t= mem_free=1704880 cached=143112 dirty=141040 writeback=0 slab=214336 nr_dirty=35260 nr_writeback=0 nr_file_pages=35787
+__PC_TICK__ t= mem_free=1704880 cached=143112 dirty=141040 writeback=0 slab=214336 nr_dirty=35260 nr_writeback=0 nr_file_pages=35787
+__PC_TICK__ t= mem_free=1704880 cached=143112 dirty=141040 writeback=0 slab=214336 nr_dirty=35260 nr_writeback=0 nr_file_pages=35787
+__PC_TICK__ t= mem_free=1704880 cached=143112 dirty=141040 writeback=0 slab=214336 nr_dirty=35260 nr_writeback=0 nr_file_pages=35787
+__PC_TICK__ t= mem_free=1705216 cached=142920 dirty=140848 writeback=0 slab=214192 nr_dirty=35212 nr_writeback=0 nr_file_pages=35739
+__PC_IFREE__ t= ifree=112859 iused=18213
+__PC_TICK__ t= mem_free=1705216 cached=142920 dirty=140848 writeback=0 slab=214192 nr_dirty=35212 nr_writeback=0 nr_file_pages=35739
+__PC_TICK__ t= mem_free=1705216 cached=142920 dirty=140848 writeback=0 slab=214192 nr_dirty=35212 nr_writeback=0 nr_file_pages=35739
+__PC_TICK__ t= mem_free=1705216 cached=142920 dirty=140848 writeback=0 slab=214192 nr_dirty=35212 nr_writeback=0 nr_file_pages=35739
+__PC_TICK__ t= mem_free=1705216 cached=142920 dirty=140848 writeback=0 slab=214192 nr_dirty=35212 nr_writeback=0 nr_file_pages=35739
+__PC_TICK__ t= mem_free=1705564 cached=142728 dirty=140656 writeback=0 slab=214036 nr_dirty=35164 nr_writeback=0 nr_file_pages=35691
+__PC_IFREE__ t= ifree=112875 iused=18197
+__PC_TICK__ t= mem_free=1705564 cached=142728 dirty=140656 writeback=0 slab=214036 nr_dirty=35164 nr_writeback=0 nr_file_pages=35691
+__PC_TICK__ t= mem_free=1705564 cached=142728 dirty=140656 writeback=0 slab=214036 nr_dirty=35164 nr_writeback=0 nr_file_pages=35691
+__PC_TICK__ t= mem_free=1705564 cached=142728 dirty=140656 writeback=0 slab=214036 nr_dirty=35164 nr_writeback=0 nr_file_pages=35691
+__PC_TICK__ t= mem_free=1705564 cached=142728 dirty=140656 writeback=0 slab=214036 nr_dirty=35164 nr_writeback=0 nr_file_pages=35691
+__PC_TICK__ t= mem_free=1705916 cached=142536 dirty=140464 writeback=0 slab=213876 nr_dirty=35116 nr_writeback=0 nr_file_pages=35643
+__PC_IFREE__ t= ifree=112891 iused=18181
+__PC_TICK__ t= mem_free=1705916 cached=142536 dirty=140464 writeback=0 slab=213876 nr_dirty=35116 nr_writeback=0 nr_file_pages=35643
+__PC_TICK__ t= mem_free=1705916 cached=142536 dirty=140464 writeback=0 slab=213876 nr_dirty=35116 nr_writeback=0 nr_file_pages=35643
+__PC_TICK__ t= mem_free=1705916 cached=142536 dirty=140464 writeback=0 slab=213876 nr_dirty=35116 nr_writeback=0 nr_file_pages=35643
+__PC_TICK__ t= mem_free=1705916 cached=142536 dirty=140464 writeback=0 slab=213876 nr_dirty=35116 nr_writeback=0 nr_file_pages=35643
+__PC_TICK__ t= mem_free=1706264 cached=142344 dirty=140272 writeback=0 slab=213720 nr_dirty=35068 nr_writeback=0 nr_file_pages=35595
+__PC_IFREE__ t= ifree=112907 iused=18165
+__PC_TICK__ t= mem_free=1706264 cached=142344 dirty=140272 writeback=0 slab=213720 nr_dirty=35068 nr_writeback=0 nr_file_pages=35595
+__PC_TICK__ t= mem_free=1706264 cached=142344 dirty=140272 writeback=0 slab=213720 nr_dirty=35068 nr_writeback=0 nr_file_pages=35595
+__PC_TICK__ t= mem_free=1706264 cached=142344 dirty=140272 writeback=0 slab=213720 nr_dirty=35068 nr_writeback=0 nr_file_pages=35595
+__PC_TICK__ t= mem_free=1705988 cached=142344 dirty=140080 writeback=192 slab=213996 nr_dirty=35020 nr_writeback=48 nr_file_pages=35595
+__PC_TICK__ t= mem_free=1706616 cached=142152 dirty=140080 writeback=0 slab=213560 nr_dirty=35020 nr_writeback=0 nr_file_pages=35547
+__PC_IFREE__ t= ifree=112923 iused=18149
+__PC_TICK__ t= mem_free=1706616 cached=142152 dirty=140080 writeback=0 slab=213560 nr_dirty=35020 nr_writeback=0 nr_file_pages=35547
+__PC_TICK__ t= mem_free=1706616 cached=142152 dirty=140080 writeback=0 slab=213560 nr_dirty=35020 nr_writeback=0 nr_file_pages=35547
+__PC_TICK__ t= mem_free=1706616 cached=142152 dirty=140080 writeback=0 slab=213560 nr_dirty=35020 nr_writeback=0 nr_file_pages=35547
+__PC_TICK__ t= mem_free=1706964 cached=141960 dirty=139888 writeback=0 slab=213404 nr_dirty=34972 nr_writeback=0 nr_file_pages=35499
+__PC_TICK__ t= mem_free=1706964 cached=141960 dirty=139888 writeback=0 slab=213404 nr_dirty=34972 nr_writeback=0 nr_file_pages=35499
+__PC_IFREE__ t= ifree=112939 iused=18133
+__PC_TICK__ t= mem_free=1706964 cached=141960 dirty=139888 writeback=0 slab=213404 nr_dirty=34972 nr_writeback=0 nr_file_pages=35499
+__PC_TICK__ t= mem_free=1706964 cached=141960 dirty=139888 writeback=0 slab=213404 nr_dirty=34972 nr_writeback=0 nr_file_pages=35499
+__PC_TICK__ t= mem_free=1706964 cached=141960 dirty=139888 writeback=0 slab=213404 nr_dirty=34972 nr_writeback=0 nr_file_pages=35499
+__PC_TICK__ t= mem_free=1707312 cached=141768 dirty=139696 writeback=0 slab=213248 nr_dirty=34924 nr_writeback=0 nr_file_pages=35451
+__PC_TICK__ t= mem_free=1707312 cached=141768 dirty=139696 writeback=0 slab=213248 nr_dirty=34924 nr_writeback=0 nr_file_pages=35451
+__PC_IFREE__ t= ifree=112955 iused=18117
+__PC_TICK__ t= mem_free=1707312 cached=141768 dirty=139696 writeback=0 slab=213248 nr_dirty=34924 nr_writeback=0 nr_file_pages=35451
+__PC_TICK__ t= mem_free=1707312 cached=141768 dirty=139696 writeback=0 slab=213248 nr_dirty=34924 nr_writeback=0 nr_file_pages=35451
+__PC_TICK__ t= mem_free=1707312 cached=141768 dirty=139696 writeback=0 slab=213248 nr_dirty=34924 nr_writeback=0 nr_file_pages=35451
+__PC_TICK__ t= mem_free=1707644 cached=141576 dirty=139504 writeback=0 slab=213108 nr_dirty=34876 nr_writeback=0 nr_file_pages=35403
+__PC_TICK__ t= mem_free=1707644 cached=141576 dirty=139504 writeback=0 slab=213108 nr_dirty=34876 nr_writeback=0 nr_file_pages=35403
+__PC_IFREE__ t= ifree=112971 iused=18101
+__PC_TICK__ t= mem_free=1707644 cached=141576 dirty=139504 writeback=0 slab=213108 nr_dirty=34876 nr_writeback=0 nr_file_pages=35403
+__PC_TICK__ t= mem_free=1707644 cached=141576 dirty=139504 writeback=0 slab=213108 nr_dirty=34876 nr_writeback=0 nr_file_pages=35403
+__PC_TICK__ t= mem_free=1707644 cached=141576 dirty=139504 writeback=0 slab=213108 nr_dirty=34876 nr_writeback=0 nr_file_pages=35403
+__PC_TICK__ t= mem_free=1707988 cached=141384 dirty=139312 writeback=0 slab=212956 nr_dirty=34828 nr_writeback=0 nr_file_pages=35355
+__PC_TICK__ t= mem_free=1707988 cached=141384 dirty=139312 writeback=0 slab=212956 nr_dirty=34828 nr_writeback=0 nr_file_pages=35355
+__PC_IFREE__ t= ifree=112987 iused=18085
+__PC_TICK__ t= mem_free=1707988 cached=141384 dirty=139312 writeback=0 slab=212956 nr_dirty=34828 nr_writeback=0 nr_file_pages=35355
+__PC_TICK__ t= mem_free=1707988 cached=141384 dirty=139312 writeback=0 slab=212956 nr_dirty=34828 nr_writeback=0 nr_file_pages=35355
+__PC_TICK__ t= mem_free=1707988 cached=141384 dirty=139312 writeback=0 slab=212956 nr_dirty=34828 nr_writeback=0 nr_file_pages=35355
+__PC_TICK__ t= mem_free=1708336 cached=141192 dirty=139120 writeback=0 slab=212800 nr_dirty=34780 nr_writeback=0 nr_file_pages=35307
+__PC_TICK__ t= mem_free=1708336 cached=141192 dirty=139120 writeback=0 slab=212800 nr_dirty=34780 nr_writeback=0 nr_file_pages=35307
+__PC_IFREE__ t= ifree=113003 iused=18069
+__PC_TICK__ t= mem_free=1708332 cached=141192 dirty=139124 writeback=0 slab=212800 nr_dirty=34781 nr_writeback=0 nr_file_pages=35308
+__PC_TICK__ t= mem_free=1708332 cached=141192 dirty=139124 writeback=0 slab=212800 nr_dirty=34781 nr_writeback=0 nr_file_pages=35308
+__PC_TICK__ t= mem_free=1708332 cached=141192 dirty=139124 writeback=0 slab=212800 nr_dirty=34781 nr_writeback=0 nr_file_pages=35308
+__PC_TICK__ t= mem_free=1708672 cached=141000 dirty=138932 writeback=0 slab=212652 nr_dirty=34733 nr_writeback=0 nr_file_pages=35260
+__PC_TICK__ t= mem_free=1708672 cached=141000 dirty=138932 writeback=0 slab=212652 nr_dirty=34733 nr_writeback=0 nr_file_pages=35260
+__PC_IFREE__ t= ifree=113019 iused=18053
+__PC_TICK__ t= mem_free=1708672 cached=141000 dirty=138932 writeback=0 slab=212652 nr_dirty=34733 nr_writeback=0 nr_file_pages=35260
+__PC_TICK__ t= mem_free=1708672 cached=141000 dirty=138932 writeback=0 slab=212652 nr_dirty=34733 nr_writeback=0 nr_file_pages=35260
+__PC_TICK__ t= mem_free=1708672 cached=141000 dirty=138932 writeback=0 slab=212652 nr_dirty=34733 nr_writeback=0 nr_file_pages=35260
+__PC_TICK__ t= mem_free=1709024 cached=140808 dirty=138740 writeback=0 slab=212492 nr_dirty=34685 nr_writeback=0 nr_file_pages=35212
+__PC_TICK__ t= mem_free=1709028 cached=140808 dirty=138740 writeback=0 slab=212488 nr_dirty=34685 nr_writeback=0 nr_file_pages=35212
+__PC_IFREE__ t= ifree=113035 iused=18037
+__PC_TICK__ t= mem_free=1709048 cached=140808 dirty=138740 writeback=0 slab=212468 nr_dirty=34685 nr_writeback=0 nr_file_pages=35212
+__PC_TICK__ t= mem_free=1709048 cached=140808 dirty=138740 writeback=0 slab=212468 nr_dirty=34685 nr_writeback=0 nr_file_pages=35212
+__PC_TICK__ t= mem_free=1708772 cached=140808 dirty=138548 writeback=192 slab=212744 nr_dirty=34637 nr_writeback=48 nr_file_pages=35212
+__PC_TICK__ t= mem_free=1709388 cached=140616 dirty=138548 writeback=0 slab=212320 nr_dirty=34637 nr_writeback=0 nr_file_pages=35164
+__PC_TICK__ t= mem_free=1709388 cached=140616 dirty=138548 writeback=0 slab=212320 nr_dirty=34637 nr_writeback=0 nr_file_pages=35164
+__PC_IFREE__ t= ifree=113051 iused=18021
+__PC_TICK__ t= mem_free=1709388 cached=140616 dirty=138548 writeback=0 slab=212320 nr_dirty=34637 nr_writeback=0 nr_file_pages=35164
+__PC_TICK__ t= mem_free=1709388 cached=140616 dirty=138548 writeback=0 slab=212320 nr_dirty=34637 nr_writeback=0 nr_file_pages=35164
+__PC_TICK__ t= mem_free=1709712 cached=140424 dirty=138356 writeback=0 slab=212188 nr_dirty=34589 nr_writeback=0 nr_file_pages=35116
+__PC_TICK__ t= mem_free=1709736 cached=140424 dirty=138356 writeback=0 slab=212164 nr_dirty=34589 nr_writeback=0 nr_file_pages=35116
+__PC_TICK__ t= mem_free=1709736 cached=140424 dirty=138356 writeback=0 slab=212164 nr_dirty=34589 nr_writeback=0 nr_file_pages=35116
+__PC_IFREE__ t= ifree=113067 iused=18005
+__PC_TICK__ t= mem_free=1709736 cached=140424 dirty=138356 writeback=0 slab=212164 nr_dirty=34589 nr_writeback=0 nr_file_pages=35116
+__PC_TICK__ t= mem_free=1709736 cached=140424 dirty=138356 writeback=0 slab=212164 nr_dirty=34589 nr_writeback=0 nr_file_pages=35116
+__PC_TICK__ t= mem_free=1710084 cached=140232 dirty=138164 writeback=0 slab=212008 nr_dirty=34541 nr_writeback=0 nr_file_pages=35068
+__PC_TICK__ t= mem_free=1710084 cached=140232 dirty=138164 writeback=0 slab=212008 nr_dirty=34541 nr_writeback=0 nr_file_pages=35068
+__PC_TICK__ t= mem_free=1710084 cached=140232 dirty=138164 writeback=0 slab=212008 nr_dirty=34541 nr_writeback=0 nr_file_pages=35068
+__PC_IFREE__ t= ifree=113083 iused=17989
+__PC_TICK__ t= mem_free=1710084 cached=140232 dirty=138164 writeback=0 slab=212008 nr_dirty=34541 nr_writeback=0 nr_file_pages=35068
+__PC_TICK__ t= mem_free=1710084 cached=140232 dirty=138164 writeback=0 slab=212008 nr_dirty=34541 nr_writeback=0 nr_file_pages=35068
+__PC_TICK__ t= mem_free=1710428 cached=140040 dirty=137972 writeback=0 slab=211856 nr_dirty=34493 nr_writeback=0 nr_file_pages=35020
+__PC_TICK__ t= mem_free=1710428 cached=140040 dirty=137972 writeback=0 slab=211856 nr_dirty=34493 nr_writeback=0 nr_file_pages=35020
+__PC_TICK__ t= mem_free=1710428 cached=140040 dirty=137972 writeback=0 slab=211856 nr_dirty=34493 nr_writeback=0 nr_file_pages=35020
+__PC_IFREE__ t= ifree=113099 iused=17973
+__PC_TICK__ t= mem_free=1710428 cached=140040 dirty=137972 writeback=0 slab=211856 nr_dirty=34493 nr_writeback=0 nr_file_pages=35020
+__PC_TICK__ t= mem_free=1710428 cached=140040 dirty=137972 writeback=0 slab=211856 nr_dirty=34493 nr_writeback=0 nr_file_pages=35020
+__PC_TICK__ t= mem_free=1710780 cached=139848 dirty=137780 writeback=0 slab=211696 nr_dirty=34445 nr_writeback=0 nr_file_pages=34972
+__PC_TICK__ t= mem_free=1710780 cached=139848 dirty=137780 writeback=0 slab=211696 nr_dirty=34445 nr_writeback=0 nr_file_pages=34972
+__PC_TICK__ t= mem_free=1710780 cached=139848 dirty=137780 writeback=0 slab=211696 nr_dirty=34445 nr_writeback=0 nr_file_pages=34972
+__PC_IFREE__ t= ifree=113115 iused=17957
+__PC_TICK__ t= mem_free=1710780 cached=139848 dirty=137780 writeback=0 slab=211696 nr_dirty=34445 nr_writeback=0 nr_file_pages=34972
+__PC_TICK__ t= mem_free=1710780 cached=139848 dirty=137780 writeback=0 slab=211696 nr_dirty=34445 nr_writeback=0 nr_file_pages=34972
+__PC_TICK__ t= mem_free=1711128 cached=139656 dirty=137588 writeback=0 slab=211540 nr_dirty=34397 nr_writeback=0 nr_file_pages=34924
+__PC_TICK__ t= mem_free=1711128 cached=139656 dirty=137588 writeback=0 slab=211540 nr_dirty=34397 nr_writeback=0 nr_file_pages=34924
+__PC_TICK__ t= mem_free=1711128 cached=139656 dirty=137588 writeback=0 slab=211540 nr_dirty=34397 nr_writeback=0 nr_file_pages=34924
+__PC_IFREE__ t= ifree=113131 iused=17941
+__PC_TICK__ t= mem_free=1711128 cached=139656 dirty=137588 writeback=0 slab=211540 nr_dirty=34397 nr_writeback=0 nr_file_pages=34924
+__PC_TICK__ t= mem_free=1711128 cached=139656 dirty=137588 writeback=0 slab=211540 nr_dirty=34397 nr_writeback=0 nr_file_pages=34924
+__PC_TICK__ t= mem_free=1711472 cached=139464 dirty=137396 writeback=0 slab=211388 nr_dirty=34349 nr_writeback=0 nr_file_pages=34876
+__PC_TICK__ t= mem_free=1711472 cached=139464 dirty=137396 writeback=0 slab=211388 nr_dirty=34349 nr_writeback=0 nr_file_pages=34876
+__PC_TICK__ t= mem_free=1711472 cached=139464 dirty=137396 writeback=0 slab=211388 nr_dirty=34349 nr_writeback=0 nr_file_pages=34876
+__PC_IFREE__ t= ifree=113147 iused=17925
+__PC_TICK__ t= mem_free=1711472 cached=139464 dirty=137396 writeback=0 slab=211388 nr_dirty=34349 nr_writeback=0 nr_file_pages=34876
+__PC_TICK__ t= mem_free=1711472 cached=139464 dirty=137396 writeback=0 slab=211388 nr_dirty=34349 nr_writeback=0 nr_file_pages=34876
+__PC_TICK__ t= mem_free=1711820 cached=139272 dirty=137204 writeback=0 slab=211232 nr_dirty=34301 nr_writeback=0 nr_file_pages=34828
+__PC_TICK__ t= mem_free=1711820 cached=139272 dirty=137204 writeback=0 slab=211232 nr_dirty=34301 nr_writeback=0 nr_file_pages=34828
+__PC_TICK__ t= mem_free=1711820 cached=139272 dirty=137204 writeback=0 slab=211232 nr_dirty=34301 nr_writeback=0 nr_file_pages=34828
+__PC_IFREE__ t= ifree=113163 iused=17909
+__PC_TICK__ t= mem_free=1711820 cached=139272 dirty=137204 writeback=0 slab=211232 nr_dirty=34301 nr_writeback=0 nr_file_pages=34828
+__PC_TICK__ t= mem_free=1711820 cached=139272 dirty=137204 writeback=0 slab=211232 nr_dirty=34301 nr_writeback=0 nr_file_pages=34828
+__PC_TICK__ t= mem_free=1712172 cached=139080 dirty=137012 writeback=0 slab=211072 nr_dirty=34253 nr_writeback=0 nr_file_pages=34780
+__PC_TICK__ t= mem_free=1712172 cached=139080 dirty=137012 writeback=0 slab=211072 nr_dirty=34253 nr_writeback=0 nr_file_pages=34780
+__PC_TICK__ t= mem_free=1712172 cached=139080 dirty=137012 writeback=0 slab=211072 nr_dirty=34253 nr_writeback=0 nr_file_pages=34780
+__PC_IFREE__ t= ifree=113179 iused=17893
+__PC_TICK__ t= mem_free=1712172 cached=139080 dirty=137012 writeback=0 slab=211072 nr_dirty=34253 nr_writeback=0 nr_file_pages=34780
+__PC_TICK__ t= mem_free=1711896 cached=139080 dirty=136820 writeback=192 slab=211348 nr_dirty=34205 nr_writeback=48 nr_file_pages=34780
+__PC_TICK__ t= mem_free=1712524 cached=138888 dirty=136820 writeback=0 slab=210912 nr_dirty=34205 nr_writeback=0 nr_file_pages=34732
+__PC_TICK__ t= mem_free=1712524 cached=138888 dirty=136820 writeback=0 slab=210912 nr_dirty=34205 nr_writeback=0 nr_file_pages=34732
+__PC_TICK__ t= mem_free=1712524 cached=138888 dirty=136820 writeback=0 slab=210912 nr_dirty=34205 nr_writeback=0 nr_file_pages=34732
+__PC_IFREE__ t= ifree=113195 iused=17877
+__PC_TICK__ t= mem_free=1712524 cached=138888 dirty=136820 writeback=0 slab=210912 nr_dirty=34205 nr_writeback=0 nr_file_pages=34732
+__PC_TICK__ t= mem_free=1712848 cached=138696 dirty=136628 writeback=0 slab=210780 nr_dirty=34157 nr_writeback=0 nr_file_pages=34684
+__PC_TICK__ t= mem_free=1712872 cached=138696 dirty=136628 writeback=0 slab=210756 nr_dirty=34157 nr_writeback=0 nr_file_pages=34684
+__PC_TICK__ t= mem_free=1712872 cached=138696 dirty=136628 writeback=0 slab=210756 nr_dirty=34157 nr_writeback=0 nr_file_pages=34684
+__PC_TICK__ t= mem_free=1712872 cached=138696 dirty=136628 writeback=0 slab=210756 nr_dirty=34157 nr_writeback=0 nr_file_pages=34684
+__PC_IFREE__ t= ifree=113211 iused=17861
+__PC_TICK__ t= mem_free=1712868 cached=138696 dirty=136628 writeback=0 slab=210760 nr_dirty=34157 nr_writeback=0 nr_file_pages=34684
+__PC_TICK__ t= mem_free=1713212 cached=138504 dirty=136436 writeback=0 slab=210608 nr_dirty=34109 nr_writeback=0 nr_file_pages=34636
+__PC_TICK__ t= mem_free=1713212 cached=138504 dirty=136436 writeback=0 slab=210608 nr_dirty=34109 nr_writeback=0 nr_file_pages=34636
+__PC_TICK__ t= mem_free=1713212 cached=138504 dirty=136436 writeback=0 slab=210608 nr_dirty=34109 nr_writeback=0 nr_file_pages=34636
+__PC_TICK__ t= mem_free=1713212 cached=138504 dirty=136436 writeback=0 slab=210608 nr_dirty=34109 nr_writeback=0 nr_file_pages=34636
+__PC_IFREE__ t= ifree=113227 iused=17845
+__PC_TICK__ t= mem_free=1713212 cached=138504 dirty=136436 writeback=0 slab=210608 nr_dirty=34109 nr_writeback=0 nr_file_pages=34636
+__PC_TICK__ t= mem_free=1713560 cached=138312 dirty=136244 writeback=0 slab=210452 nr_dirty=34061 nr_writeback=0 nr_file_pages=34588
+__PC_TICK__ t= mem_free=1713560 cached=138312 dirty=136244 writeback=0 slab=210452 nr_dirty=34061 nr_writeback=0 nr_file_pages=34588
+__PC_TICK__ t= mem_free=1713560 cached=138312 dirty=136244 writeback=0 slab=210452 nr_dirty=34061 nr_writeback=0 nr_file_pages=34588
+__PC_TICK__ t= mem_free=1713560 cached=138312 dirty=136244 writeback=0 slab=210452 nr_dirty=34061 nr_writeback=0 nr_file_pages=34588
+__PC_IFREE__ t= ifree=113243 iused=17829
+__PC_TICK__ t= mem_free=1713560 cached=138312 dirty=136244 writeback=0 slab=210452 nr_dirty=34061 nr_writeback=0 nr_file_pages=34588
+__PC_TICK__ t= mem_free=1713904 cached=138120 dirty=136052 writeback=0 slab=210300 nr_dirty=34013 nr_writeback=0 nr_file_pages=34540
+__PC_TICK__ t= mem_free=1713904 cached=138120 dirty=136052 writeback=0 slab=210300 nr_dirty=34013 nr_writeback=0 nr_file_pages=34540
+__PC_TICK__ t= mem_free=1713904 cached=138120 dirty=136052 writeback=0 slab=210300 nr_dirty=34013 nr_writeback=0 nr_file_pages=34540
+__PC_TICK__ t= mem_free=1713904 cached=138120 dirty=136052 writeback=0 slab=210300 nr_dirty=34013 nr_writeback=0 nr_file_pages=34540
+__PC_IFREE__ t= ifree=113259 iused=17813
+__PC_TICK__ t= mem_free=1713904 cached=138120 dirty=136052 writeback=0 slab=210300 nr_dirty=34013 nr_writeback=0 nr_file_pages=34540
+__PC_TICK__ t= mem_free=1714248 cached=137928 dirty=135860 writeback=0 slab=210148 nr_dirty=33965 nr_writeback=0 nr_file_pages=34492
+__PC_TICK__ t= mem_free=1714248 cached=137928 dirty=135860 writeback=0 slab=210148 nr_dirty=33965 nr_writeback=0 nr_file_pages=34492
+__PC_TICK__ t= mem_free=1714248 cached=137928 dirty=135860 writeback=0 slab=210148 nr_dirty=33965 nr_writeback=0 nr_file_pages=34492
+__PC_TICK__ t= mem_free=1714248 cached=137928 dirty=135860 writeback=0 slab=210148 nr_dirty=33965 nr_writeback=0 nr_file_pages=34492
+__PC_IFREE__ t= ifree=113275 iused=17797
+__PC_TICK__ t= mem_free=1714248 cached=137928 dirty=135860 writeback=0 slab=210148 nr_dirty=33965 nr_writeback=0 nr_file_pages=34492
+__PC_TICK__ t= mem_free=1714596 cached=137736 dirty=135668 writeback=0 slab=209992 nr_dirty=33917 nr_writeback=0 nr_file_pages=34444
+__PC_TICK__ t= mem_free=1714596 cached=137736 dirty=135668 writeback=0 slab=209992 nr_dirty=33917 nr_writeback=0 nr_file_pages=34444
+__PC_TICK__ t= mem_free=1714596 cached=137736 dirty=135668 writeback=0 slab=209992 nr_dirty=33917 nr_writeback=0 nr_file_pages=34444
+__PC_TICK__ t= mem_free=1714596 cached=137736 dirty=135668 writeback=0 slab=209992 nr_dirty=33917 nr_writeback=0 nr_file_pages=34444
+__PC_IFREE__ t= ifree=113291 iused=17781
+__PC_TICK__ t= mem_free=1714596 cached=137736 dirty=135668 writeback=0 slab=209992 nr_dirty=33917 nr_writeback=0 nr_file_pages=34444
+__PC_TICK__ t= mem_free=1714944 cached=137544 dirty=135476 writeback=0 slab=209836 nr_dirty=33869 nr_writeback=0 nr_file_pages=34396
+__PC_TICK__ t= mem_free=1714944 cached=137544 dirty=135476 writeback=0 slab=209836 nr_dirty=33869 nr_writeback=0 nr_file_pages=34396
+__PC_TICK__ t= mem_free=1714944 cached=137544 dirty=135476 writeback=0 slab=209836 nr_dirty=33869 nr_writeback=0 nr_file_pages=34396
+__PC_TICK__ t= mem_free=1714944 cached=137544 dirty=135476 writeback=0 slab=209836 nr_dirty=33869 nr_writeback=0 nr_file_pages=34396
+__PC_IFREE__ t= ifree=113307 iused=17765
+__PC_TICK__ t= mem_free=1714668 cached=137544 dirty=135284 writeback=192 slab=210112 nr_dirty=33821 nr_writeback=48 nr_file_pages=34396
+__PC_TICK__ t= mem_free=1715292 cached=137352 dirty=135284 writeback=0 slab=209680 nr_dirty=33821 nr_writeback=0 nr_file_pages=34348
+__PC_TICK__ t= mem_free=1715288 cached=137352 dirty=135288 writeback=0 slab=209680 nr_dirty=33822 nr_writeback=0 nr_file_pages=34349
+__PC_TICK__ t= mem_free=1715288 cached=137352 dirty=135288 writeback=0 slab=209680 nr_dirty=33822 nr_writeback=0 nr_file_pages=34349
+__PC_TICK__ t= mem_free=1715288 cached=137352 dirty=135288 writeback=0 slab=209680 nr_dirty=33822 nr_writeback=0 nr_file_pages=34349
+__PC_IFREE__ t= ifree=113323 iused=17749
+__PC_TICK__ t= mem_free=1715632 cached=137160 dirty=135096 writeback=0 slab=209528 nr_dirty=33774 nr_writeback=0 nr_file_pages=34301
+__PC_TICK__ t= mem_free=1715632 cached=137160 dirty=135096 writeback=0 slab=209528 nr_dirty=33774 nr_writeback=0 nr_file_pages=34301
+__PC_TICK__ t= mem_free=1715632 cached=137160 dirty=135096 writeback=0 slab=209528 nr_dirty=33774 nr_writeback=0 nr_file_pages=34301
+__PC_TICK__ t= mem_free=1715632 cached=137160 dirty=135096 writeback=0 slab=209528 nr_dirty=33774 nr_writeback=0 nr_file_pages=34301
+__PC_TICK__ t= mem_free=1715632 cached=137160 dirty=135096 writeback=0 slab=209528 nr_dirty=33774 nr_writeback=0 nr_file_pages=34301
+__PC_IFREE__ t= ifree=113339 iused=17733
+__PC_TICK__ t= mem_free=1715976 cached=136968 dirty=134904 writeback=0 slab=209376 nr_dirty=33726 nr_writeback=0 nr_file_pages=34253
+__PC_TICK__ t= mem_free=1715976 cached=136968 dirty=134904 writeback=0 slab=209376 nr_dirty=33726 nr_writeback=0 nr_file_pages=34253
+__PC_TICK__ t= mem_free=1715976 cached=136968 dirty=134904 writeback=0 slab=209376 nr_dirty=33726 nr_writeback=0 nr_file_pages=34253
+__PC_TICK__ t= mem_free=1715976 cached=136968 dirty=134904 writeback=0 slab=209376 nr_dirty=33726 nr_writeback=0 nr_file_pages=34253
+__PC_TICK__ t= mem_free=1715976 cached=136968 dirty=134904 writeback=0 slab=209376 nr_dirty=33726 nr_writeback=0 nr_file_pages=34253
+__PC_IFREE__ t= ifree=113355 iused=17717
+__PC_TICK__ t= mem_free=1716324 cached=136776 dirty=134712 writeback=0 slab=209220 nr_dirty=33678 nr_writeback=0 nr_file_pages=34205
+__PC_TICK__ t= mem_free=1716324 cached=136776 dirty=134712 writeback=0 slab=209220 nr_dirty=33678 nr_writeback=0 nr_file_pages=34205
+__PC_TICK__ t= mem_free=1716324 cached=136776 dirty=134712 writeback=0 slab=209220 nr_dirty=33678 nr_writeback=0 nr_file_pages=34205
+__PC_TICK__ t= mem_free=1716324 cached=136776 dirty=134712 writeback=0 slab=209220 nr_dirty=33678 nr_writeback=0 nr_file_pages=34205
+__PC_TICK__ t= mem_free=1716324 cached=136776 dirty=134712 writeback=0 slab=209220 nr_dirty=33678 nr_writeback=0 nr_file_pages=34205
+__PC_IFREE__ t= ifree=113371 iused=17701
+__PC_TICK__ t= mem_free=1716672 cached=136584 dirty=134520 writeback=0 slab=209064 nr_dirty=33630 nr_writeback=0 nr_file_pages=34157
+__PC_TICK__ t= mem_free=1716672 cached=136584 dirty=134520 writeback=0 slab=209064 nr_dirty=33630 nr_writeback=0 nr_file_pages=34157
+__PC_TICK__ t= mem_free=1716672 cached=136584 dirty=134520 writeback=0 slab=209064 nr_dirty=33630 nr_writeback=0 nr_file_pages=34157
+__PC_TICK__ t= mem_free=1716672 cached=136584 dirty=134520 writeback=0 slab=209064 nr_dirty=33630 nr_writeback=0 nr_file_pages=34157
+__PC_TICK__ t= mem_free=1716672 cached=136584 dirty=134520 writeback=0 slab=209064 nr_dirty=33630 nr_writeback=0 nr_file_pages=34157
+__PC_IFREE__ t= ifree=113387 iused=17685
+__PC_TICK__ t= mem_free=1717016 cached=136392 dirty=134328 writeback=0 slab=208912 nr_dirty=33582 nr_writeback=0 nr_file_pages=34109
+__PC_TICK__ t= mem_free=1717016 cached=136392 dirty=134328 writeback=0 slab=208912 nr_dirty=33582 nr_writeback=0 nr_file_pages=34109
+__PC_TICK__ t= mem_free=1717016 cached=136392 dirty=134328 writeback=0 slab=208912 nr_dirty=33582 nr_writeback=0 nr_file_pages=34109
+__PC_TICK__ t= mem_free=1717016 cached=136392 dirty=134328 writeback=0 slab=208912 nr_dirty=33582 nr_writeback=0 nr_file_pages=34109
+__PC_TICK__ t= mem_free=1716740 cached=136392 dirty=134136 writeback=192 slab=209188 nr_dirty=33534 nr_writeback=48 nr_file_pages=34109
+__PC_IFREE__ t= ifree=113419 iused=17653
+__PC_TICK__ t= mem_free=1717404 cached=136200 dirty=134136 writeback=0 slab=208716 nr_dirty=33534 nr_writeback=0 nr_file_pages=34061
+__PC_TICK__ t= mem_free=1717404 cached=136200 dirty=134136 writeback=0 slab=208716 nr_dirty=33534 nr_writeback=0 nr_file_pages=34061
+__PC_TICK__ t= mem_free=1717404 cached=136200 dirty=134136 writeback=0 slab=208716 nr_dirty=33534 nr_writeback=0 nr_file_pages=34061
+__PC_TICK__ t= mem_free=1717404 cached=136200 dirty=134136 writeback=0 slab=208716 nr_dirty=33534 nr_writeback=0 nr_file_pages=34061
+__PC_TICK__ t= mem_free=1717736 cached=136020 dirty=133952 writeback=0 slab=208564 nr_dirty=33488 nr_writeback=0 nr_file_pages=34016
+__PC_IFREE__ t= ifree=113434 iused=17638
+__PC_TICK__ t= mem_free=1717736 cached=136020 dirty=133952 writeback=0 slab=208564 nr_dirty=33488 nr_writeback=0 nr_file_pages=34016
+__PC_TICK__ t= mem_free=1717736 cached=136020 dirty=133952 writeback=0 slab=208564 nr_dirty=33488 nr_writeback=0 nr_file_pages=34016
+__PC_TICK__ t= mem_free=1717736 cached=136020 dirty=133952 writeback=0 slab=208564 nr_dirty=33488 nr_writeback=0 nr_file_pages=34016
+__PC_TICK__ t= mem_free=1717736 cached=136020 dirty=133952 writeback=0 slab=208564 nr_dirty=33488 nr_writeback=0 nr_file_pages=34016
+__PC_TICK__ t= mem_free=1718088 cached=135828 dirty=133760 writeback=0 slab=208404 nr_dirty=33440 nr_writeback=0 nr_file_pages=33968
+__PC_IFREE__ t= ifree=113450 iused=17622
+__PC_TICK__ t= mem_free=1718088 cached=135828 dirty=133760 writeback=0 slab=208404 nr_dirty=33440 nr_writeback=0 nr_file_pages=33968
+__PC_TICK__ t= mem_free=1718088 cached=135828 dirty=133760 writeback=0 slab=208404 nr_dirty=33440 nr_writeback=0 nr_file_pages=33968
+__PC_TICK__ t= mem_free=1718088 cached=135828 dirty=133760 writeback=0 slab=208404 nr_dirty=33440 nr_writeback=0 nr_file_pages=33968
+__PC_TICK__ t= mem_free=1718088 cached=135828 dirty=133760 writeback=0 slab=208404 nr_dirty=33440 nr_writeback=0 nr_file_pages=33968
+__PC_TICK__ t= mem_free=1718440 cached=135636 dirty=133568 writeback=0 slab=208244 nr_dirty=33392 nr_writeback=0 nr_file_pages=33920
+__PC_IFREE__ t= ifree=113466 iused=17606
+__PC_TICK__ t= mem_free=1718440 cached=135636 dirty=133568 writeback=0 slab=208244 nr_dirty=33392 nr_writeback=0 nr_file_pages=33920
+__PC_TICK__ t= mem_free=1718440 cached=135636 dirty=133568 writeback=0 slab=208244 nr_dirty=33392 nr_writeback=0 nr_file_pages=33920
+__PC_TICK__ t= mem_free=1718440 cached=135636 dirty=133568 writeback=0 slab=208244 nr_dirty=33392 nr_writeback=0 nr_file_pages=33920
+__PC_TICK__ t= mem_free=1718440 cached=135636 dirty=133568 writeback=0 slab=208244 nr_dirty=33392 nr_writeback=0 nr_file_pages=33920
+__PC_TICK__ t= mem_free=1718788 cached=135444 dirty=133376 writeback=0 slab=208088 nr_dirty=33344 nr_writeback=0 nr_file_pages=33872
+__PC_IFREE__ t= ifree=113482 iused=17590
+__PC_TICK__ t= mem_free=1718788 cached=135444 dirty=133376 writeback=0 slab=208088 nr_dirty=33344 nr_writeback=0 nr_file_pages=33872
+__PC_TICK__ t= mem_free=1718788 cached=135444 dirty=133376 writeback=0 slab=208088 nr_dirty=33344 nr_writeback=0 nr_file_pages=33872
+__PC_TICK__ t= mem_free=1718788 cached=135444 dirty=133376 writeback=0 slab=208088 nr_dirty=33344 nr_writeback=0 nr_file_pages=33872
+__PC_TICK__ t= mem_free=1718788 cached=135444 dirty=133376 writeback=0 slab=208088 nr_dirty=33344 nr_writeback=0 nr_file_pages=33872
+__PC_TICK__ t= mem_free=1719136 cached=135252 dirty=133184 writeback=0 slab=207932 nr_dirty=33296 nr_writeback=0 nr_file_pages=33824
+__PC_IFREE__ t= ifree=113498 iused=17574
+__PC_TICK__ t= mem_free=1719140 cached=135252 dirty=133184 writeback=0 slab=207928 nr_dirty=33296 nr_writeback=0 nr_file_pages=33824
+__PC_TICK__ t= mem_free=1719140 cached=135252 dirty=133184 writeback=0 slab=207928 nr_dirty=33296 nr_writeback=0 nr_file_pages=33824
+__PC_TICK__ t= mem_free=1719140 cached=135252 dirty=133184 writeback=0 slab=207928 nr_dirty=33296 nr_writeback=0 nr_file_pages=33824
+__PC_TICK__ t= mem_free=1719140 cached=135252 dirty=133184 writeback=0 slab=207928 nr_dirty=33296 nr_writeback=0 nr_file_pages=33824
+__PC_TICK__ t= mem_free=1719468 cached=135060 dirty=132992 writeback=0 slab=207792 nr_dirty=33248 nr_writeback=0 nr_file_pages=33776
+__PC_IFREE__ t= ifree=113514 iused=17558
+__PC_TICK__ t= mem_free=1719468 cached=135060 dirty=132992 writeback=0 slab=207792 nr_dirty=33248 nr_writeback=0 nr_file_pages=33776
+__PC_TICK__ t= mem_free=1719468 cached=135060 dirty=132992 writeback=0 slab=207792 nr_dirty=33248 nr_writeback=0 nr_file_pages=33776
+__PC_TICK__ t= mem_free=1719468 cached=135060 dirty=132992 writeback=0 slab=207792 nr_dirty=33248 nr_writeback=0 nr_file_pages=33776
+__PC_TICK__ t= mem_free=1719468 cached=135060 dirty=132992 writeback=0 slab=207792 nr_dirty=33248 nr_writeback=0 nr_file_pages=33776
+__PC_TICK__ t= mem_free=1719816 cached=134868 dirty=132800 writeback=0 slab=207636 nr_dirty=33200 nr_writeback=0 nr_file_pages=33728
+__PC_IFREE__ t= ifree=113530 iused=17542
+__PC_TICK__ t= mem_free=1719816 cached=134868 dirty=132800 writeback=0 slab=207636 nr_dirty=33200 nr_writeback=0 nr_file_pages=33728
+__PC_TICK__ t= mem_free=1719816 cached=134868 dirty=132800 writeback=0 slab=207636 nr_dirty=33200 nr_writeback=0 nr_file_pages=33728
+__PC_TICK__ t= mem_free=1719816 cached=134868 dirty=132800 writeback=0 slab=207636 nr_dirty=33200 nr_writeback=0 nr_file_pages=33728
+__PC_TICK__ t= mem_free=1719540 cached=134868 dirty=132608 writeback=192 slab=207912 nr_dirty=33152 nr_writeback=48 nr_file_pages=33728
+__PC_TICK__ t= mem_free=1720168 cached=134676 dirty=132608 writeback=0 slab=207476 nr_dirty=33152 nr_writeback=0 nr_file_pages=33680
+__PC_IFREE__ t= ifree=113546 iused=17526
+__PC_TICK__ t= mem_free=1720164 cached=134676 dirty=132608 writeback=0 slab=207480 nr_dirty=33152 nr_writeback=0 nr_file_pages=33680
+__PC_TICK__ t= mem_free=1720164 cached=134676 dirty=132608 writeback=0 slab=207480 nr_dirty=33152 nr_writeback=0 nr_file_pages=33680
+__PC_TICK__ t= mem_free=1720164 cached=134676 dirty=132608 writeback=0 slab=207480 nr_dirty=33152 nr_writeback=0 nr_file_pages=33680
+__PC_TICK__ t= mem_free=1720496 cached=134484 dirty=132416 writeback=0 slab=207340 nr_dirty=33104 nr_writeback=0 nr_file_pages=33632
+__PC_TICK__ t= mem_free=1720520 cached=134484 dirty=132416 writeback=0 slab=207316 nr_dirty=33104 nr_writeback=0 nr_file_pages=33632
+__PC_IFREE__ t= ifree=113562 iused=17510
+__PC_TICK__ t= mem_free=1720520 cached=134484 dirty=132416 writeback=0 slab=207316 nr_dirty=33104 nr_writeback=0 nr_file_pages=33632
+__PC_TICK__ t= mem_free=1720520 cached=134484 dirty=132416 writeback=0 slab=207316 nr_dirty=33104 nr_writeback=0 nr_file_pages=33632
+__PC_TICK__ t= mem_free=1720520 cached=134484 dirty=132416 writeback=0 slab=207316 nr_dirty=33104 nr_writeback=0 nr_file_pages=33632
+__PC_TICK__ t= mem_free=1720872 cached=134292 dirty=132224 writeback=0 slab=207156 nr_dirty=33056 nr_writeback=0 nr_file_pages=33584
+__PC_TICK__ t= mem_free=1720872 cached=134292 dirty=132224 writeback=0 slab=207156 nr_dirty=33056 nr_writeback=0 nr_file_pages=33584
+__PC_IFREE__ t= ifree=113578 iused=17494
+__PC_TICK__ t= mem_free=1720872 cached=134292 dirty=132224 writeback=0 slab=207156 nr_dirty=33056 nr_writeback=0 nr_file_pages=33584
+__PC_TICK__ t= mem_free=1720872 cached=134292 dirty=132224 writeback=0 slab=207156 nr_dirty=33056 nr_writeback=0 nr_file_pages=33584
+__PC_TICK__ t= mem_free=1720872 cached=134292 dirty=132224 writeback=0 slab=207156 nr_dirty=33056 nr_writeback=0 nr_file_pages=33584
+__PC_TICK__ t= mem_free=1721216 cached=134100 dirty=132032 writeback=0 slab=207004 nr_dirty=33008 nr_writeback=0 nr_file_pages=33536
+__PC_TICK__ t= mem_free=1721216 cached=134100 dirty=132032 writeback=0 slab=207004 nr_dirty=33008 nr_writeback=0 nr_file_pages=33536
+__PC_IFREE__ t= ifree=113594 iused=17478
+__PC_TICK__ t= mem_free=1721216 cached=134100 dirty=132032 writeback=0 slab=207004 nr_dirty=33008 nr_writeback=0 nr_file_pages=33536
+__PC_TICK__ t= mem_free=1721216 cached=134100 dirty=132032 writeback=0 slab=207004 nr_dirty=33008 nr_writeback=0 nr_file_pages=33536
+/bin/busybox kill $(/bin/busybox cat
+ /tmp/pc-sample.pid) 2>/dev/null
+root@dragonos:/opt/tests/benchmark/lmbench# PATH=/tmp/bbin:$PATH; printf '\n__OB
+S_final__\n'; cat /proc/meminfo; df -k / /ext4 /tmp; df -i / /ext4 /tmp; printf 
+'\n__HOST_DONE_obs_final__\n'
+
+__OBS_final__
+MemTotal:	2069004 kB
+MemFree:	1721684 kB
+Buffers:	0 kB
+Cached:		133908 kB
+SwapTotal:	0 kB
+SwapFree:	0 kB
+Dirty:		131840 kB
+Writeback:	0 kB
+Mapped:		804 kB
+Shmem:		44 kB
+Slab:		206800 kB
+SReclaimable:	0 kB
+SUnreclaim:	206800 kB
+Filesystem           1K-blocks      Used Available Use% Mounted on
+ext4                   2024296    298992   1620500  16% /
+ext4                   2024296    298992   1620500  16% /
+tmpfs                  1034500        32   1034468   0% /tmp
+Filesystem              Inodes      Used Available Use% Mounted on
+ext4                    131072     17462    113610  13% /
+ext4                    131072     17462    113610  13% /
+tmpfs                        0         0         0   0% /tmp
+
+__HOST_DONE_obs_final__
+root@dragonos:/opt/tests/benchmark/lmbench# 

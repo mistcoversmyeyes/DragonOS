@@ -113,3 +113,23 @@ SKIP_GRUB=1 make write_diskimage
 
 - 以静置阶段的 **IFree/s** 和“恰好 24/48/96 KiB 的主台阶”作为可比指标；N=4 的总 Dirty 下降混入一次 51 MiB 收尾释放，不能直接用总 Dirty 差值算速率。
 - Runner 报告的 `lat_fs` ops/s 在各轮为 2558 / 783 / 1512 / 1070，受自动校准与运行状态影响，不是本实验的处理变量指标。
+
+## 2026-10-22 异步写回 permit 8 → 16
+
+修改：`MAX_ASYNC_WRITEBACK_BATCHES` 从 `PAGECACHE_IO_WORKERS * 2`（8）改为 `PAGECACHE_IO_WORKERS * 4`（16）；`MAX_RECLAIMER_RUNNERS` 保持 16；`DOMAIN_WRITEBACK_WINDOW` 显式保持为 `PAGECACHE_IO_WORKERS * 2`（8），不随 permit 一起变化。
+
+运行目录：`runs/attempt-20261022T101229Z`。Runner `rc=0`，589 ops/s，样本耗时 90.45 秒。
+
+| 300 秒静置 | permit=8 | permit=16 |
+| --- | ---: | ---: |
+| 主台阶 | 96 KiB × 57 | **192 KiB × 58** |
+| 台阶对应文件数 | 8 文件 / 5 s | **16 文件 / 5 s** |
+| 台阶间隔中位数 | 5.17 s | 5.13 s |
+| IFree 增量 | +462 | **+943** |
+| IFree 速率 | 1.54 /s | **3.143 /s** |
+
+把全局异步写回 permit 从 8 提到 16 后，静置回收速率正好翻倍。由此确认：`MAX_RECLAIMER_RUNNERS` 不是平台来源，**全局 `AsyncWritebackPermit=8` 是**；在 8 次 permit 下，5 秒派发窗口最多只能启动 8 个文件（每个文件 3 页）的写回 runner。
+
+汇总：[`sweep/permit-comparison.csv`](sweep/permit-comparison.csv)。
+
+当前新的平台是否由 4 个 `pagecache-wb-*` worker 决定，需要下一步单独测 permit=32；8→16 的线性翻倍说明此区间内实际 I/O 时长并不是主约束。
