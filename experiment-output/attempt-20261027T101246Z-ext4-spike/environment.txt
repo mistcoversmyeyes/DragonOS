@@ -1,0 +1,9 @@
+started_at=2026-10-27T10:12:46Z
+head=b3545a4e59d8a1fd716f6aa9865c3257c3c92411
+branch=experiment/oom-recovery-robustness
+status=?? experiment-output/;
+Linux remoteseaview 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       6.2Gi       1.8Gi        11Mi       3.8Gi       5.3Gi
+Swap:          4.0Gi       2.9Gi       1.1Gi
+QEMU emulator version 6.2.0 (Debian 1:6.2+dfsg-2ubuntu6.31)

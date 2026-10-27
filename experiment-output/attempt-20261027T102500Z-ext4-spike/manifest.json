@@ -1,0 +1,15 @@
+{
+  "schema": "dragonos.ext4-create-delete-10k.spike.v1",
+  "branch": "experiment/oom-recovery-robustness",
+  "source_head": "b3545a4e59d8a1fd716f6aa9865c3257c3c92411",
+  "master_base": "45754bdcf3d93d337ec1936c14fcdadc40041b3b",
+  "platform": "x86_64",
+  "accelerator": "kvm",
+  "guest_memory": "2G",
+  "guest_vcpus": 2,
+  "disk_snapshot": true,
+  "test_case": "ext4_create_delete_files_10k_ops",
+  "runner_command": "sh run.sh --only ext4_create_delete_files_10k_ops --samples 1 --timeout 120 --warmup 0",
+  "rounds_requested": 12,
+  "rounds_completed": 12
+}

@@ -1,0 +1,4 @@
+finished_at=2026-10-27T11:08:42Z
+rounds=12
+kernel_panic=0
+global_alloc_error=0
