@@ -1,0 +1,75 @@
+{
+  "case": "ext4_create_delete_files_10k_ops",
+  "planned_rounds": 1,
+  "completed_rounds": 1,
+  "ok_rounds": 1,
+  "status": "recovered_and_stable",
+  "artifact_rebuilt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "rc": 0,
+      "ok": true,
+      "duration_sec": 48.708191369019914,
+      "metrics": [
+        {
+          "name": "ext4_create_delete_files_10k_ops",
+          "category": "filesystem",
+          "binary": "lat_fs",
+          "metric_type": "ops",
+          "unit": "ops/sec",
+          "bigger_is_better": true,
+          "description": "ext4 create+delete throughput for 10k-byte files via lat_fs",
+          "status": "ok",
+          "samples": [
+            600
+          ],
+          "stats": {
+            "count": 1,
+            "mean": 600.0,
+            "median": 600.0,
+            "stddev": 0.0,
+            "min": 600.0,
+            "max": 600.0,
+            "cv": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "baseline": {
+    "elapsed_sec": -48.708191,
+    "MemFree_KiB": 2026324,
+    "Cached_KiB": 2932,
+    "Dirty_KiB": 16,
+    "Slab_KiB": 16628,
+    "Shmem_KiB": 12,
+    "Inodes": 131072,
+    "IUsed": 6810,
+    "IFree": 124262
+  },
+  "sample_count": 65,
+  "runner_returned_host_elapsed_sec": 51.96736843101098,
+  "latest_sample": {
+    "elapsed_sec": 960.004771,
+    "MemFree_KiB": 1994368,
+    "Cached_KiB": 5364,
+    "Dirty_KiB": 0,
+    "Slab_KiB": 37396,
+    "Shmem_KiB": 24,
+    "Inodes": 131072,
+    "IUsed": 6811,
+    "IFree": 124261,
+    "sample_duration_sec": 0.005962,
+    "inode_gap": 1,
+    "dirty_delta_KiB": -16,
+    "dirty_minus_gap12_KiB": -28,
+    "reclaim_inodes_per_sec": 0.0
+  },
+  "natural_elapsed_sec": 960.004771,
+  "near_baseline_since_sec": 825.004552,
+  "recent_reclaim_inodes_per_sec": 1.6799842193482326,
+  "estimated_remaining_sec": 0.0,
+  "stable_observation_sec": 135.00021900000002,
+  "elapsed_sec": 1012.8395467170049
+}

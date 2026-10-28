@@ -1,0 +1,86 @@
+{
+  "case": "ext4_create_delete_files_10k_ops",
+  "protocol": "single native runner then unprompted natural idle; no sync, drop_caches, umount or extra cleanup",
+  "sample_interval_sec": 15,
+  "samples": 65,
+  "runner": {
+    "rc": 0,
+    "ops_per_sec": 600,
+    "host_duration_sec": 48.708191
+  },
+  "kernel_tuning": {
+    "MAX_RECLAIMER_RUNNERS": 32,
+    "MAX_ASYNC_WRITEBACK_BATCHES": 32,
+    "DOMAIN_WRITEBACK_WINDOW": 8,
+    "PAGECACHE_IO_WORKERS": 4
+  },
+  "start": {
+    "unreclaimed_inodes": 4102,
+    "dirty_KiB": 48888
+  },
+  "end": {
+    "unreclaimed_inodes": 1,
+    "dirty_KiB": 0
+  },
+  "full_recovery_min": 13.75,
+  "observation_min": 16.0,
+  "overall_inodes_per_sec": 4.272,
+  "linear_fit_inodes_per_sec": 5.5037,
+  "linear_fit_r_squared": 0.99872,
+  "linear_fit_samples": 45,
+  "window_rates": [
+    {
+      "window_min": [
+        0,
+        2
+      ],
+      "inodes_per_sec": 6.075
+    },
+    {
+      "window_min": [
+        2,
+        4
+      ],
+      "inodes_per_sec": 5.933
+    },
+    {
+      "window_min": [
+        4,
+        6
+      ],
+      "inodes_per_sec": 5.333
+    },
+    {
+      "window_min": [
+        6,
+        8
+      ],
+      "inodes_per_sec": 5.433
+    },
+    {
+      "window_min": [
+        8,
+        10
+      ],
+      "inodes_per_sec": 5.067
+    },
+    {
+      "window_min": [
+        10,
+        12
+      ],
+      "inodes_per_sec": 4.0
+    }
+  ],
+  "dirty_per_inode_KiB": 11.92,
+  "slab_start_KiB": 93524,
+  "slab_end_KiB": 37396,
+  "slab_baseline_KiB": 16628,
+  "baseline_IFree": 124262,
+  "old_run": {
+    "start_gap": 22977,
+    "end_gap": 9034,
+    "observation_min": 140.5,
+    "stop_reason": "user_stopped_before_baseline"
+  }
+}

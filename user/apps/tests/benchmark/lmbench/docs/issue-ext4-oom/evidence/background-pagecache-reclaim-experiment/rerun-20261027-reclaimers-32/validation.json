@@ -1,0 +1,13 @@
+{
+  "qemu_pid": 2630328,
+  "qemu_exited": true,
+  "launcher_exit_code": 0,
+  "base_disk_sha256_after": "f74399d5dc76ebac7f7171e277acf723f40da2a11d3351cf87396fd468b740eb",
+  "kernel_sha256_after": "adeded29f883eb7073aef91ef6e99604079adcca25dc65946770352736db93ab",
+  "base_disk_unchanged": true,
+  "kernel_unchanged": true,
+  "sync_command_count": 0,
+  "native_runner_command_count": 1,
+  "panic_in_serial": false,
+  "sample_count": 65
+}

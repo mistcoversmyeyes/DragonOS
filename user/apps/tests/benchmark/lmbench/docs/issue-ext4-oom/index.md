@@ -40,6 +40,7 @@
 - [连续压测：两轮成功，第三轮文件创建时 panic](evidence/stress-run-experiment/report.md)。
 - [单轮静置与显式 sync 对照](evidence/sync-reclaim-experiment/report.md)。
 - [140.5 分钟后台自然回收时间曲线](evidence/background-pagecache-reclaim-experiment/report.md)。
+- [2026-10-27 复测：32 路 reclaimer 下的自然回收曲线](evidence/background-pagecache-reclaim-experiment/rerun-20261027-reclaimers-32/report.md)。
 - [历史文件创建、后台回收及直接回收 panic 现场](historical-panics.md)。
 
 附件目录和阅读说明见 [README.md](README.md)。

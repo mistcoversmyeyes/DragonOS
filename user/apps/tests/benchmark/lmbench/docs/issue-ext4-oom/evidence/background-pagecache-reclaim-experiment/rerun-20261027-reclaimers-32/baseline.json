@@ -1,0 +1,11 @@
+{
+  "elapsed_sec": -48.708191,
+  "MemFree_KiB": 2026324,
+  "Cached_KiB": 2932,
+  "Dirty_KiB": 16,
+  "Slab_KiB": 16628,
+  "Shmem_KiB": 12,
+  "Inodes": 131072,
+  "IUsed": 6810,
+  "IFree": 124262
+}

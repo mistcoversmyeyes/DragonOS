@@ -38,7 +38,8 @@ issue-ext4-oom/
         ├── serial-readable.txt
         ├── manifest.json
         ├── summary.json
-        └── validation.json
+        ├── validation.json
+        └── rerun-20261027-reclaimers-32/   # 2026-10-27 在 32 路 reclaimer 配置上的复测
 ```
 
 ## 阅读入口
@@ -49,10 +50,13 @@ issue-ext4-oom/
 | [连续压测报告](evidence/stress-run-experiment/report.md) | 查看资源积压、物理内存收支及首个 panic |
 | [sync 对照报告](evidence/sync-reclaim-experiment/report.md) | 比较短时自然回收与显式同步后的资源变化 |
 | [后台自然回收报告](evidence/background-pagecache-reclaim-experiment/report.md) | 查看 140.5 分钟的实测曲线和回收速率 |
+| [32 路 reclaimer 自然回收复测](evidence/background-pagecache-reclaim-experiment/rerun-20261027-reclaimers-32/report.md) | 查看提高回收预算后的曲线形状与新旧斜率对比 |
 | [历史现场](historical-panics.md) | 核对早期 ENOSPC 和不同分配失败调用栈 |
 
 三组实验分别从全新 snapshot guest 开始，使用相同源码提交、内核和基础镜像，不是同一台 guest 上连续经历的三个阶段。各目录的 `manifest.json` 记录原 attempt 标识，标识中的时间为 UTC；报告中的墙钟开始时间使用北京时间，时间曲线使用宿主 monotonic 计时。
 
 CSV、原始串口和图像按原实验文件逐字节归档；`serial-readable.txt` 是当时已经生成的可读副本，去除了 ANSI、CR 和 NUL。JSON 元数据移除了宿主文件系统路径，并补充由实际启动参数和预检记录核对的环境字段；测量数值、返回码和产物身份保持不变。原实验目录及历史记录仍保留，阅读本目录不需要访问那些宿主路径。
+
+`rerun-20261027-reclaimers-32` 是同一用例在不同起始压力下的单轮复测，其起始 inode 缺口小于 2026-10-03 的运行，因此两轮应比较斜率而不是总耗时。
 
 `background-pagecache-reclaim-experiment` 在用户要求下提前停止。它记录完整的已观测时段，不表示 inode 已全部回收；图中没有把线性外推当成实测数据。`sync` 对照中的显式同步是诊断干预，没有加入 runner。

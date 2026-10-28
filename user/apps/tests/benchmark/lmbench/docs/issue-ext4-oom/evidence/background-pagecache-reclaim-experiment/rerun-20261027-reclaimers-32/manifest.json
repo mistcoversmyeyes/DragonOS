@@ -1,0 +1,29 @@
+{
+  "schema": "dragonos.ext4-create-delete-10k.natural-idle-curve.v1",
+  "experiment": "single-native-run-natural-idle",
+  "branch": "experiment/lmbench-pagecache-20261022",
+  "source_head": "2db8a6f4875e6e2b130f0bd0b2f357a52fc1fce4",
+  "master_base": "45754bdcf3d93d337ec1936c14fcdadc40041b3b",
+  "source_worktree": "/home/yuming/project_ongoing/DragonOSDev/DragonOS/.worktrees/experiment-pagecache-curve-20261027 (detached at source_head)",
+  "artifact_rebuilt": false,
+  "kind": "ext4",
+  "kernel_sha256": "adeded29f883eb7073aef91ef6e99604079adcca25dc65946770352736db93ab",
+  "base_disk_sha256": "f74399d5dc76ebac7f7171e277acf723f40da2a11d3351cf87396fd468b740eb",
+  "disk_origin": "fresh write_diskimage from ubuntu2404 plus hash-verified lmbench sysroot reused from branch worktree",
+  "kernel_tuning": {
+    "MAX_RECLAIMER_RUNNERS": 32,
+    "MAX_ASYNC_WRITEBACK_BATCHES": 32,
+    "DOMAIN_WRITEBACK_WINDOW": 8,
+    "PAGECACHE_IO_WORKERS": 4
+  },
+  "runner_command": "sh run.sh --only ext4_create_delete_files_10k_ops --samples 1 --timeout 120 --warmup 0",
+  "sample_interval_sec": 15,
+  "natural_idle_limit_sec": 21600,
+  "interventions": "none; no sync, drop_caches, umount, or extra cleanup",
+  "controller": "/home/yuming/project_ongoing/DragonOSDev/DragonOS/.worktrees/experiment-pagecache-curve-20261027/experiment-output/attempt-natural-idle-20261027T145113Z/controller.py",
+  "near_baseline_inode_tolerance": 2,
+  "stable_window_sec": 120,
+  "stable_cached_tolerance_KiB": 64,
+  "stable_dirty_tolerance_KiB": 24,
+  "hashes_verified_before": true
+}
