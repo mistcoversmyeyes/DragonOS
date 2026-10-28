@@ -1,0 +1,252 @@
+[
+  {
+    "phase": "individual:mem_copy_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:mem_read_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:mem_write_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:mem_mmap_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:mem_mmap_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:mem_pagefault_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:process_fork_lat",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:process_exec_lat",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:process_ctx_lat",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:process_getppid_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:process_shell_lat",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:pipe_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:pipe_bw",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:fifo_lat",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:unix_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:unix_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:unix_connect_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:semaphore_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:signal_catch_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:signal_install_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:signal_prot_lat",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:vfs_open_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:vfs_read_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:vfs_write_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:vfs_fstat_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:vfs_stat_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:vfs_fcntl_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:vfs_select_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:vfs_read_pagecache_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:ext4_create_delete_files_0k_ops",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:ext4_create_delete_files_10k_ops",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:ramfs_create_delete_files_0k_ops",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "serial-readable.txt"
+  },
+  {
+    "phase": "individual:ramfs_create_delete_files_10k_ops",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:ext4_copy_files_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:ramfs_copy_files_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_loopback_lat",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_loopback_bw_128",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_loopback_bw_4k",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_loopback_bw_64k",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_loopback_connect_lat",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_loopback_select_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_loopback_http_bw",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_virtio_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_virtio_bw_128",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_virtio_bw_64k",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:tcp_virtio_connect_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:udp_loopback_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "individual:udp_virtio_lat",
+    "value_and_source": "1000000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "full-active",
+    "value_and_source": "50000 (calibrated by enough tool)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "phase": "full-all",
+    "value_and_source": "50000 (fallback: enough tool failed)",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  }
+]

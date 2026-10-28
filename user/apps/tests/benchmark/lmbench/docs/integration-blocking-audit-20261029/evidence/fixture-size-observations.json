@@ -1,0 +1,22 @@
+[
+  {
+    "line": "/ext4-recovery-3/test_file 0",
+    "phase": "full-active",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "line": "/ext4-recovery-3/zero_file 67108864",
+    "phase": "full-active",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "line": "/ext4-recovery-3/test_file 67108864",
+    "phase": "full-all",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  },
+  {
+    "line": "/ext4-recovery-3/zero_file 67108864",
+    "phase": "full-all",
+    "serial": "continuation-boot-04/serial-readable.txt"
+  }
+]

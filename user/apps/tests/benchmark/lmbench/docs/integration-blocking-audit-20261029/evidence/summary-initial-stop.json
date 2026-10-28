@@ -1,0 +1,36 @@
+{
+  "state": {
+    "state": "stopped",
+    "guard_pid": 3164966,
+    "qemu_pid": 3164967,
+    "phase": "individual:ramfs_create_delete_files_0k_ops",
+    "current_case": "ramfs_create_delete_files_0k_ops",
+    "last_case": "ramfs_create_delete_files_0k_ops",
+    "completed_phases": 31,
+    "groups": {
+      "individual": {
+        "observed": 32,
+        "passed": 30,
+        "blocked": 2
+      },
+      "full-active": {
+        "observed": 0,
+        "passed": 0,
+        "blocked": 0
+      },
+      "full-all": {
+        "observed": 0,
+        "passed": 0,
+        "blocked": 0
+      }
+    },
+    "initialized": true,
+    "elapsed_s": 1740,
+    "reason": "case_guard_timeout_180s",
+    "writable_image": "/tmp/lmbench-shared-20261028T154659Z/session.qcow2",
+    "evidence": "/home/yuming/project_ongoing/DragonOSDev/DragonOS/.worktrees/integration-lmbench/experiment-output/attempt-20261028T154659Z-shared-session"
+  },
+  "postprocess_error": "AttributeError: Python 3.10 hashlib.file_digest unavailable",
+  "pre_resume_overlay_copy": "/tmp/lmbench-shared-20261028T154659Z/session-before-continuation.qcow2",
+  "memory_state_lost_on_forced_restart": true
+}

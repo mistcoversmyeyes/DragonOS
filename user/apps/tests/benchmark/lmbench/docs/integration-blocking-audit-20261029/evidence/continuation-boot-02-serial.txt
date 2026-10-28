@@ -1,0 +1,27 @@
+
+[rcS] Running system init script...
+ ____                                      ___   ____ 
+|  _ \  _ __   __ _   __ _   ___   _ __   / _ \ / ___| 
+| | | || '__| / _` | / _` | / _ \ | '_ \ | | | |\___ \  
+| |_| || |   | (_| || (_| || (_) || | | || |_| | ___) |
+|____/ |_|    \__,_| \__, | \___/ |_| |_| \___/ |____/ 
+                     |___/     
+ DragonOS - Lightweight Cloud-Native Kernel
+ Copyright: DragonOS Community. 2022-2026, All rights reserved.
+ Version: [1;32m#4-dragonos-0.4.0 Wed Oct 28 15:00:47 UTC 2026[0m
+ 
+You can visit the project via:
+
+[1;36m    Official Website: https://DragonOS.org
+[0m[1;33m    GitHub: https://github.com/DragonOS-Community/DragonOS
+[0m
+ Maintainer: longjin <longjin@DragonOS.org>
+ Get contact with the community: <contact@DragonOS.org>
+
+[1;33m Welcome to join our development community on GitHub!
+[0m
+[rcS] apt detected, switching Ubuntu 24.04 apt sources to USTC...
+
+Please press Enter to activate this console. 
+stty -echo; echo AUDIT_CONTROL_READY
+[01;32mroot@dragonos[00m:[01;34m~[00m# 

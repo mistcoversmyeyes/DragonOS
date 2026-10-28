@@ -1,0 +1,138 @@
+{
+  "all_cases_observed": true,
+  "groups": {
+    "individual": {
+      "observed": 48,
+      "passed": 45,
+      "blocked": 3
+    },
+    "full-active": {
+      "observed": 43,
+      "passed": 41,
+      "blocked": 2
+    },
+    "full-all": {
+      "observed": 48,
+      "passed": 47,
+      "blocked": 1
+    }
+  },
+  "base_unchanged": true,
+  "kernel_unchanged": true,
+  "writable_image_retained": "/tmp/lmbench-shared-20261028T154659Z/session.qcow2",
+  "preexisting_changes_unchanged": {
+    "config/app-blocklist.toml": true,
+    "tools/Cargo.lock": true,
+    "user/apps/tests/benchmark/lmbench/whitelist.txt": true
+  },
+  "continuation_phases": [
+    {
+      "phase": "individual:ramfs_create_delete_files_10k_ops",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:ext4_copy_files_bw",
+      "rc": 1,
+      "segment": 3
+    },
+    {
+      "phase": "individual:ramfs_copy_files_bw",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_loopback_lat",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_loopback_bw_128",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_loopback_bw_4k",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_loopback_bw_64k",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_loopback_connect_lat",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_loopback_select_lat",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_loopback_http_bw",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_virtio_lat",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_virtio_bw_128",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_virtio_bw_64k",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:tcp_virtio_connect_lat",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:udp_loopback_lat",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "individual:udp_virtio_lat",
+      "rc": 0,
+      "segment": 3
+    },
+    {
+      "phase": "full-active",
+      "rc": 1,
+      "segment": 3
+    },
+    {
+      "phase": "full-all",
+      "rc": 1,
+      "segment": 3
+    }
+  ],
+  "guard_interventions": [],
+  "restart_segments": 4,
+  "remaining": [],
+  "final_cleanup_rc": null,
+  "original_guard_error": "Python 3.10 hashlib.file_digest unavailable; separately recovered",
+  "final_run_state": "finished_with_cleanup_block",
+  "final_guard_reason": "phase_progress_timeout_240s",
+  "final_cleanup_completed": false,
+  "final_sync_confirmed": false,
+  "actual_boot_directories": [
+    "continuation-boot-02",
+    "continuation-boot-03",
+    "continuation-boot-04"
+  ],
+  "measurement_segments": [
+    0,
+    3
+  ]
+}

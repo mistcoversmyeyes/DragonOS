@@ -1,0 +1,4207 @@
+[
+  {
+    "test_case_name": "mem_copy_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_copy_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory copy bandwidth via bw_mem fcp (64MB)",
+      "status": "ok",
+      "samples": [
+        4037.35
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4037.35,
+        "median": 4037.35,
+        "stddev": 0.0,
+        "min": 4037.35,
+        "max": 4037.35,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "mem_read_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_read_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory read bandwidth via bw_mem frd (512MB)",
+      "status": "ok",
+      "samples": [
+        9602.44
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 9602.44,
+        "median": 9602.44,
+        "stddev": 0.0,
+        "min": 9602.44,
+        "max": 9602.44,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "mem_write_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_write_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory write bandwidth via bw_mem fwr (512MB)",
+      "status": "ok",
+      "samples": [
+        4449.38
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4449.38,
+        "median": 4449.38,
+        "stddev": 0.0,
+        "min": 4449.38,
+        "max": 4449.38,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "mem_mmap_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_mmap_bw",
+      "category": "memory",
+      "binary": "bw_mmap_rd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory mmap read bandwidth via bw_mmap_rd mmap_only (16MB)",
+      "status": "ok",
+      "samples": [
+        20388.38
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 20388.38,
+        "median": 20388.38,
+        "stddev": 0.0,
+        "min": 20388.38,
+        "max": 20388.38,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "mem_mmap_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_mmap_lat",
+      "category": "memory",
+      "binary": "lat_mmap",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Memory mmap latency via lat_mmap (4MB)",
+      "status": "ok",
+      "samples": [
+        734
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 734.0,
+        "median": 734.0,
+        "stddev": 0.0,
+        "min": 734.0,
+        "max": 734.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "mem_pagefault_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_pagefault_lat",
+      "category": "memory",
+      "binary": "lat_pagefault",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Page fault latency via lat_pagefault",
+      "status": "ok",
+      "samples": [
+        12.1371
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 12.1371,
+        "median": 12.1371,
+        "stddev": 0.0,
+        "min": 12.1371,
+        "max": 12.1371,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "process_fork_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_fork_lat",
+      "category": "process",
+      "binary": "lat_proc",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Process fork+exit latency via lat_proc fork",
+      "status": "ok",
+      "samples": [
+        1857.9423
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1857.9423,
+        "median": 1857.9423,
+        "stddev": 0.0,
+        "min": 1857.9423,
+        "max": 1857.9423,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "process_exec_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_exec_lat",
+      "category": "process",
+      "binary": "lat_proc",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Process fork+execve latency via lat_proc exec",
+      "status": "ok",
+      "samples": [
+        7107.875
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 7107.875,
+        "median": 7107.875,
+        "stddev": 0.0,
+        "min": 7107.875,
+        "max": 7107.875,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "process_ctx_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_ctx_lat",
+      "category": "process",
+      "binary": "lat_ctx",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Context switch latency via lat_ctx (18 procs)",
+      "status": "ok",
+      "samples": [
+        73.73
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 73.73,
+        "median": 73.73,
+        "stddev": 0.0,
+        "min": 73.73,
+        "max": 73.73,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "process_getppid_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_getppid_lat",
+      "category": "process",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Null syscall latency via lat_syscall null (named getppid_lat)",
+      "status": "ok",
+      "samples": [
+        1.1074
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.1074,
+        "median": 1.1074,
+        "stddev": 0.0,
+        "min": 1.1074,
+        "max": 1.1074,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "process_shell_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_shell_lat",
+      "category": "process",
+      "binary": "lat_proc",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Process fork+shell latency via lat_proc shell",
+      "status": "ok",
+      "samples": [
+        6018.7778
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 6018.7778,
+        "median": 6018.7778,
+        "stddev": 0.0,
+        "min": 6018.7778,
+        "max": 6018.7778,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "pipe_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "pipe_lat",
+      "category": "ipc",
+      "binary": "lat_pipe",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Pipe round-trip latency via lat_pipe",
+      "status": "ok",
+      "samples": [
+        318.8848
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 318.8848,
+        "median": 318.8848,
+        "stddev": 0.0,
+        "min": 318.8848,
+        "max": 318.8848,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "pipe_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "pipe_bw",
+      "category": "ipc",
+      "binary": "bw_pipe",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Pipe bandwidth via bw_pipe",
+      "status": "ok",
+      "samples": [
+        184.08
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 184.08,
+        "median": 184.08,
+        "stddev": 0.0,
+        "min": 184.08,
+        "max": 184.08,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "fifo_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "fifo_lat",
+      "category": "ipc",
+      "binary": "lat_fifo",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "FIFO latency via lat_fifo",
+      "status": "ok",
+      "samples": [
+        287.4931
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 287.4931,
+        "median": 287.4931,
+        "stddev": 0.0,
+        "min": 287.4931,
+        "max": 287.4931,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "unix_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_lat",
+      "category": "ipc",
+      "binary": "lat_unix",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "AF_UNIX stream socket latency via lat_unix",
+      "status": "ok",
+      "samples": [
+        269.377
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 269.377,
+        "median": 269.377,
+        "stddev": 0.0,
+        "min": 269.377,
+        "max": 269.377,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "unix_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_bw",
+      "category": "ipc",
+      "binary": "bw_unix",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "AF_UNIX socket bandwidth via bw_unix",
+      "status": "ok",
+      "samples": [
+        132.65
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 132.65,
+        "median": 132.65,
+        "stddev": 0.0,
+        "min": 132.65,
+        "max": 132.65,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "unix_connect_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_connect_lat",
+      "category": "ipc",
+      "binary": "lat_unix_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "AF_UNIX connect latency via lat_unix_connect",
+      "status": "ok",
+      "samples": [
+        522.8324
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 522.8324,
+        "median": 522.8324,
+        "stddev": 0.0,
+        "min": 522.8324,
+        "max": 522.8324,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "semaphore_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "semaphore_lat",
+      "category": "ipc",
+      "binary": "lat_sem",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Semaphore latency via lat_sem",
+      "status": "ok",
+      "samples": [
+        38.5111
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 38.5111,
+        "median": 38.5111,
+        "stddev": 0.0,
+        "min": 38.5111,
+        "max": 38.5111,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "signal_catch_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_catch_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal catch/handler overhead via lat_sig catch",
+      "status": "ok",
+      "samples": [
+        10.697
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 10.697,
+        "median": 10.697,
+        "stddev": 0.0,
+        "min": 10.697,
+        "max": 10.697,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "signal_install_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_install_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal handler installation latency via lat_sig install",
+      "status": "ok",
+      "samples": [
+        0.8344
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 0.8344,
+        "median": 0.8344,
+        "stddev": 0.0,
+        "min": 0.8344,
+        "max": 0.8344,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "signal_prot_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_prot_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal protection fault latency via lat_sig prot",
+      "status": "ok",
+      "samples": [
+        2.9698
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2.9698,
+        "median": 2.9698,
+        "stddev": 0.0,
+        "min": 2.9698,
+        "max": 2.9698,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "vfs_open_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_open_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "open/close syscall latency via lat_syscall open",
+      "status": "ok",
+      "samples": [
+        34.904
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 34.904,
+        "median": 34.904,
+        "stddev": 0.0,
+        "min": 34.904,
+        "max": 34.904,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "vfs_read_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_read_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "read syscall latency via lat_syscall read",
+      "status": "ok",
+      "samples": [
+        5.4329
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 5.4329,
+        "median": 5.4329,
+        "stddev": 0.0,
+        "min": 5.4329,
+        "max": 5.4329,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "vfs_write_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_write_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "write syscall latency via lat_syscall write",
+      "status": "ok",
+      "samples": [
+        8.3744
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 8.3744,
+        "median": 8.3744,
+        "stddev": 0.0,
+        "min": 8.3744,
+        "max": 8.3744,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "vfs_fstat_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_fstat_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "fstat syscall latency via lat_syscall fstat",
+      "status": "ok",
+      "samples": [
+        2.7745
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2.7745,
+        "median": 2.7745,
+        "stddev": 0.0,
+        "min": 2.7745,
+        "max": 2.7745,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "vfs_stat_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_stat_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "stat syscall latency via lat_syscall stat",
+      "status": "ok",
+      "samples": [
+        18.9146
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 18.9146,
+        "median": 18.9146,
+        "stddev": 0.0,
+        "min": 18.9146,
+        "max": 18.9146,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "vfs_fcntl_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_fcntl_lat",
+      "category": "vfs",
+      "binary": "lat_fcntl",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "fcntl lock latency via lat_fcntl",
+      "status": "ok",
+      "samples": [
+        13.3657
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 13.3657,
+        "median": 13.3657,
+        "stddev": 0.0,
+        "min": 13.3657,
+        "max": 13.3657,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "vfs_select_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_select_lat",
+      "category": "vfs",
+      "binary": "lat_select",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "select on file fd latency via lat_select file",
+      "status": "ok",
+      "samples": [
+        105.9622
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 105.9622,
+        "median": 105.9622,
+        "stddev": 0.0,
+        "min": 105.9622,
+        "max": 105.9622,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "vfs_read_pagecache_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_read_pagecache_bw",
+      "category": "vfs",
+      "binary": "bw_file_rd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "File read pagecache bandwidth via bw_file_rd io_only (64MB)",
+      "status": "ok",
+      "samples": [
+        628.59
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 628.59,
+        "median": 628.59,
+        "stddev": 0.0,
+        "min": 628.59,
+        "max": 628.59,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "ext4_create_delete_files_0k_ops",
+    "mode": "individual",
+    "is_able_to_run": false,
+    "reason_of_block": "incomplete samples (0/1): timeout; === Running ext4_create_delete_files_0k_ops test === 0k 1308 91 453 1k 872 639",
+    "status": "failed",
+    "metric": {
+      "name": "ext4_create_delete_files_0k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ext4 create+delete file ops/sec for 0k-byte files via lat_fs",
+      "status": "failed",
+      "error": "incomplete samples (0/1): timeout",
+      "raw_tail": "=== Running ext4_create_delete_files_0k_ops test === 0k 1308 91 453 1k 872 639"
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "ext4_create_delete_files_10k_ops",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ext4_create_delete_files_10k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ext4 create+delete throughput for 10k-byte files via lat_fs",
+      "status": "ok",
+      "samples": [
+        55
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 55.0,
+        "median": 55.0,
+        "stddev": 0.0,
+        "min": 55.0,
+        "max": 55.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 0
+  },
+  {
+    "test_case_name": "ramfs_create_delete_files_0k_ops",
+    "mode": "individual",
+    "is_able_to_run": false,
+    "reason_of_block": "case_guard_timeout_180s",
+    "status": "interrupted",
+    "segment": 0
+  },
+  {
+    "test_case_name": "ramfs_create_delete_files_10k_ops",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ramfs_create_delete_files_10k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ramfs create+delete file ops/sec for 10k-byte files via lat_fs",
+      "status": "ok",
+      "samples": [
+        2446
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2446.0,
+        "median": 2446.0,
+        "stddev": 0.0,
+        "min": 2446.0,
+        "max": 2446.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ext4_copy_files_bw",
+    "mode": "individual",
+    "is_able_to_run": false,
+    "reason_of_block": "incomplete samples (0/1): timeout; === Running ext4_copy_files_bw test ===",
+    "status": "failed",
+    "metric": {
+      "name": "ext4_copy_files_bw",
+      "category": "filesystem",
+      "binary": "lmdd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "ext4 file copy bandwidth via lmdd",
+      "status": "failed",
+      "error": "incomplete samples (0/1): timeout",
+      "raw_tail": "=== Running ext4_copy_files_bw test ==="
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ramfs_copy_files_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ramfs_copy_files_bw",
+      "category": "filesystem",
+      "binary": "lmdd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "ramfs file copy bandwidth via lmdd",
+      "status": "ok",
+      "samples": [
+        190.5311
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 190.5311,
+        "median": 190.5311,
+        "stddev": 0.0,
+        "min": 190.5311,
+        "max": 190.5311,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_lat",
+      "category": "network",
+      "binary": "lat_tcp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP loopback round-trip latency via lat_tcp",
+      "status": "ok",
+      "samples": [
+        891.8917
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 891.8917,
+        "median": 891.8917,
+        "stddev": 0.0,
+        "min": 891.8917,
+        "max": 891.8917,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_128",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_128",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (128B)",
+      "status": "ok",
+      "samples": [
+        1.09
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.09,
+        "median": 1.09,
+        "stddev": 0.0,
+        "min": 1.09,
+        "max": 1.09,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_4k",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_4k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (4KB)",
+      "status": "ok",
+      "samples": [
+        25.75
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 25.75,
+        "median": 25.75,
+        "stddev": 0.0,
+        "min": 25.75,
+        "max": 25.75,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_64k",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_64k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (64KB)",
+      "status": "ok",
+      "samples": [
+        46.03
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 46.03,
+        "median": 46.03,
+        "stddev": 0.0,
+        "min": 46.03,
+        "max": 46.03,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_connect_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_connect_lat",
+      "category": "network",
+      "binary": "lat_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP loopback connect latency via lat_connect (127.0.0.1)",
+      "status": "ok",
+      "samples": [
+        3121.3
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3121.3,
+        "median": 3121.3,
+        "stddev": 0.0,
+        "min": 3121.3,
+        "max": 3121.3,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_select_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_select_lat",
+      "category": "network",
+      "binary": "lat_select",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "select on tcp fd latency via lat_select tcp",
+      "status": "ok",
+      "samples": [
+        2367.7427
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2367.7427,
+        "median": 2367.7427,
+        "stddev": 0.0,
+        "min": 2367.7427,
+        "max": 2367.7427,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_http_bw",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_http_bw",
+      "category": "network",
+      "binary": "lat_http",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback HTTP bandwidth via lat_http (lmhttp server)",
+      "status": "ok",
+      "samples": [
+        206.66
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 206.66,
+        "median": 206.66,
+        "stddev": 0.0,
+        "min": 206.66,
+        "max": 206.66,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_lat",
+      "category": "network",
+      "binary": "lat_tcp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP virtio latency via lat_tcp (configured local address)",
+      "status": "ok",
+      "samples": [
+        814.9312
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 814.9312,
+        "median": 814.9312,
+        "stddev": 0.0,
+        "min": 814.9312,
+        "max": 814.9312,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_bw_128",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_bw_128",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP virtio bandwidth via bw_tcp (128B, configured local address)",
+      "status": "ok",
+      "samples": [
+        1.24
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.24,
+        "median": 1.24,
+        "stddev": 0.0,
+        "min": 1.24,
+        "max": 1.24,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_bw_64k",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_bw_64k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP virtio bandwidth via bw_tcp (64KB, configured local address)",
+      "status": "ok",
+      "samples": [
+        27.14
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 27.14,
+        "median": 27.14,
+        "stddev": 0.0,
+        "min": 27.14,
+        "max": 27.14,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_connect_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_connect_lat",
+      "category": "network",
+      "binary": "lat_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP virtio connect latency via lat_connect (configured local address)",
+      "status": "ok",
+      "samples": [
+        2776.6017
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2776.6017,
+        "median": 2776.6017,
+        "stddev": 0.0,
+        "min": 2776.6017,
+        "max": 2776.6017,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "udp_loopback_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "udp_loopback_lat",
+      "category": "network",
+      "binary": "lat_udp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "UDP loopback latency via lat_udp (127.0.0.1)",
+      "status": "ok",
+      "samples": [
+        340.1486
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 340.1486,
+        "median": 340.1486,
+        "stddev": 0.0,
+        "min": 340.1486,
+        "max": 340.1486,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "udp_virtio_lat",
+    "mode": "individual",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "udp_virtio_lat",
+      "category": "network",
+      "binary": "lat_udp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "UDP virtio latency via lat_udp (configured local address)",
+      "status": "ok",
+      "samples": [
+        790.8644
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 790.8644,
+        "median": 790.8644,
+        "stddev": 0.0,
+        "min": 790.8644,
+        "max": 790.8644,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_copy_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_copy_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory copy bandwidth via bw_mem fcp (64MB)",
+      "status": "ok",
+      "samples": [
+        4646.62
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4646.62,
+        "median": 4646.62,
+        "stddev": 0.0,
+        "min": 4646.62,
+        "max": 4646.62,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_read_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_read_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory read bandwidth via bw_mem frd (512MB)",
+      "status": "ok",
+      "samples": [
+        10914.78
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 10914.78,
+        "median": 10914.78,
+        "stddev": 0.0,
+        "min": 10914.78,
+        "max": 10914.78,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_write_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_write_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory write bandwidth via bw_mem fwr (512MB)",
+      "status": "ok",
+      "samples": [
+        3336.92
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3336.92,
+        "median": 3336.92,
+        "stddev": 0.0,
+        "min": 3336.92,
+        "max": 3336.92,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_mmap_bw",
+    "mode": "full-active",
+    "is_able_to_run": false,
+    "reason_of_block": "incomplete samples (0/1); === Running mem_mmap_bw test === <size> out of range!",
+    "status": "failed",
+    "metric": {
+      "name": "mem_mmap_bw",
+      "category": "memory",
+      "binary": "bw_mmap_rd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory mmap read bandwidth via bw_mmap_rd mmap_only (16MB)",
+      "status": "failed",
+      "error": "incomplete samples (0/1)",
+      "raw_tail": "=== Running mem_mmap_bw test === <size> out of range!"
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_mmap_lat",
+    "mode": "full-active",
+    "is_able_to_run": false,
+    "reason_of_block": "incomplete samples (0/1); === Running mem_mmap_lat test === Input file too small lmbench: invalid measurement output",
+    "status": "failed",
+    "metric": {
+      "name": "mem_mmap_lat",
+      "category": "memory",
+      "binary": "lat_mmap",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Memory mmap latency via lat_mmap (4MB)",
+      "status": "failed",
+      "error": "incomplete samples (0/1)",
+      "raw_tail": "=== Running mem_mmap_lat test === Input file too small lmbench: invalid measurement output"
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_pagefault_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_pagefault_lat",
+      "category": "memory",
+      "binary": "lat_pagefault",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Page fault latency via lat_pagefault",
+      "status": "ok",
+      "samples": [
+        3.9099
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3.9099,
+        "median": 3.9099,
+        "stddev": 0.0,
+        "min": 3.9099,
+        "max": 3.9099,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_fork_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_fork_lat",
+      "category": "process",
+      "binary": "lat_proc",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Process fork+exit latency via lat_proc fork",
+      "status": "ok",
+      "samples": [
+        1045.0385
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1045.0385,
+        "median": 1045.0385,
+        "stddev": 0.0,
+        "min": 1045.0385,
+        "max": 1045.0385,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_ctx_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_ctx_lat",
+      "category": "process",
+      "binary": "lat_ctx",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Context switch latency via lat_ctx (18 procs)",
+      "status": "ok",
+      "samples": [
+        105.74
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 105.74,
+        "median": 105.74,
+        "stddev": 0.0,
+        "min": 105.74,
+        "max": 105.74,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_getppid_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_getppid_lat",
+      "category": "process",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Null syscall latency via lat_syscall null (named getppid_lat)",
+      "status": "ok",
+      "samples": [
+        2.6509
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2.6509,
+        "median": 2.6509,
+        "stddev": 0.0,
+        "min": 2.6509,
+        "max": 2.6509,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_shell_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_shell_lat",
+      "category": "process",
+      "binary": "lat_proc",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Process fork+shell latency via lat_proc shell",
+      "status": "ok",
+      "samples": [
+        4007.3125
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4007.3125,
+        "median": 4007.3125,
+        "stddev": 0.0,
+        "min": 4007.3125,
+        "max": 4007.3125,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "pipe_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "pipe_lat",
+      "category": "ipc",
+      "binary": "lat_pipe",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Pipe round-trip latency via lat_pipe",
+      "status": "ok",
+      "samples": [
+        247.1844
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 247.1844,
+        "median": 247.1844,
+        "stddev": 0.0,
+        "min": 247.1844,
+        "max": 247.1844,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "pipe_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "pipe_bw",
+      "category": "ipc",
+      "binary": "bw_pipe",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Pipe bandwidth via bw_pipe",
+      "status": "ok",
+      "samples": [
+        423.22
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 423.22,
+        "median": 423.22,
+        "stddev": 0.0,
+        "min": 423.22,
+        "max": 423.22,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "unix_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_lat",
+      "category": "ipc",
+      "binary": "lat_unix",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "AF_UNIX stream socket latency via lat_unix",
+      "status": "ok",
+      "samples": [
+        226.0925
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 226.0925,
+        "median": 226.0925,
+        "stddev": 0.0,
+        "min": 226.0925,
+        "max": 226.0925,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "unix_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_bw",
+      "category": "ipc",
+      "binary": "bw_unix",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "AF_UNIX socket bandwidth via bw_unix",
+      "status": "ok",
+      "samples": [
+        137.47
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 137.47,
+        "median": 137.47,
+        "stddev": 0.0,
+        "min": 137.47,
+        "max": 137.47,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "unix_connect_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_connect_lat",
+      "category": "ipc",
+      "binary": "lat_unix_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "AF_UNIX connect latency via lat_unix_connect",
+      "status": "ok",
+      "samples": [
+        253.6916
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 253.6916,
+        "median": 253.6916,
+        "stddev": 0.0,
+        "min": 253.6916,
+        "max": 253.6916,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "semaphore_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "semaphore_lat",
+      "category": "ipc",
+      "binary": "lat_sem",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Semaphore latency via lat_sem",
+      "status": "ok",
+      "samples": [
+        40.9281
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 40.9281,
+        "median": 40.9281,
+        "stddev": 0.0,
+        "min": 40.9281,
+        "max": 40.9281,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "signal_catch_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_catch_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal catch/handler overhead via lat_sig catch",
+      "status": "ok",
+      "samples": [
+        13.0207
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 13.0207,
+        "median": 13.0207,
+        "stddev": 0.0,
+        "min": 13.0207,
+        "max": 13.0207,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "signal_install_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_install_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal handler installation latency via lat_sig install",
+      "status": "ok",
+      "samples": [
+        1.472
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.472,
+        "median": 1.472,
+        "stddev": 0.0,
+        "min": 1.472,
+        "max": 1.472,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "signal_prot_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_prot_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal protection fault latency via lat_sig prot",
+      "status": "ok",
+      "samples": [
+        2.0994
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2.0994,
+        "median": 2.0994,
+        "stddev": 0.0,
+        "min": 2.0994,
+        "max": 2.0994,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_open_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_open_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "open/close syscall latency via lat_syscall open",
+      "status": "ok",
+      "samples": [
+        40.5962
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 40.5962,
+        "median": 40.5962,
+        "stddev": 0.0,
+        "min": 40.5962,
+        "max": 40.5962,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_read_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_read_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "read syscall latency via lat_syscall read",
+      "status": "ok",
+      "samples": [
+        6.8741
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 6.8741,
+        "median": 6.8741,
+        "stddev": 0.0,
+        "min": 6.8741,
+        "max": 6.8741,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_write_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_write_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "write syscall latency via lat_syscall write",
+      "status": "ok",
+      "samples": [
+        6.91
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 6.91,
+        "median": 6.91,
+        "stddev": 0.0,
+        "min": 6.91,
+        "max": 6.91,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_fstat_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_fstat_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "fstat syscall latency via lat_syscall fstat",
+      "status": "ok",
+      "samples": [
+        3.3407
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3.3407,
+        "median": 3.3407,
+        "stddev": 0.0,
+        "min": 3.3407,
+        "max": 3.3407,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_stat_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_stat_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "stat syscall latency via lat_syscall stat",
+      "status": "ok",
+      "samples": [
+        21.2954
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 21.2954,
+        "median": 21.2954,
+        "stddev": 0.0,
+        "min": 21.2954,
+        "max": 21.2954,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_select_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_select_lat",
+      "category": "vfs",
+      "binary": "lat_select",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "select on file fd latency via lat_select file",
+      "status": "ok",
+      "samples": [
+        125.3058
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 125.3058,
+        "median": 125.3058,
+        "stddev": 0.0,
+        "min": 125.3058,
+        "max": 125.3058,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_read_pagecache_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_read_pagecache_bw",
+      "category": "vfs",
+      "binary": "bw_file_rd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "File read pagecache bandwidth via bw_file_rd io_only (64MB)",
+      "status": "ok",
+      "samples": [
+        4215016.04
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4215016.04,
+        "median": 4215016.04,
+        "stddev": 0.0,
+        "min": 4215016.04,
+        "max": 4215016.04,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ramfs_create_delete_files_0k_ops",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ramfs_create_delete_files_0k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ramfs create+delete file ops/sec for 0k-byte files via lat_fs",
+      "status": "ok",
+      "samples": [
+        15060
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 15060.0,
+        "median": 15060.0,
+        "stddev": 0.0,
+        "min": 15060.0,
+        "max": 15060.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ramfs_create_delete_files_10k_ops",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ramfs_create_delete_files_10k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ramfs create+delete file ops/sec for 10k-byte files via lat_fs",
+      "status": "ok",
+      "samples": [
+        3490
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3490.0,
+        "median": 3490.0,
+        "stddev": 0.0,
+        "min": 3490.0,
+        "max": 3490.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ext4_copy_files_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ext4_copy_files_bw",
+      "category": "filesystem",
+      "binary": "lmdd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "ext4 file copy bandwidth via lmdd",
+      "status": "ok",
+      "samples": [
+        20.8284
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 20.8284,
+        "median": 20.8284,
+        "stddev": 0.0,
+        "min": 20.8284,
+        "max": 20.8284,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ramfs_copy_files_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ramfs_copy_files_bw",
+      "category": "filesystem",
+      "binary": "lmdd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "ramfs file copy bandwidth via lmdd",
+      "status": "ok",
+      "samples": [
+        95.1366
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 95.1366,
+        "median": 95.1366,
+        "stddev": 0.0,
+        "min": 95.1366,
+        "max": 95.1366,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_lat",
+      "category": "network",
+      "binary": "lat_tcp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP loopback round-trip latency via lat_tcp",
+      "status": "ok",
+      "samples": [
+        844.6856
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 844.6856,
+        "median": 844.6856,
+        "stddev": 0.0,
+        "min": 844.6856,
+        "max": 844.6856,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_128",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_128",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (128B)",
+      "status": "ok",
+      "samples": [
+        1.3
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.3,
+        "median": 1.3,
+        "stddev": 0.0,
+        "min": 1.3,
+        "max": 1.3,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_4k",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_4k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (4KB)",
+      "status": "ok",
+      "samples": [
+        43.53
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 43.53,
+        "median": 43.53,
+        "stddev": 0.0,
+        "min": 43.53,
+        "max": 43.53,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_64k",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_64k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (64KB)",
+      "status": "ok",
+      "samples": [
+        47.51
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 47.51,
+        "median": 47.51,
+        "stddev": 0.0,
+        "min": 47.51,
+        "max": 47.51,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_connect_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_connect_lat",
+      "category": "network",
+      "binary": "lat_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP loopback connect latency via lat_connect (127.0.0.1)",
+      "status": "ok",
+      "samples": [
+        2859.1818
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2859.1818,
+        "median": 2859.1818,
+        "stddev": 0.0,
+        "min": 2859.1818,
+        "max": 2859.1818,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_select_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_select_lat",
+      "category": "network",
+      "binary": "lat_select",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "select on tcp fd latency via lat_select tcp",
+      "status": "ok",
+      "samples": [
+        1640.3143
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1640.3143,
+        "median": 1640.3143,
+        "stddev": 0.0,
+        "min": 1640.3143,
+        "max": 1640.3143,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_http_bw",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_http_bw",
+      "category": "network",
+      "binary": "lat_http",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback HTTP bandwidth via lat_http (lmhttp server)",
+      "status": "ok",
+      "samples": [
+        1.51
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.51,
+        "median": 1.51,
+        "stddev": 0.0,
+        "min": 1.51,
+        "max": 1.51,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_lat",
+      "category": "network",
+      "binary": "lat_tcp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP virtio latency via lat_tcp (configured local address)",
+      "status": "ok",
+      "samples": [
+        1008.9219
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1008.9219,
+        "median": 1008.9219,
+        "stddev": 0.0,
+        "min": 1008.9219,
+        "max": 1008.9219,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_bw_128",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_bw_128",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP virtio bandwidth via bw_tcp (128B, configured local address)",
+      "status": "ok",
+      "samples": [
+        1.29
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.29,
+        "median": 1.29,
+        "stddev": 0.0,
+        "min": 1.29,
+        "max": 1.29,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_bw_64k",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_bw_64k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP virtio bandwidth via bw_tcp (64KB, configured local address)",
+      "status": "ok",
+      "samples": [
+        26.83
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 26.83,
+        "median": 26.83,
+        "stddev": 0.0,
+        "min": 26.83,
+        "max": 26.83,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_connect_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_connect_lat",
+      "category": "network",
+      "binary": "lat_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP virtio connect latency via lat_connect (configured local address)",
+      "status": "ok",
+      "samples": [
+        4598.6429
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4598.6429,
+        "median": 4598.6429,
+        "stddev": 0.0,
+        "min": 4598.6429,
+        "max": 4598.6429,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "udp_loopback_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "udp_loopback_lat",
+      "category": "network",
+      "binary": "lat_udp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "UDP loopback latency via lat_udp (127.0.0.1)",
+      "status": "ok",
+      "samples": [
+        464.0047
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 464.0047,
+        "median": 464.0047,
+        "stddev": 0.0,
+        "min": 464.0047,
+        "max": 464.0047,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "udp_virtio_lat",
+    "mode": "full-active",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "udp_virtio_lat",
+      "category": "network",
+      "binary": "lat_udp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "UDP virtio latency via lat_udp (configured local address)",
+      "status": "ok",
+      "samples": [
+        4281.0415
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4281.0415,
+        "median": 4281.0415,
+        "stddev": 0.0,
+        "min": 4281.0415,
+        "max": 4281.0415,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_copy_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_copy_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory copy bandwidth via bw_mem fcp (64MB)",
+      "status": "ok",
+      "samples": [
+        4971.95
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4971.95,
+        "median": 4971.95,
+        "stddev": 0.0,
+        "min": 4971.95,
+        "max": 4971.95,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_read_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_read_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory read bandwidth via bw_mem frd (512MB)",
+      "status": "ok",
+      "samples": [
+        13230.1
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 13230.1,
+        "median": 13230.1,
+        "stddev": 0.0,
+        "min": 13230.1,
+        "max": 13230.1,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_write_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_write_bw",
+      "category": "memory",
+      "binary": "bw_mem",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory write bandwidth via bw_mem fwr (512MB)",
+      "status": "ok",
+      "samples": [
+        2343.8
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2343.8,
+        "median": 2343.8,
+        "stddev": 0.0,
+        "min": 2343.8,
+        "max": 2343.8,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_mmap_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_mmap_bw",
+      "category": "memory",
+      "binary": "bw_mmap_rd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Memory mmap read bandwidth via bw_mmap_rd mmap_only (16MB)",
+      "status": "ok",
+      "samples": [
+        15658.3
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 15658.3,
+        "median": 15658.3,
+        "stddev": 0.0,
+        "min": 15658.3,
+        "max": 15658.3,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_mmap_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_mmap_lat",
+      "category": "memory",
+      "binary": "lat_mmap",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Memory mmap latency via lat_mmap (4MB)",
+      "status": "ok",
+      "samples": [
+        11690
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 11690.0,
+        "median": 11690.0,
+        "stddev": 0.0,
+        "min": 11690.0,
+        "max": 11690.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "mem_pagefault_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "mem_pagefault_lat",
+      "category": "memory",
+      "binary": "lat_pagefault",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Page fault latency via lat_pagefault",
+      "status": "ok",
+      "samples": [
+        2.4972
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2.4972,
+        "median": 2.4972,
+        "stddev": 0.0,
+        "min": 2.4972,
+        "max": 2.4972,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_fork_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_fork_lat",
+      "category": "process",
+      "binary": "lat_proc",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Process fork+exit latency via lat_proc fork",
+      "status": "ok",
+      "samples": [
+        1105.1224
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1105.1224,
+        "median": 1105.1224,
+        "stddev": 0.0,
+        "min": 1105.1224,
+        "max": 1105.1224,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_exec_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_exec_lat",
+      "category": "process",
+      "binary": "lat_proc",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Process fork+execve latency via lat_proc exec",
+      "status": "ok",
+      "samples": [
+        3983.5714
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3983.5714,
+        "median": 3983.5714,
+        "stddev": 0.0,
+        "min": 3983.5714,
+        "max": 3983.5714,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_ctx_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_ctx_lat",
+      "category": "process",
+      "binary": "lat_ctx",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Context switch latency via lat_ctx (18 procs)",
+      "status": "ok",
+      "samples": [
+        111.34
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 111.34,
+        "median": 111.34,
+        "stddev": 0.0,
+        "min": 111.34,
+        "max": 111.34,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_getppid_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_getppid_lat",
+      "category": "process",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Null syscall latency via lat_syscall null (named getppid_lat)",
+      "status": "ok",
+      "samples": [
+        2.6884
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2.6884,
+        "median": 2.6884,
+        "stddev": 0.0,
+        "min": 2.6884,
+        "max": 2.6884,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "process_shell_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "process_shell_lat",
+      "category": "process",
+      "binary": "lat_proc",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Process fork+shell latency via lat_proc shell",
+      "status": "ok",
+      "samples": [
+        3257.1765
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3257.1765,
+        "median": 3257.1765,
+        "stddev": 0.0,
+        "min": 3257.1765,
+        "max": 3257.1765,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "pipe_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "pipe_lat",
+      "category": "ipc",
+      "binary": "lat_pipe",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Pipe round-trip latency via lat_pipe",
+      "status": "ok",
+      "samples": [
+        156.1059
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 156.1059,
+        "median": 156.1059,
+        "stddev": 0.0,
+        "min": 156.1059,
+        "max": 156.1059,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "pipe_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "pipe_bw",
+      "category": "ipc",
+      "binary": "bw_pipe",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "Pipe bandwidth via bw_pipe",
+      "status": "ok",
+      "samples": [
+        253.85
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 253.85,
+        "median": 253.85,
+        "stddev": 0.0,
+        "min": 253.85,
+        "max": 253.85,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "fifo_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "fifo_lat",
+      "category": "ipc",
+      "binary": "lat_fifo",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "FIFO latency via lat_fifo",
+      "status": "ok",
+      "samples": [
+        246.5268
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 246.5268,
+        "median": 246.5268,
+        "stddev": 0.0,
+        "min": 246.5268,
+        "max": 246.5268,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "unix_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_lat",
+      "category": "ipc",
+      "binary": "lat_unix",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "AF_UNIX stream socket latency via lat_unix",
+      "status": "ok",
+      "samples": [
+        147.1283
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 147.1283,
+        "median": 147.1283,
+        "stddev": 0.0,
+        "min": 147.1283,
+        "max": 147.1283,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "unix_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_bw",
+      "category": "ipc",
+      "binary": "bw_unix",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "AF_UNIX socket bandwidth via bw_unix",
+      "status": "ok",
+      "samples": [
+        137.38
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 137.38,
+        "median": 137.38,
+        "stddev": 0.0,
+        "min": 137.38,
+        "max": 137.38,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "unix_connect_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "unix_connect_lat",
+      "category": "ipc",
+      "binary": "lat_unix_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "AF_UNIX connect latency via lat_unix_connect",
+      "status": "ok",
+      "samples": [
+        269.5051
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 269.5051,
+        "median": 269.5051,
+        "stddev": 0.0,
+        "min": 269.5051,
+        "max": 269.5051,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "semaphore_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "semaphore_lat",
+      "category": "ipc",
+      "binary": "lat_sem",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Semaphore latency via lat_sem",
+      "status": "ok",
+      "samples": [
+        41.3654
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 41.3654,
+        "median": 41.3654,
+        "stddev": 0.0,
+        "min": 41.3654,
+        "max": 41.3654,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "signal_catch_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_catch_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal catch/handler overhead via lat_sig catch",
+      "status": "ok",
+      "samples": [
+        8.7487
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 8.7487,
+        "median": 8.7487,
+        "stddev": 0.0,
+        "min": 8.7487,
+        "max": 8.7487,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "signal_install_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_install_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal handler installation latency via lat_sig install",
+      "status": "ok",
+      "samples": [
+        2.2622
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2.2622,
+        "median": 2.2622,
+        "stddev": 0.0,
+        "min": 2.2622,
+        "max": 2.2622,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "signal_prot_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "signal_prot_lat",
+      "category": "signal",
+      "binary": "lat_sig",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "Signal protection fault latency via lat_sig prot",
+      "status": "ok",
+      "samples": [
+        2.166
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2.166,
+        "median": 2.166,
+        "stddev": 0.0,
+        "min": 2.166,
+        "max": 2.166,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_open_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_open_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "open/close syscall latency via lat_syscall open",
+      "status": "ok",
+      "samples": [
+        41.5604
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 41.5604,
+        "median": 41.5604,
+        "stddev": 0.0,
+        "min": 41.5604,
+        "max": 41.5604,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_read_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_read_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "read syscall latency via lat_syscall read",
+      "status": "ok",
+      "samples": [
+        6.8128
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 6.8128,
+        "median": 6.8128,
+        "stddev": 0.0,
+        "min": 6.8128,
+        "max": 6.8128,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_write_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_write_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "write syscall latency via lat_syscall write",
+      "status": "ok",
+      "samples": [
+        4.7437
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 4.7437,
+        "median": 4.7437,
+        "stddev": 0.0,
+        "min": 4.7437,
+        "max": 4.7437,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_fstat_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_fstat_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "fstat syscall latency via lat_syscall fstat",
+      "status": "ok",
+      "samples": [
+        3.3611
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3.3611,
+        "median": 3.3611,
+        "stddev": 0.0,
+        "min": 3.3611,
+        "max": 3.3611,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_stat_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_stat_lat",
+      "category": "vfs",
+      "binary": "lat_syscall",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "stat syscall latency via lat_syscall stat",
+      "status": "ok",
+      "samples": [
+        21.4234
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 21.4234,
+        "median": 21.4234,
+        "stddev": 0.0,
+        "min": 21.4234,
+        "max": 21.4234,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_fcntl_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_fcntl_lat",
+      "category": "vfs",
+      "binary": "lat_fcntl",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "fcntl lock latency via lat_fcntl",
+      "status": "ok",
+      "samples": [
+        10.2474
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 10.2474,
+        "median": 10.2474,
+        "stddev": 0.0,
+        "min": 10.2474,
+        "max": 10.2474,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_select_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_select_lat",
+      "category": "vfs",
+      "binary": "lat_select",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "select on file fd latency via lat_select file",
+      "status": "ok",
+      "samples": [
+        125.322
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 125.322,
+        "median": 125.322,
+        "stddev": 0.0,
+        "min": 125.322,
+        "max": 125.322,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "vfs_read_pagecache_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "vfs_read_pagecache_bw",
+      "category": "vfs",
+      "binary": "bw_file_rd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "File read pagecache bandwidth via bw_file_rd io_only (64MB)",
+      "status": "ok",
+      "samples": [
+        1064.76
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1064.76,
+        "median": 1064.76,
+        "stddev": 0.0,
+        "min": 1064.76,
+        "max": 1064.76,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ext4_create_delete_files_0k_ops",
+    "mode": "full-all",
+    "is_able_to_run": false,
+    "reason_of_block": "incomplete samples (0/1): timeout; === Running ext4_create_delete_files_0k_ops test === 0k 273 575 357 1k 32 148 2595 4k",
+    "status": "failed",
+    "metric": {
+      "name": "ext4_create_delete_files_0k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ext4 create+delete file ops/sec for 0k-byte files via lat_fs",
+      "status": "failed",
+      "error": "incomplete samples (0/1): timeout",
+      "raw_tail": "=== Running ext4_create_delete_files_0k_ops test === 0k 273 575 357 1k 32 148 2595 4k"
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ext4_create_delete_files_10k_ops",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ext4_create_delete_files_10k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ext4 create+delete throughput for 10k-byte files via lat_fs",
+      "status": "ok",
+      "samples": [
+        81
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 81.0,
+        "median": 81.0,
+        "stddev": 0.0,
+        "min": 81.0,
+        "max": 81.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ramfs_create_delete_files_0k_ops",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ramfs_create_delete_files_0k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ramfs create+delete file ops/sec for 0k-byte files via lat_fs",
+      "status": "ok",
+      "samples": [
+        20920
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 20920.0,
+        "median": 20920.0,
+        "stddev": 0.0,
+        "min": 20920.0,
+        "max": 20920.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ramfs_create_delete_files_10k_ops",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ramfs_create_delete_files_10k_ops",
+      "category": "filesystem",
+      "binary": "lat_fs",
+      "metric_type": "ops",
+      "unit": "ops/sec",
+      "bigger_is_better": true,
+      "description": "ramfs create+delete file ops/sec for 10k-byte files via lat_fs",
+      "status": "ok",
+      "samples": [
+        3387
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 3387.0,
+        "median": 3387.0,
+        "stddev": 0.0,
+        "min": 3387.0,
+        "max": 3387.0,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ext4_copy_files_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ext4_copy_files_bw",
+      "category": "filesystem",
+      "binary": "lmdd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "ext4 file copy bandwidth via lmdd",
+      "status": "ok",
+      "samples": [
+        11.995
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 11.995,
+        "median": 11.995,
+        "stddev": 0.0,
+        "min": 11.995,
+        "max": 11.995,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "ramfs_copy_files_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "ramfs_copy_files_bw",
+      "category": "filesystem",
+      "binary": "lmdd",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "ramfs file copy bandwidth via lmdd",
+      "status": "ok",
+      "samples": [
+        145.6469
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 145.6469,
+        "median": 145.6469,
+        "stddev": 0.0,
+        "min": 145.6469,
+        "max": 145.6469,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_lat",
+      "category": "network",
+      "binary": "lat_tcp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP loopback round-trip latency via lat_tcp",
+      "status": "ok",
+      "samples": [
+        886.7908
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 886.7908,
+        "median": 886.7908,
+        "stddev": 0.0,
+        "min": 886.7908,
+        "max": 886.7908,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_128",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_128",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (128B)",
+      "status": "ok",
+      "samples": [
+        1.32
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.32,
+        "median": 1.32,
+        "stddev": 0.0,
+        "min": 1.32,
+        "max": 1.32,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_4k",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_4k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (4KB)",
+      "status": "ok",
+      "samples": [
+        47.03
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 47.03,
+        "median": 47.03,
+        "stddev": 0.0,
+        "min": 47.03,
+        "max": 47.03,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_64k",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_bw_64k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback bandwidth via bw_tcp (64KB)",
+      "status": "ok",
+      "samples": [
+        46.38
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 46.38,
+        "median": 46.38,
+        "stddev": 0.0,
+        "min": 46.38,
+        "max": 46.38,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_connect_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_connect_lat",
+      "category": "network",
+      "binary": "lat_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP loopback connect latency via lat_connect (127.0.0.1)",
+      "status": "ok",
+      "samples": [
+        21031.125
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 21031.125,
+        "median": 21031.125,
+        "stddev": 0.0,
+        "min": 21031.125,
+        "max": 21031.125,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_select_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_select_lat",
+      "category": "network",
+      "binary": "lat_select",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "select on tcp fd latency via lat_select tcp",
+      "status": "ok",
+      "samples": [
+        2440.1667
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 2440.1667,
+        "median": 2440.1667,
+        "stddev": 0.0,
+        "min": 2440.1667,
+        "max": 2440.1667,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_loopback_http_bw",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_loopback_http_bw",
+      "category": "network",
+      "binary": "lat_http",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP loopback HTTP bandwidth via lat_http (lmhttp server)",
+      "status": "ok",
+      "samples": [
+        629.57
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 629.57,
+        "median": 629.57,
+        "stddev": 0.0,
+        "min": 629.57,
+        "max": 629.57,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_lat",
+      "category": "network",
+      "binary": "lat_tcp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP virtio latency via lat_tcp (configured local address)",
+      "status": "ok",
+      "samples": [
+        765.9294
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 765.9294,
+        "median": 765.9294,
+        "stddev": 0.0,
+        "min": 765.9294,
+        "max": 765.9294,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_bw_128",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_bw_128",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP virtio bandwidth via bw_tcp (128B, configured local address)",
+      "status": "ok",
+      "samples": [
+        1.32
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1.32,
+        "median": 1.32,
+        "stddev": 0.0,
+        "min": 1.32,
+        "max": 1.32,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_bw_64k",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_bw_64k",
+      "category": "network",
+      "binary": "bw_tcp",
+      "metric_type": "bandwidth",
+      "unit": "MB/s",
+      "bigger_is_better": true,
+      "description": "TCP virtio bandwidth via bw_tcp (64KB, configured local address)",
+      "status": "ok",
+      "samples": [
+        27.88
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 27.88,
+        "median": 27.88,
+        "stddev": 0.0,
+        "min": 27.88,
+        "max": 27.88,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "tcp_virtio_connect_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "tcp_virtio_connect_lat",
+      "category": "network",
+      "binary": "lat_connect",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "TCP virtio connect latency via lat_connect (configured local address)",
+      "status": "ok",
+      "samples": [
+        15345.1429
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 15345.1429,
+        "median": 15345.1429,
+        "stddev": 0.0,
+        "min": 15345.1429,
+        "max": 15345.1429,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "udp_loopback_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "udp_loopback_lat",
+      "category": "network",
+      "binary": "lat_udp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "UDP loopback latency via lat_udp (127.0.0.1)",
+      "status": "ok",
+      "samples": [
+        331.528
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 331.528,
+        "median": 331.528,
+        "stddev": 0.0,
+        "min": 331.528,
+        "max": 331.528,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  },
+  {
+    "test_case_name": "udp_virtio_lat",
+    "mode": "full-all",
+    "is_able_to_run": true,
+    "reason_of_block": null,
+    "status": "ok",
+    "metric": {
+      "name": "udp_virtio_lat",
+      "category": "network",
+      "binary": "lat_udp",
+      "metric_type": "latency",
+      "unit": "microseconds",
+      "bigger_is_better": false,
+      "description": "UDP virtio latency via lat_udp (configured local address)",
+      "status": "ok",
+      "samples": [
+        1206.4598
+      ],
+      "stats": {
+        "count": 1,
+        "mean": 1206.4598,
+        "median": 1206.4598,
+        "stddev": 0.0,
+        "min": 1206.4598,
+        "max": 1206.4598,
+        "cv": 0.0
+      }
+    },
+    "segment": 3,
+    "evidence": "continuation-boot-04"
+  }
+]

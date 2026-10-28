@@ -1,0 +1,39 @@
+{
+  "groups": {
+    "individual": {
+      "observed": 48,
+      "passed": 45,
+      "blocked": 3
+    },
+    "full-active": {
+      "observed": 43,
+      "passed": 41,
+      "blocked": 2,
+      "native_summary": {
+        "total": 43,
+        "ok": 41,
+        "failed": 2,
+        "skipped": 0
+      },
+      "segments": [
+        3
+      ]
+    },
+    "full-all": {
+      "observed": 48,
+      "passed": 47,
+      "blocked": 1,
+      "native_summary": {
+        "total": 48,
+        "ok": 47,
+        "failed": 1,
+        "skipped": 0
+      },
+      "segments": [
+        3
+      ]
+    }
+  },
+  "schema": "test_case_name: string; is_able_to_run: bool; reason_of_block: string|null",
+  "entries": 139
+}

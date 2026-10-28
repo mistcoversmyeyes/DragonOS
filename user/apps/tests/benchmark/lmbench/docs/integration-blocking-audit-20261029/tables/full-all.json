@@ -1,0 +1,242 @@
+[
+  {
+    "test_case_name": "mem_copy_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "mem_read_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "mem_write_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "mem_mmap_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "mem_mmap_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "mem_pagefault_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "process_fork_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "process_exec_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "process_ctx_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "process_getppid_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "process_shell_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "pipe_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "pipe_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "fifo_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "unix_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "unix_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "unix_connect_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "semaphore_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "signal_catch_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "signal_install_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "signal_prot_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "vfs_open_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "vfs_read_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "vfs_write_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "vfs_fstat_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "vfs_stat_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "vfs_fcntl_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "vfs_select_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "vfs_read_pagecache_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "ext4_create_delete_files_0k_ops",
+    "is_able_to_run": false,
+    "reason_of_block": "incomplete samples (0/1): timeout; === Running ext4_create_delete_files_0k_ops test === 0k 273 575 357 1k 32 148 2595 4k"
+  },
+  {
+    "test_case_name": "ext4_create_delete_files_10k_ops",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "ramfs_create_delete_files_0k_ops",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "ramfs_create_delete_files_10k_ops",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "ext4_copy_files_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "ramfs_copy_files_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_loopback_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_128",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_4k",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_loopback_bw_64k",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_loopback_connect_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_loopback_select_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_loopback_http_bw",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_virtio_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_virtio_bw_128",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_virtio_bw_64k",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "tcp_virtio_connect_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "udp_loopback_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  },
+  {
+    "test_case_name": "udp_virtio_lat",
+    "is_able_to_run": true,
+    "reason_of_block": null
+  }
+]

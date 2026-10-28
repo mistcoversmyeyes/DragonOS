@@ -1,0 +1,281 @@
+{"time": "2026-10-28T16:49:01Z", "segment": 1, "event": "boot_start", "plan": [["individual", ["ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-active", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-all", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_exec_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "fifo_lat", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_fcntl_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ext4_create_delete_files_0k_ops", "ext4_create_delete_files_10k_ops", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]]]}
+{"time": "2026-10-28T16:50:17Z", "segment": 1, "event": "boot_end", "reason": "stopped_by_user"}
+{"time": "2026-10-28T16:50:25Z", "segment": 1, "event": "audit_end", "finished": false, "remaining": [["individual", ["ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-active", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-all", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_exec_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "fifo_lat", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_fcntl_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ext4_create_delete_files_0k_ops", "ext4_create_delete_files_10k_ops", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]]]}
+{"time": "2026-10-28T16:50:29Z", "segment": 2, "event": "boot_start", "plan": [["individual", ["ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-active", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-all", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_exec_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "fifo_lat", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_fcntl_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ext4_create_delete_files_0k_ops", "ext4_create_delete_files_10k_ops", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]]]}
+{"time": "2026-10-28T16:50:33Z", "segment": 2, "event": "script_uploaded", "bytes": 5155}
+{"time": "2026-10-28T16:56:08Z", "segment": 2, "event": "boot_end", "reason": "stopped_by_user"}
+{"time": "2026-10-28T16:56:10Z", "segment": 2, "event": "audit_end", "finished": false, "remaining": [["individual", ["ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-active", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-all", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_exec_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "fifo_lat", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_fcntl_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ext4_create_delete_files_0k_ops", "ext4_create_delete_files_10k_ops", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]]]}
+{"time": "2026-10-28T16:57:16Z", "segment": 3, "event": "boot_start", "plan": [["individual", ["ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-active", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]], ["full-all", ["mem_copy_bw", "mem_read_bw", "mem_write_bw", "mem_mmap_bw", "mem_mmap_lat", "mem_pagefault_lat", "process_fork_lat", "process_exec_lat", "process_ctx_lat", "process_getppid_lat", "process_shell_lat", "pipe_lat", "pipe_bw", "fifo_lat", "unix_lat", "unix_bw", "unix_connect_lat", "semaphore_lat", "signal_catch_lat", "signal_install_lat", "signal_prot_lat", "vfs_open_lat", "vfs_read_lat", "vfs_write_lat", "vfs_fstat_lat", "vfs_stat_lat", "vfs_fcntl_lat", "vfs_select_lat", "vfs_read_pagecache_bw", "ext4_create_delete_files_0k_ops", "ext4_create_delete_files_10k_ops", "ramfs_create_delete_files_0k_ops", "ramfs_create_delete_files_10k_ops", "ext4_copy_files_bw", "ramfs_copy_files_bw", "tcp_loopback_lat", "tcp_loopback_bw_128", "tcp_loopback_bw_4k", "tcp_loopback_bw_64k", "tcp_loopback_connect_lat", "tcp_loopback_select_lat", "tcp_loopback_http_bw", "tcp_virtio_lat", "tcp_virtio_bw_128", "tcp_virtio_bw_64k", "tcp_virtio_connect_lat", "udp_loopback_lat", "udp_virtio_lat"]]]}
+{"time": "2026-10-28T16:57:20Z", "segment": 3, "event": "script_uploaded", "bytes": 4781}
+{"time": "2026-10-28T16:59:25Z", "segment": 3, "event": "fixture_recovered"}
+{"time": "2026-10-28T16:59:25Z", "segment": 3, "event": "phase_start", "phase": "individual:ramfs_create_delete_files_10k_ops"}
+{"time": "2026-10-28T16:59:25Z", "segment": 3, "event": "runner_pid", "phase": "individual:ramfs_create_delete_files_10k_ops", "pid": 255}
+{"time": "2026-10-28T16:59:33Z", "segment": 3, "event": "case_start", "phase": "individual:ramfs_create_delete_files_10k_ops", "case": "ramfs_create_delete_files_10k_ops"}
+{"time": "2026-10-28T17:00:40Z", "segment": 3, "event": "metric", "phase": "individual:ramfs_create_delete_files_10k_ops", "case": "ramfs_create_delete_files_10k_ops", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:00:40Z", "segment": 3, "event": "phase_end", "phase": "individual:ramfs_create_delete_files_10k_ops", "rc": 0}
+{"time": "2026-10-28T17:00:40Z", "segment": 3, "event": "phase_start", "phase": "individual:ext4_copy_files_bw"}
+{"time": "2026-10-28T17:00:40Z", "segment": 3, "event": "runner_pid", "phase": "individual:ext4_copy_files_bw", "pid": 355}
+{"time": "2026-10-28T17:00:48Z", "segment": 3, "event": "case_start", "phase": "individual:ext4_copy_files_bw", "case": "ext4_copy_files_bw"}
+{"time": "2026-10-28T17:02:50Z", "segment": 3, "event": "metric", "phase": "individual:ext4_copy_files_bw", "case": "ext4_copy_files_bw", "status": "failed", "reason": "incomplete samples (0/1): timeout; === Running ext4_copy_files_bw test ==="}
+{"time": "2026-10-28T17:02:53Z", "segment": 3, "event": "phase_end", "phase": "individual:ext4_copy_files_bw", "rc": 1}
+{"time": "2026-10-28T17:02:53Z", "segment": 3, "event": "phase_start", "phase": "individual:ramfs_copy_files_bw"}
+{"time": "2026-10-28T17:02:53Z", "segment": 3, "event": "runner_pid", "phase": "individual:ramfs_copy_files_bw", "pid": 421}
+{"time": "2026-10-28T17:03:01Z", "segment": 3, "event": "case_start", "phase": "individual:ramfs_copy_files_bw", "case": "ramfs_copy_files_bw"}
+{"time": "2026-10-28T17:03:04Z", "segment": 3, "event": "metric", "phase": "individual:ramfs_copy_files_bw", "case": "ramfs_copy_files_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:03:07Z", "segment": 3, "event": "phase_end", "phase": "individual:ramfs_copy_files_bw", "rc": 0}
+{"time": "2026-10-28T17:03:07Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_loopback_lat"}
+{"time": "2026-10-28T17:03:07Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_loopback_lat", "pid": 511}
+{"time": "2026-10-28T17:03:17Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_loopback_lat", "case": "tcp_loopback_lat"}
+{"time": "2026-10-28T17:03:28Z", "segment": 3, "event": "metric", "phase": "individual:tcp_loopback_lat", "case": "tcp_loopback_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:03:31Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_loopback_lat", "rc": 0}
+{"time": "2026-10-28T17:03:31Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_loopback_bw_128"}
+{"time": "2026-10-28T17:03:31Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_loopback_bw_128", "pid": 608}
+{"time": "2026-10-28T17:03:40Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_loopback_bw_128", "case": "tcp_loopback_bw_128"}
+{"time": "2026-10-28T17:04:20Z", "segment": 3, "event": "metric", "phase": "individual:tcp_loopback_bw_128", "case": "tcp_loopback_bw_128", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:04:20Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_loopback_bw_128", "rc": 0}
+{"time": "2026-10-28T17:04:20Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_loopback_bw_4k"}
+{"time": "2026-10-28T17:04:20Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_loopback_bw_4k", "pid": 705}
+{"time": "2026-10-28T17:04:31Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_loopback_bw_4k", "case": "tcp_loopback_bw_4k"}
+{"time": "2026-10-28T17:04:44Z", "segment": 3, "event": "metric", "phase": "individual:tcp_loopback_bw_4k", "case": "tcp_loopback_bw_4k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:04:44Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_loopback_bw_4k", "rc": 0}
+{"time": "2026-10-28T17:04:44Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_loopback_bw_64k"}
+{"time": "2026-10-28T17:04:44Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_loopback_bw_64k", "pid": 802}
+{"time": "2026-10-28T17:04:53Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_loopback_bw_64k", "case": "tcp_loopback_bw_64k"}
+{"time": "2026-10-28T17:05:33Z", "segment": 3, "event": "metric", "phase": "individual:tcp_loopback_bw_64k", "case": "tcp_loopback_bw_64k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:05:33Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_loopback_bw_64k", "rc": 0}
+{"time": "2026-10-28T17:05:33Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_loopback_connect_lat"}
+{"time": "2026-10-28T17:05:33Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_loopback_connect_lat", "pid": 899}
+{"time": "2026-10-28T17:05:44Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_loopback_connect_lat", "case": "tcp_loopback_connect_lat"}
+{"time": "2026-10-28T17:05:49Z", "segment": 3, "event": "metric", "phase": "individual:tcp_loopback_connect_lat", "case": "tcp_loopback_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:05:49Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_loopback_connect_lat", "rc": 0}
+{"time": "2026-10-28T17:05:49Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_loopback_select_lat"}
+{"time": "2026-10-28T17:05:49Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_loopback_select_lat", "pid": 994}
+{"time": "2026-10-28T17:05:59Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_loopback_select_lat", "case": "tcp_loopback_select_lat"}
+{"time": "2026-10-28T17:06:30Z", "segment": 3, "event": "metric", "phase": "individual:tcp_loopback_select_lat", "case": "tcp_loopback_select_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:06:30Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_loopback_select_lat", "rc": 0}
+{"time": "2026-10-28T17:06:30Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_loopback_http_bw"}
+{"time": "2026-10-28T17:06:30Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_loopback_http_bw", "pid": 1086}
+{"time": "2026-10-28T17:06:36Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_loopback_http_bw", "case": "tcp_loopback_http_bw"}
+{"time": "2026-10-28T17:06:39Z", "segment": 3, "event": "metric", "phase": "individual:tcp_loopback_http_bw", "case": "tcp_loopback_http_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:06:39Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_loopback_http_bw", "rc": 0}
+{"time": "2026-10-28T17:06:39Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_virtio_lat"}
+{"time": "2026-10-28T17:06:39Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_virtio_lat", "pid": 1184}
+{"time": "2026-10-28T17:06:46Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_virtio_lat", "case": "tcp_virtio_lat"}
+{"time": "2026-10-28T17:07:18Z", "segment": 3, "event": "metric", "phase": "individual:tcp_virtio_lat", "case": "tcp_virtio_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:07:18Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_virtio_lat", "rc": 0}
+{"time": "2026-10-28T17:07:18Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_virtio_bw_128"}
+{"time": "2026-10-28T17:07:18Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_virtio_bw_128", "pid": 1281}
+{"time": "2026-10-28T17:07:24Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_virtio_bw_128", "case": "tcp_virtio_bw_128"}
+{"time": "2026-10-28T17:08:04Z", "segment": 3, "event": "metric", "phase": "individual:tcp_virtio_bw_128", "case": "tcp_virtio_bw_128", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:08:04Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_virtio_bw_128", "rc": 0}
+{"time": "2026-10-28T17:08:04Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_virtio_bw_64k"}
+{"time": "2026-10-28T17:08:04Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_virtio_bw_64k", "pid": 1378}
+{"time": "2026-10-28T17:08:13Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_virtio_bw_64k", "case": "tcp_virtio_bw_64k"}
+{"time": "2026-10-28T17:08:55Z", "segment": 3, "event": "metric", "phase": "individual:tcp_virtio_bw_64k", "case": "tcp_virtio_bw_64k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:08:55Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_virtio_bw_64k", "rc": 0}
+{"time": "2026-10-28T17:08:55Z", "segment": 3, "event": "phase_start", "phase": "individual:tcp_virtio_connect_lat"}
+{"time": "2026-10-28T17:08:55Z", "segment": 3, "event": "runner_pid", "phase": "individual:tcp_virtio_connect_lat", "pid": 1475}
+{"time": "2026-10-28T17:09:04Z", "segment": 3, "event": "case_start", "phase": "individual:tcp_virtio_connect_lat", "case": "tcp_virtio_connect_lat"}
+{"time": "2026-10-28T17:09:37Z", "segment": 3, "event": "metric", "phase": "individual:tcp_virtio_connect_lat", "case": "tcp_virtio_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:09:37Z", "segment": 3, "event": "phase_end", "phase": "individual:tcp_virtio_connect_lat", "rc": 0}
+{"time": "2026-10-28T17:09:37Z", "segment": 3, "event": "phase_start", "phase": "individual:udp_loopback_lat"}
+{"time": "2026-10-28T17:09:37Z", "segment": 3, "event": "runner_pid", "phase": "individual:udp_loopback_lat", "pid": 1570}
+{"time": "2026-10-28T17:09:43Z", "segment": 3, "event": "case_start", "phase": "individual:udp_loopback_lat", "case": "udp_loopback_lat"}
+{"time": "2026-10-28T17:10:15Z", "segment": 3, "event": "metric", "phase": "individual:udp_loopback_lat", "case": "udp_loopback_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:10:15Z", "segment": 3, "event": "phase_end", "phase": "individual:udp_loopback_lat", "rc": 0}
+{"time": "2026-10-28T17:10:15Z", "segment": 3, "event": "phase_start", "phase": "individual:udp_virtio_lat"}
+{"time": "2026-10-28T17:10:15Z", "segment": 3, "event": "runner_pid", "phase": "individual:udp_virtio_lat", "pid": 1665}
+{"time": "2026-10-28T17:10:21Z", "segment": 3, "event": "case_start", "phase": "individual:udp_virtio_lat", "case": "udp_virtio_lat"}
+{"time": "2026-10-28T17:10:51Z", "segment": 3, "event": "metric", "phase": "individual:udp_virtio_lat", "case": "udp_virtio_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:10:51Z", "segment": 3, "event": "phase_end", "phase": "individual:udp_virtio_lat", "rc": 0}
+{"time": "2026-10-28T17:10:51Z", "segment": 3, "event": "phase_start", "phase": "full-active"}
+{"time": "2026-10-28T17:10:51Z", "segment": 3, "event": "runner_pid", "phase": "full-active", "pid": 1761}
+{"time": "2026-10-28T17:10:54Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "mem_copy_bw"}
+{"time": "2026-10-28T17:10:57Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "mem_copy_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:10:57Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "mem_read_bw"}
+{"time": "2026-10-28T17:11:09Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "mem_read_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:09Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "mem_write_bw"}
+{"time": "2026-10-28T17:11:22Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "mem_write_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:22Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "mem_mmap_bw"}
+{"time": "2026-10-28T17:11:22Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "mem_mmap_bw", "status": "failed", "reason": "incomplete samples (0/1); === Running mem_mmap_bw test === <size> out of range!"}
+{"time": "2026-10-28T17:11:22Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "mem_mmap_lat"}
+{"time": "2026-10-28T17:11:24Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "mem_mmap_lat", "status": "failed", "reason": "incomplete samples (0/1); === Running mem_mmap_lat test === Input file too small lmbench: invalid measurement output"}
+{"time": "2026-10-28T17:11:24Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "mem_pagefault_lat"}
+{"time": "2026-10-28T17:11:29Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "mem_pagefault_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:29Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "process_fork_lat"}
+{"time": "2026-10-28T17:11:31Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "process_fork_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:31Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "process_ctx_lat"}
+{"time": "2026-10-28T17:11:36Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "process_ctx_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:36Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "process_getppid_lat"}
+{"time": "2026-10-28T17:11:39Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "process_getppid_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:39Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "process_shell_lat"}
+{"time": "2026-10-28T17:11:42Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "process_shell_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:42Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "pipe_lat"}
+{"time": "2026-10-28T17:11:47Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "pipe_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:47Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "pipe_bw"}
+{"time": "2026-10-28T17:11:51Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "pipe_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:51Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "unix_lat"}
+{"time": "2026-10-28T17:11:54Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "unix_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:54Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "unix_bw"}
+{"time": "2026-10-28T17:11:59Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "unix_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:11:59Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "unix_connect_lat"}
+{"time": "2026-10-28T17:12:04Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "unix_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:04Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "semaphore_lat"}
+{"time": "2026-10-28T17:12:30Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "semaphore_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:30Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "signal_catch_lat"}
+{"time": "2026-10-28T17:12:34Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "signal_catch_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:34Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "signal_install_lat"}
+{"time": "2026-10-28T17:12:37Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "signal_install_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:37Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "signal_prot_lat"}
+{"time": "2026-10-28T17:12:42Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "signal_prot_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:42Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "vfs_open_lat"}
+{"time": "2026-10-28T17:12:44Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "vfs_open_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:44Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "vfs_read_lat"}
+{"time": "2026-10-28T17:12:47Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "vfs_read_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:47Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "vfs_write_lat"}
+{"time": "2026-10-28T17:12:51Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "vfs_write_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:51Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "vfs_fstat_lat"}
+{"time": "2026-10-28T17:12:54Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "vfs_fstat_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:54Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "vfs_stat_lat"}
+{"time": "2026-10-28T17:12:57Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "vfs_stat_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:12:57Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "vfs_select_lat"}
+{"time": "2026-10-28T17:13:00Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "vfs_select_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:13:00Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "vfs_read_pagecache_bw"}
+{"time": "2026-10-28T17:13:03Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "vfs_read_pagecache_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:13:03Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "ramfs_create_delete_files_0k_ops"}
+{"time": "2026-10-28T17:13:23Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "ramfs_create_delete_files_0k_ops", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:13:23Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "ramfs_create_delete_files_10k_ops"}
+{"time": "2026-10-28T17:13:32Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "ramfs_create_delete_files_10k_ops", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:13:32Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "ext4_copy_files_bw"}
+{"time": "2026-10-28T17:13:35Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "ext4_copy_files_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:13:35Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "ramfs_copy_files_bw"}
+{"time": "2026-10-28T17:13:36Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "ramfs_copy_files_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:13:36Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_loopback_lat"}
+{"time": "2026-10-28T17:13:43Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_loopback_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:13:43Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_loopback_bw_128"}
+{"time": "2026-10-28T17:13:56Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_loopback_bw_128", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:13:56Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_loopback_bw_4k"}
+{"time": "2026-10-28T17:14:08Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_loopback_bw_4k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:14:08Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_loopback_bw_64k"}
+{"time": "2026-10-28T17:14:22Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_loopback_bw_64k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:14:22Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_loopback_connect_lat"}
+{"time": "2026-10-28T17:14:27Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_loopback_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:14:27Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_loopback_select_lat"}
+{"time": "2026-10-28T17:14:30Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_loopback_select_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:14:30Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_loopback_http_bw"}
+{"time": "2026-10-28T17:14:32Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_loopback_http_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:14:32Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_virtio_lat"}
+{"time": "2026-10-28T17:14:40Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_virtio_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:14:40Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_virtio_bw_128"}
+{"time": "2026-10-28T17:14:54Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_virtio_bw_128", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:14:54Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_virtio_bw_64k"}
+{"time": "2026-10-28T17:15:07Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_virtio_bw_64k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:15:07Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "tcp_virtio_connect_lat"}
+{"time": "2026-10-28T17:15:13Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "tcp_virtio_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:15:13Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "udp_loopback_lat"}
+{"time": "2026-10-28T17:15:19Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "udp_loopback_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:15:19Z", "segment": 3, "event": "case_start", "phase": "full-active", "case": "udp_virtio_lat"}
+{"time": "2026-10-28T17:15:26Z", "segment": 3, "event": "metric", "phase": "full-active", "case": "udp_virtio_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:15:26Z", "segment": 3, "event": "phase_end", "phase": "full-active", "rc": 1}
+{"time": "2026-10-28T17:15:26Z", "segment": 3, "event": "phase_start", "phase": "full-all"}
+{"time": "2026-10-28T17:15:26Z", "segment": 3, "event": "runner_pid", "phase": "full-all", "pid": 5808}
+{"time": "2026-10-28T17:15:37Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "mem_copy_bw"}
+{"time": "2026-10-28T17:15:40Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "mem_copy_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:15:40Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "mem_read_bw"}
+{"time": "2026-10-28T17:15:50Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "mem_read_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:15:50Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "mem_write_bw"}
+{"time": "2026-10-28T17:16:10Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "mem_write_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:16:10Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "mem_mmap_bw"}
+{"time": "2026-10-28T17:16:13Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "mem_mmap_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:16:13Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "mem_mmap_lat"}
+{"time": "2026-10-28T17:16:49Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "mem_mmap_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:16:49Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "mem_pagefault_lat"}
+{"time": "2026-10-28T17:16:53Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "mem_pagefault_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:16:53Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "process_fork_lat"}
+{"time": "2026-10-28T17:16:56Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "process_fork_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:16:56Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "process_exec_lat"}
+{"time": "2026-10-28T17:16:59Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "process_exec_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:16:59Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "process_ctx_lat"}
+{"time": "2026-10-28T17:17:03Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "process_ctx_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:03Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "process_getppid_lat"}
+{"time": "2026-10-28T17:17:07Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "process_getppid_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:07Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "process_shell_lat"}
+{"time": "2026-10-28T17:17:09Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "process_shell_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:09Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "pipe_lat"}
+{"time": "2026-10-28T17:17:13Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "pipe_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:13Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "pipe_bw"}
+{"time": "2026-10-28T17:17:18Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "pipe_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:18Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "fifo_lat"}
+{"time": "2026-10-28T17:17:24Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "fifo_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:24Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "unix_lat"}
+{"time": "2026-10-28T17:17:27Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "unix_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:27Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "unix_bw"}
+{"time": "2026-10-28T17:17:32Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "unix_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:32Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "unix_connect_lat"}
+{"time": "2026-10-28T17:17:38Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "unix_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:17:38Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "semaphore_lat"}
+{"time": "2026-10-28T17:18:03Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "semaphore_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:03Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "signal_catch_lat"}
+{"time": "2026-10-28T17:18:08Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "signal_catch_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:08Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "signal_install_lat"}
+{"time": "2026-10-28T17:18:11Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "signal_install_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:11Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "signal_prot_lat"}
+{"time": "2026-10-28T17:18:16Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "signal_prot_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:16Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "vfs_open_lat"}
+{"time": "2026-10-28T17:18:19Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "vfs_open_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:19Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "vfs_read_lat"}
+{"time": "2026-10-28T17:18:22Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "vfs_read_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:22Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "vfs_write_lat"}
+{"time": "2026-10-28T17:18:25Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "vfs_write_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:25Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "vfs_fstat_lat"}
+{"time": "2026-10-28T17:18:28Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "vfs_fstat_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:28Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "vfs_stat_lat"}
+{"time": "2026-10-28T17:18:31Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "vfs_stat_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:31Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "vfs_fcntl_lat"}
+{"time": "2026-10-28T17:18:34Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "vfs_fcntl_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:34Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "vfs_select_lat"}
+{"time": "2026-10-28T17:18:38Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "vfs_select_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:38Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "vfs_read_pagecache_bw"}
+{"time": "2026-10-28T17:18:42Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "vfs_read_pagecache_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:18:42Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "ext4_create_delete_files_0k_ops"}
+{"time": "2026-10-28T17:20:41Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "ext4_create_delete_files_0k_ops", "status": "failed", "reason": "incomplete samples (0/1): timeout; === Running ext4_create_delete_files_0k_ops test === 0k 273 575 357 1k 32 148 2595 4k"}
+{"time": "2026-10-28T17:20:41Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "ext4_create_delete_files_10k_ops"}
+{"time": "2026-10-28T17:21:19Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "ext4_create_delete_files_10k_ops", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:21:19Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "ramfs_create_delete_files_0k_ops"}
+{"time": "2026-10-28T17:21:36Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "ramfs_create_delete_files_0k_ops", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:21:36Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "ramfs_create_delete_files_10k_ops"}
+{"time": "2026-10-28T17:21:44Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "ramfs_create_delete_files_10k_ops", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:21:44Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "ext4_copy_files_bw"}
+{"time": "2026-10-28T17:21:50Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "ext4_copy_files_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:21:50Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "ramfs_copy_files_bw"}
+{"time": "2026-10-28T17:21:51Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "ramfs_copy_files_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:21:51Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_loopback_lat"}
+{"time": "2026-10-28T17:21:58Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_loopback_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:21:58Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_loopback_bw_128"}
+{"time": "2026-10-28T17:22:11Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_loopback_bw_128", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:22:11Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_loopback_bw_4k"}
+{"time": "2026-10-28T17:22:23Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_loopback_bw_4k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:22:23Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_loopback_bw_64k"}
+{"time": "2026-10-28T17:22:36Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_loopback_bw_64k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:22:36Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_loopback_connect_lat"}
+{"time": "2026-10-28T17:22:42Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_loopback_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:22:42Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_loopback_select_lat"}
+{"time": "2026-10-28T17:22:45Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_loopback_select_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:22:45Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_loopback_http_bw"}
+{"time": "2026-10-28T17:22:47Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_loopback_http_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:22:47Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_virtio_lat"}
+{"time": "2026-10-28T17:22:56Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_virtio_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:22:56Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_virtio_bw_128"}
+{"time": "2026-10-28T17:23:09Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_virtio_bw_128", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:23:09Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_virtio_bw_64k"}
+{"time": "2026-10-28T17:23:21Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_virtio_bw_64k", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:23:21Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "tcp_virtio_connect_lat"}
+{"time": "2026-10-28T17:23:27Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "tcp_virtio_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:23:27Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "udp_loopback_lat"}
+{"time": "2026-10-28T17:23:33Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "udp_loopback_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:23:33Z", "segment": 3, "event": "case_start", "phase": "full-all", "case": "udp_virtio_lat"}
+{"time": "2026-10-28T17:23:40Z", "segment": 3, "event": "metric", "phase": "full-all", "case": "udp_virtio_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T17:23:40Z", "segment": 3, "event": "phase_end", "phase": "full-all", "rc": 1}
+{"time": "2026-10-28T17:23:40Z", "segment": 3, "event": "final_cleanup_begin"}
+{"time": "2026-10-28T17:27:45Z", "segment": 3, "event": "boot_end", "reason": "phase_progress_timeout_240s"}
+{"time": "2026-10-28T17:27:48Z", "segment": 4, "event": "audit_end", "finished": true, "remaining": []}

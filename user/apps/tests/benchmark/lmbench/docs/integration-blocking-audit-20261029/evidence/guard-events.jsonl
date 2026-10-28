@@ -1,0 +1,127 @@
+{"time": "2026-10-28T15:50:45Z", "event": "session_start", "head": "c6e32d908c59b8af2c59f95ac71f363994c1653a", "qemu_pid": 3164967}
+{"time": "2026-10-28T15:50:47Z", "event": "phase_start", "phase": "individual:mem_copy_bw"}
+{"time": "2026-10-28T15:53:34Z", "event": "case_start", "phase": "individual:mem_copy_bw", "case": "mem_copy_bw"}
+{"time": "2026-10-28T15:54:08Z", "event": "metric", "phase": "individual:mem_copy_bw", "case": "mem_copy_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T15:54:08Z", "event": "phase_end", "phase": "individual:mem_copy_bw", "rc": 0}
+{"time": "2026-10-28T15:54:08Z", "event": "phase_start", "phase": "individual:mem_read_bw"}
+{"time": "2026-10-28T15:54:16Z", "event": "case_start", "phase": "individual:mem_read_bw", "case": "mem_read_bw"}
+{"time": "2026-10-28T15:55:43Z", "event": "metric", "phase": "individual:mem_read_bw", "case": "mem_read_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T15:55:43Z", "event": "phase_end", "phase": "individual:mem_read_bw", "rc": 0}
+{"time": "2026-10-28T15:55:43Z", "event": "phase_start", "phase": "individual:mem_write_bw"}
+{"time": "2026-10-28T15:55:50Z", "event": "case_start", "phase": "individual:mem_write_bw", "case": "mem_write_bw"}
+{"time": "2026-10-28T15:57:19Z", "event": "metric", "phase": "individual:mem_write_bw", "case": "mem_write_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T15:57:19Z", "event": "phase_end", "phase": "individual:mem_write_bw", "rc": 0}
+{"time": "2026-10-28T15:57:19Z", "event": "phase_start", "phase": "individual:mem_mmap_bw"}
+{"time": "2026-10-28T15:57:28Z", "event": "case_start", "phase": "individual:mem_mmap_bw", "case": "mem_mmap_bw"}
+{"time": "2026-10-28T15:57:58Z", "event": "metric", "phase": "individual:mem_mmap_bw", "case": "mem_mmap_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T15:57:58Z", "event": "phase_end", "phase": "individual:mem_mmap_bw", "rc": 0}
+{"time": "2026-10-28T15:57:58Z", "event": "phase_start", "phase": "individual:mem_mmap_lat"}
+{"time": "2026-10-28T15:58:07Z", "event": "case_start", "phase": "individual:mem_mmap_lat", "case": "mem_mmap_lat"}
+{"time": "2026-10-28T15:59:21Z", "event": "metric", "phase": "individual:mem_mmap_lat", "case": "mem_mmap_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T15:59:21Z", "event": "phase_end", "phase": "individual:mem_mmap_lat", "rc": 0}
+{"time": "2026-10-28T15:59:21Z", "event": "phase_start", "phase": "individual:mem_pagefault_lat"}
+{"time": "2026-10-28T15:59:29Z", "event": "case_start", "phase": "individual:mem_pagefault_lat", "case": "mem_pagefault_lat"}
+{"time": "2026-10-28T16:00:02Z", "event": "metric", "phase": "individual:mem_pagefault_lat", "case": "mem_pagefault_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:00:02Z", "event": "phase_end", "phase": "individual:mem_pagefault_lat", "rc": 0}
+{"time": "2026-10-28T16:00:02Z", "event": "phase_start", "phase": "individual:process_fork_lat"}
+{"time": "2026-10-28T16:00:12Z", "event": "case_start", "phase": "individual:process_fork_lat", "case": "process_fork_lat"}
+{"time": "2026-10-28T16:00:16Z", "event": "metric", "phase": "individual:process_fork_lat", "case": "process_fork_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:00:16Z", "event": "phase_end", "phase": "individual:process_fork_lat", "rc": 0}
+{"time": "2026-10-28T16:00:16Z", "event": "phase_start", "phase": "individual:process_exec_lat"}
+{"time": "2026-10-28T16:00:26Z", "event": "case_start", "phase": "individual:process_exec_lat", "case": "process_exec_lat"}
+{"time": "2026-10-28T16:00:30Z", "event": "metric", "phase": "individual:process_exec_lat", "case": "process_exec_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:00:30Z", "event": "phase_end", "phase": "individual:process_exec_lat", "rc": 0}
+{"time": "2026-10-28T16:00:30Z", "event": "phase_start", "phase": "individual:process_ctx_lat"}
+{"time": "2026-10-28T16:00:40Z", "event": "case_start", "phase": "individual:process_ctx_lat", "case": "process_ctx_lat"}
+{"time": "2026-10-28T16:00:44Z", "event": "metric", "phase": "individual:process_ctx_lat", "case": "process_ctx_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:00:44Z", "event": "phase_end", "phase": "individual:process_ctx_lat", "rc": 0}
+{"time": "2026-10-28T16:00:44Z", "event": "phase_start", "phase": "individual:process_getppid_lat"}
+{"time": "2026-10-28T16:00:52Z", "event": "case_start", "phase": "individual:process_getppid_lat", "case": "process_getppid_lat"}
+{"time": "2026-10-28T16:01:19Z", "event": "metric", "phase": "individual:process_getppid_lat", "case": "process_getppid_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:01:19Z", "event": "phase_end", "phase": "individual:process_getppid_lat", "rc": 0}
+{"time": "2026-10-28T16:01:19Z", "event": "phase_start", "phase": "individual:process_shell_lat"}
+{"time": "2026-10-28T16:01:28Z", "event": "case_start", "phase": "individual:process_shell_lat", "case": "process_shell_lat"}
+{"time": "2026-10-28T16:01:32Z", "event": "metric", "phase": "individual:process_shell_lat", "case": "process_shell_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:01:32Z", "event": "phase_end", "phase": "individual:process_shell_lat", "rc": 0}
+{"time": "2026-10-28T16:01:32Z", "event": "phase_start", "phase": "individual:pipe_lat"}
+{"time": "2026-10-28T16:01:40Z", "event": "case_start", "phase": "individual:pipe_lat", "case": "pipe_lat"}
+{"time": "2026-10-28T16:02:08Z", "event": "metric", "phase": "individual:pipe_lat", "case": "pipe_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:02:08Z", "event": "phase_end", "phase": "individual:pipe_lat", "rc": 0}
+{"time": "2026-10-28T16:02:08Z", "event": "phase_start", "phase": "individual:pipe_bw"}
+{"time": "2026-10-28T16:02:18Z", "event": "case_start", "phase": "individual:pipe_bw", "case": "pipe_bw"}
+{"time": "2026-10-28T16:02:25Z", "event": "metric", "phase": "individual:pipe_bw", "case": "pipe_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:02:25Z", "event": "phase_end", "phase": "individual:pipe_bw", "rc": 0}
+{"time": "2026-10-28T16:02:25Z", "event": "phase_start", "phase": "individual:fifo_lat"}
+{"time": "2026-10-28T16:02:34Z", "event": "case_start", "phase": "individual:fifo_lat", "case": "fifo_lat"}
+{"time": "2026-10-28T16:02:41Z", "event": "metric", "phase": "individual:fifo_lat", "case": "fifo_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:02:41Z", "event": "phase_end", "phase": "individual:fifo_lat", "rc": 0}
+{"time": "2026-10-28T16:02:41Z", "event": "phase_start", "phase": "individual:unix_lat"}
+{"time": "2026-10-28T16:02:50Z", "event": "case_start", "phase": "individual:unix_lat", "case": "unix_lat"}
+{"time": "2026-10-28T16:03:18Z", "event": "metric", "phase": "individual:unix_lat", "case": "unix_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:03:18Z", "event": "phase_end", "phase": "individual:unix_lat", "rc": 0}
+{"time": "2026-10-28T16:03:18Z", "event": "phase_start", "phase": "individual:unix_bw"}
+{"time": "2026-10-28T16:03:28Z", "event": "case_start", "phase": "individual:unix_bw", "case": "unix_bw"}
+{"time": "2026-10-28T16:03:58Z", "event": "metric", "phase": "individual:unix_bw", "case": "unix_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:03:58Z", "event": "phase_end", "phase": "individual:unix_bw", "rc": 0}
+{"time": "2026-10-28T16:03:58Z", "event": "phase_start", "phase": "individual:unix_connect_lat"}
+{"time": "2026-10-28T16:04:05Z", "event": "case_start", "phase": "individual:unix_connect_lat", "case": "unix_connect_lat"}
+{"time": "2026-10-28T16:04:36Z", "event": "metric", "phase": "individual:unix_connect_lat", "case": "unix_connect_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:04:36Z", "event": "phase_end", "phase": "individual:unix_connect_lat", "rc": 0}
+{"time": "2026-10-28T16:04:36Z", "event": "phase_start", "phase": "individual:semaphore_lat"}
+{"time": "2026-10-28T16:04:45Z", "event": "case_start", "phase": "individual:semaphore_lat", "case": "semaphore_lat"}
+{"time": "2026-10-28T16:05:38Z", "event": "metric", "phase": "individual:semaphore_lat", "case": "semaphore_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:05:38Z", "event": "phase_end", "phase": "individual:semaphore_lat", "rc": 0}
+{"time": "2026-10-28T16:05:38Z", "event": "phase_start", "phase": "individual:signal_catch_lat"}
+{"time": "2026-10-28T16:05:47Z", "event": "case_start", "phase": "individual:signal_catch_lat", "case": "signal_catch_lat"}
+{"time": "2026-10-28T16:06:17Z", "event": "metric", "phase": "individual:signal_catch_lat", "case": "signal_catch_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:06:17Z", "event": "phase_end", "phase": "individual:signal_catch_lat", "rc": 0}
+{"time": "2026-10-28T16:06:17Z", "event": "phase_start", "phase": "individual:signal_install_lat"}
+{"time": "2026-10-28T16:06:26Z", "event": "case_start", "phase": "individual:signal_install_lat", "case": "signal_install_lat"}
+{"time": "2026-10-28T16:06:53Z", "event": "metric", "phase": "individual:signal_install_lat", "case": "signal_install_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:06:53Z", "event": "phase_end", "phase": "individual:signal_install_lat", "rc": 0}
+{"time": "2026-10-28T16:06:53Z", "event": "phase_start", "phase": "individual:signal_prot_lat"}
+{"time": "2026-10-28T16:07:03Z", "event": "case_start", "phase": "individual:signal_prot_lat", "case": "signal_prot_lat"}
+{"time": "2026-10-28T16:07:07Z", "event": "metric", "phase": "individual:signal_prot_lat", "case": "signal_prot_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:07:07Z", "event": "phase_end", "phase": "individual:signal_prot_lat", "rc": 0}
+{"time": "2026-10-28T16:07:07Z", "event": "phase_start", "phase": "individual:vfs_open_lat"}
+{"time": "2026-10-28T16:07:15Z", "event": "case_start", "phase": "individual:vfs_open_lat", "case": "vfs_open_lat"}
+{"time": "2026-10-28T16:07:48Z", "event": "metric", "phase": "individual:vfs_open_lat", "case": "vfs_open_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:07:48Z", "event": "phase_end", "phase": "individual:vfs_open_lat", "rc": 0}
+{"time": "2026-10-28T16:07:48Z", "event": "phase_start", "phase": "individual:vfs_read_lat"}
+{"time": "2026-10-28T16:07:56Z", "event": "case_start", "phase": "individual:vfs_read_lat", "case": "vfs_read_lat"}
+{"time": "2026-10-28T16:08:25Z", "event": "metric", "phase": "individual:vfs_read_lat", "case": "vfs_read_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:08:25Z", "event": "phase_end", "phase": "individual:vfs_read_lat", "rc": 0}
+{"time": "2026-10-28T16:08:25Z", "event": "phase_start", "phase": "individual:vfs_write_lat"}
+{"time": "2026-10-28T16:08:32Z", "event": "case_start", "phase": "individual:vfs_write_lat", "case": "vfs_write_lat"}
+{"time": "2026-10-28T16:09:02Z", "event": "metric", "phase": "individual:vfs_write_lat", "case": "vfs_write_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:09:02Z", "event": "phase_end", "phase": "individual:vfs_write_lat", "rc": 0}
+{"time": "2026-10-28T16:09:02Z", "event": "phase_start", "phase": "individual:vfs_fstat_lat"}
+{"time": "2026-10-28T16:09:10Z", "event": "case_start", "phase": "individual:vfs_fstat_lat", "case": "vfs_fstat_lat"}
+{"time": "2026-10-28T16:09:40Z", "event": "metric", "phase": "individual:vfs_fstat_lat", "case": "vfs_fstat_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:09:40Z", "event": "phase_end", "phase": "individual:vfs_fstat_lat", "rc": 0}
+{"time": "2026-10-28T16:09:40Z", "event": "phase_start", "phase": "individual:vfs_stat_lat"}
+{"time": "2026-10-28T16:09:47Z", "event": "case_start", "phase": "individual:vfs_stat_lat", "case": "vfs_stat_lat"}
+{"time": "2026-10-28T16:10:27Z", "event": "metric", "phase": "individual:vfs_stat_lat", "case": "vfs_stat_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:10:27Z", "event": "phase_end", "phase": "individual:vfs_stat_lat", "rc": 0}
+{"time": "2026-10-28T16:10:27Z", "event": "phase_start", "phase": "individual:vfs_fcntl_lat"}
+{"time": "2026-10-28T16:10:36Z", "event": "case_start", "phase": "individual:vfs_fcntl_lat", "case": "vfs_fcntl_lat"}
+{"time": "2026-10-28T16:11:16Z", "event": "metric", "phase": "individual:vfs_fcntl_lat", "case": "vfs_fcntl_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:11:16Z", "event": "phase_end", "phase": "individual:vfs_fcntl_lat", "rc": 0}
+{"time": "2026-10-28T16:11:16Z", "event": "phase_start", "phase": "individual:vfs_select_lat"}
+{"time": "2026-10-28T16:11:25Z", "event": "case_start", "phase": "individual:vfs_select_lat", "case": "vfs_select_lat"}
+{"time": "2026-10-28T16:11:56Z", "event": "metric", "phase": "individual:vfs_select_lat", "case": "vfs_select_lat", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:11:56Z", "event": "phase_end", "phase": "individual:vfs_select_lat", "rc": 0}
+{"time": "2026-10-28T16:11:56Z", "event": "phase_start", "phase": "individual:vfs_read_pagecache_bw"}
+{"time": "2026-10-28T16:12:06Z", "event": "case_start", "phase": "individual:vfs_read_pagecache_bw", "case": "vfs_read_pagecache_bw"}
+{"time": "2026-10-28T16:12:47Z", "event": "metric", "phase": "individual:vfs_read_pagecache_bw", "case": "vfs_read_pagecache_bw", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:12:47Z", "event": "phase_end", "phase": "individual:vfs_read_pagecache_bw", "rc": 0}
+{"time": "2026-10-28T16:12:47Z", "event": "phase_start", "phase": "individual:ext4_create_delete_files_0k_ops"}
+{"time": "2026-10-28T16:12:56Z", "event": "case_start", "phase": "individual:ext4_create_delete_files_0k_ops", "case": "ext4_create_delete_files_0k_ops"}
+{"time": "2026-10-28T16:14:56Z", "event": "metric", "phase": "individual:ext4_create_delete_files_0k_ops", "case": "ext4_create_delete_files_0k_ops", "status": "failed", "reason": "incomplete samples (0/1): timeout; === Running ext4_create_delete_files_0k_ops test === 0k 1308 91 453 1k 872 639"}
+{"time": "2026-10-28T16:14:56Z", "event": "phase_end", "phase": "individual:ext4_create_delete_files_0k_ops", "rc": 1}
+{"time": "2026-10-28T16:14:56Z", "event": "phase_start", "phase": "individual:ext4_create_delete_files_10k_ops"}
+{"time": "2026-10-28T16:15:04Z", "event": "case_start", "phase": "individual:ext4_create_delete_files_10k_ops", "case": "ext4_create_delete_files_10k_ops"}
+{"time": "2026-10-28T16:16:53Z", "event": "metric", "phase": "individual:ext4_create_delete_files_10k_ops", "case": "ext4_create_delete_files_10k_ops", "status": "ok", "reason": null}
+{"time": "2026-10-28T16:16:53Z", "event": "phase_end", "phase": "individual:ext4_create_delete_files_10k_ops", "rc": 0}
+{"time": "2026-10-28T16:16:53Z", "event": "phase_start", "phase": "individual:ramfs_create_delete_files_0k_ops"}
+{"time": "2026-10-28T16:17:00Z", "event": "case_start", "phase": "individual:ramfs_create_delete_files_0k_ops", "case": "ramfs_create_delete_files_0k_ops"}
